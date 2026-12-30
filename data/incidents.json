@@ -3366,6 +3366,51 @@
         }
       ],
       "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2021-komplettfritid",
+      "organization": "KomplettFritid",
+      "sector": "Handel",
+      "organization_type": "company",
+      "incident_year": 2021,
+      "publicly_reported": "2023-01",
+      "incident_type": "other",
+      "status": "confirmed",
+      "summary": "I februar 2021 ble kundeopplysninger fra nettbutikken KomplettFritid (komplettfritid.no) eksponert. Ifølge Have I Been Pwned var de fleste passordene lagret som bcrypt-hasher, men et lite antall så ut til å være i klartekst.",
+      "scope": "Omtrent 140 000 kundeoppføringer med rundt 139 400 e-postadresser. Antall unike personer er ukjent.",
+      "data": {
+        "confirmed": [
+          "name",
+          "email",
+          "phone",
+          "address",
+          "ip_address",
+          "password"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Have I Been Pwned registrerte bruddet 23. januar 2023. Kilden oppgir ikke hvor bredt kundeopplysningene ble delt."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Kilden navngir ingen aktør."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Have I Been Pwned – KomplettFritid Data Breach",
+          "url": "https://haveibeenpwned.com/Breach/komplettfritid",
+          "type": "other",
+          "note": "Dokumenterer hendelsen i februar 2021, omtalen i januar 2023, omfanget, datatypene og hvordan passordene var lagret."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
     }
   ]
 }
