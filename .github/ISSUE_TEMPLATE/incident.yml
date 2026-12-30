@@ -1,0 +1,42 @@
+name: Foreslå ny hendelse
+description: Tips om et offentlig dokumentert databrudd
+title: "[Hendelse] "
+body:
+  - type: markdown
+    attributes:
+      value: "Del bare offentlig dokumentasjon. Ikke legg ved lekkede data, skjermbilder av personopplysninger, passord, individuelle opplysninger eller lenker til lekkasjer."
+  - type: input
+    id: org
+    attributes:
+      label: Virksomhet
+      description: Navnet på den berørte virksomheten
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Hendelsesår og tidspunkt offentlig kjent
+      placeholder: "ÅÅÅÅ eller ÅÅÅÅ-MM-DD"
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Offentlige kilder
+      description: Lenke til pressemelding, tilsyn eller journalisme. Forklar hva kilden bekrefter.
+    validations:
+      required: true
+  - type: textarea
+    id: facts
+    attributes:
+      label: Hva er dokumentert?
+      description: Kort om hendelsen, omfang, datatyper, usikkerheter, publiseringsstatus, og eventuell dokumentert attribusjon.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Personvern
+      options:
+        - label: Jeg har ikke delt lekkede data, tilgangsdetaljer eller personopplysninger.
+          required: true

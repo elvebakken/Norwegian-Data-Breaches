@@ -1,0 +1,23 @@
+name: Rettelse / oppdatering
+description: Korriger opplysninger i en eksisterende hendelse
+title: "[Rettelse] "
+body:
+  - type: input
+    id: incident
+    attributes:
+      label: Hendelses-ID eller lenke
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Hva bør endres, og hvorfor?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Offentlig dokumentasjon
+      description: Lenke til oppdatert eller korrigerende publisering. Ikke del persondata eller lekkasjemateriale.
+    validations:
+      required: true

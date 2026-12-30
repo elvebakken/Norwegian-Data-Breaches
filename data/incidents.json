@@ -1,0 +1,2806 @@
+{
+  "schema_version": 1,
+  "incidents": [
+    {
+      "id": "2026-dnb-finans",
+      "organization": "DNB Finans",
+      "sector": "Finans",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-27",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Et datainnbrudd knyttet til en ekstern tjeneste kan ha eksponert kundeopplysninger om kjøretøylån og leasing. Avgrensningen av BankID og passord gjelder DNB Bank ASA.",
+      "scope": "I underkant av 10 000 nordiske kunder, ca. 70 % norske, potensielt berørt.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "name",
+          "national_id",
+          "contact",
+          "financial"
+        ],
+        "not_affected": [
+          "password",
+          "bankid"
+        ]
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Uthenting og videre offentliggjøring var ikke avklart ved første omtale."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Følg varselet fra DNB Finans. Hendelsen berører ifølge DNB ikke bankkontoer, BankID eller passord i DNB Bank ASA.",
+      "sources": [
+        {
+          "title": "DNB-datter rammet av datainnbrudd - E24",
+          "url": "https://e24.no/boers-og-finans/i/2v3zax/dnb-datter-rammet-av-datainnbrudd?referer=https%3A%2F%2Fwww.aftenposten.no",
+          "type": "media",
+          "note": "E24 gjengir DNB Finans' pressemelding og avgrensning."
+        },
+        {
+          "title": "Datainnbrudd hos DNB – kan ha fått info om nesten 10.000 kunder",
+          "url": "https://www.digi.no/sikkerhet/datainnbrudd-hos-dnb-kan-ha-fatt-info-om-nesten-10000-kunder/7198164",
+          "type": "media",
+          "note": "Bekreftelse av kategorier, varsling og avgrensning."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-helse-midt-sveve",
+      "organization": "Helse Midt-Norge RHF",
+      "sector": "Helse",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-25",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Et angrep mot SMS-leverandøren til en digital behandlingsplattform kan ha eksponert pasientopplysninger.",
+      "scope": "Ukjent antall pasienter.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "phone",
+          "message_content",
+          "health"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering ikke dokumentert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "Sveve AS / Youwell",
+      "related_event": "2026-sveve",
+      "organization_advice": "Bruk ordinære kontaktkanaler til sykehuset. Ikke gi fra deg passord, bankopplysninger eller helseopplysninger gjennom mistenkelige meldinger.",
+      "sources": [
+        {
+          "title": "Datainnbrudd hos leverandør av SMS-tjenester",
+          "url": "https://www.helse-midt.no/nyheter/2026/ny-side4/",
+          "type": "official",
+          "note": "Helseforetakets omtale av omfang, mulige opplysninger og råd."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-helse-nord-sveve",
+      "organization": "Helse Nord RHF / UNN",
+      "sector": "Helse",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-25",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Et angrep mot SMS-leverandøren til en digital behandlingsplattform kan ha eksponert pasientopplysninger.",
+      "scope": "Pasienter i e-behandling ved UNN; antall ikke oppgitt.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "phone",
+          "message_content",
+          "health"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering ikke dokumentert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "Sveve AS / Youwell",
+      "related_event": "2026-sveve",
+      "organization_advice": "Bruk ordinære kontaktkanaler til sykehuset. Ikke gi fra deg passord, bankopplysninger eller helseopplysninger gjennom mistenkelige meldinger.",
+      "sources": [
+        {
+          "title": "Datainnbrudd hos leverandør av SMS-tjenester",
+          "url": "https://www.helse-nord.no/nyheter/2026/datainnbrudd-hos-leverandor/",
+          "type": "official",
+          "note": "Helseforetakets omtale av omfang, mulige opplysninger og råd."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-helse-sorost-sveve",
+      "organization": "Helse Sør-Øst RHF",
+      "sector": "Helse",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-25",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Et angrep mot SMS-leverandøren til en digital behandlingsplattform kan ha eksponert pasientopplysninger.",
+      "scope": "Ukjent antall pasienter ved berørte sykehus.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "phone",
+          "message_content",
+          "health"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering ikke dokumentert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "Sveve AS / Youwell",
+      "related_event": "2026-sveve",
+      "organization_advice": "Bruk ordinære kontaktkanaler til sykehuset. Ikke gi fra deg passord, bankopplysninger eller helseopplysninger gjennom mistenkelige meldinger.",
+      "sources": [
+        {
+          "title": "Datainnbrudd hos leverandør av SMS-tjenester",
+          "url": "https://www.helse-sorost.no/nyheter/datainnbrudd-hos-leverandor-av-sms-tjenester/",
+          "type": "official",
+          "note": "Helseforetakets omtale av omfang, mulige opplysninger og råd."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-helse-vest-sveve",
+      "organization": "Helse Vest RHF",
+      "sector": "Helse",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-25",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Et angrep mot SMS-leverandøren til en digital behandlingsplattform kan ha eksponert pasientopplysninger.",
+      "scope": "Omtrent 550 pasienter kan være rammet.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "phone",
+          "message_content",
+          "health"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering ikke dokumentert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "Sveve AS / Youwell",
+      "related_event": "2026-sveve",
+      "organization_advice": "Bruk ordinære kontaktkanaler til sykehuset. Ikke gi fra deg passord, bankopplysninger eller helseopplysninger gjennom mistenkelige meldinger.",
+      "sources": [
+        {
+          "title": "Datainnbrudd hos leverandør av SMS-tjenester",
+          "url": "https://www.helse-vest.no/nyheiter/nyheiter-2026/datainnbrudd-hos-leverandor-av-sms-tjenester/",
+          "type": "official",
+          "note": "Helseforetakets omtale av omfang, mulige opplysninger og råd."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-megaflis-yotpo",
+      "organization": "Megaflis",
+      "sector": "Handel",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-24",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Megaflis bekreftet gjennom kundevarsel at kundeopplysninger ble stjålet hos tidligere anmeldelsesleverandør Yotpo.",
+      "scope": "Et betydelig antall kunder; eksakt antall ikke oppgitt.",
+      "data": {
+        "confirmed": [
+          "personal_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring ikke bekreftet."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": "Yotpo",
+      "related_event": "2026-yotpo",
+      "organization_advice": "Vær oppmerksom på svindelforsøk; ikke klikk på mistenkelige lenker eller åpne vedlegg.",
+      "sources": [
+        {
+          "title": "Megaflis rammet av datainnbrudd",
+          "url": "https://www.aftenposten.no/norge/i/qORdPg/megaflis-rammet-av-datainnbrudd",
+          "type": "media",
+          "note": "Kundekommunikasjon og bekreftelse fra selskapets IT-sjef."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-everspring",
+      "organization": "Everspring",
+      "sector": "Handelsteknologi",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-16",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "En leverandør av gavekortløsninger meldte at kunde- og gavekortopplysninger var på avveie i Norge og andre nordiske land.",
+      "scope": "Ukjent antall kjøpere av gavekort på nett.",
+      "data": {
+        "confirmed": [
+          "gift_card"
+        ],
+        "possible": [
+          "email",
+          "phone"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen dokumentert videre publisering. Leverandøren opplyste at det ikke var tegn til at betalingsopplysninger var på avveie."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Vær oppmerksom på mistenkelige e-poster eller telefoner. Ingen personopplysninger fra gavekort kjøpt i fysisk butikk var berørt ifølge leverandøren.",
+      "sources": [
+        {
+          "title": "Datainnbrudd hos Everspring eksponerer kunders e-post og telefonnummer | Everspring AS",
+          "url": "https://kommunikasjon.ntb.no/pressemelding/19179077/datainnbrudd-hos-everspring-eksponerer-kunders-e-post-og-telefonnummer?lang=no&publisherId=17855915",
+          "type": "official",
+          "note": "Pressemelding om gavekort, mulige datatyper og avgrensning."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-forskningsradet",
+      "organization": "Norges forskningsråd",
+      "sector": "Offentlig forvaltning",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-15",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Data fra søknader og prosjekter ble stjålet hos en tidligere leverandør.",
+      "scope": "Berørte søknader og prosjekter tilsvarer omtrent 5 % av totalen, ifølge Forskningsrådet. Antall mennesker ukjent.",
+      "data": {
+        "confirmed": [
+          "business_data",
+          "personal_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Virksomheten følger med på eventuell videre publisering; den er ikke bekreftet i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "OutSystems",
+      "related_event": null,
+      "organization_advice": "Følg det direkte varselet fra Forskningsrådet.",
+      "sources": [
+        {
+          "title": "Datainnbrudd hos leverandør",
+          "url": "https://www.forskningsradet.no/nyheter/2026/datainnbrudd-hos-leverandor/?trk=public_post_comment-text",
+          "type": "official",
+          "note": "Bekreftet tyveri av søknadsdata."
+        },
+        {
+          "title": "Oppdateringer om datainnbruddet",
+          "url": "https://www.forskningsradet.no/nyheter/2026/oppdateringer-datainnbruddet/",
+          "type": "official",
+          "note": "Omfang og oppfølging."
+        },
+        {
+          "title": "Søknadsdata fra Forskningsrådet på avveie: SkatteFUNN-søknader berørt",
+          "url": "https://www.shifter.no/nyheter/soknadsdata-fra-forskningsradet-pa-avveie-skattefunn-soknader-berort/485946",
+          "type": "media",
+          "note": "Omtale av prosjekt- og personopplysninger."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-kondomeriet",
+      "organization": "Kondomeriet",
+      "sector": "Handel",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-14",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Selskapet bekreftet uautorisert tilgang til kundeopplysninger fra netthandel.",
+      "scope": "Antall kunder ikke oppgitt.",
+      "data": {
+        "confirmed": [
+          "personal_data",
+          "purchase"
+        ],
+        "possible": [],
+        "not_affected": [
+          "payment_card",
+          "financial"
+        ]
+      },
+      "publication": {
+        "status": "no_indication",
+        "detail": "Selskapet opplyste i medieoppfølgingen at det ikke hadde indikasjoner på publisering."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Ved trusler eller utpressing: ikke betal, ta vare på bevisene og kontakt politiet.",
+      "sources": [
+        {
+          "title": "Kondomeriet utsatt for datainnbrudd",
+          "url": "https://kommunikasjon.ntb.no/pressemelding/19176120/kondomeriet-utsatt-for-datainnbrudd?lang=no&publisherId=17683632",
+          "type": "official",
+          "note": "Selskapets pressemelding og råd til berørte."
+        },
+        {
+          "title": "Ordrehistorikk berørt i Kondomeriet-innbruddet",
+          "url": "https://www.aftenposten.no/okonomi/i/bkzz9A/ordrehistorikk-beroert-i-kondomeriet-innbruddet",
+          "type": "media",
+          "note": "Oppfølgende informasjon om ordredata og publiseringsstatus."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-jernia",
+      "organization": "Jernia",
+      "sector": "Handel",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-10",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Kundeopplysninger fra kundeklubb og tidligere nettbutikk ble hentet ut.",
+      "scope": "Rundt 114 000 kontaktoppføringer er bekreftet i kundeklubben; ytterligere omfang undersøkes.",
+      "data": {
+        "confirmed": [
+          "name",
+          "email",
+          "address"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring ikke dokumentert i selskapets oppdatering."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Ikke bruk kontaktinformasjon i mistenkelige meldinger; gå til Jernias offisielle kontaktkanaler.",
+      "sources": [
+        {
+          "title": "Viktig informasjon om datainnbrudd hos Jernia | Jernia.no",
+          "url": "https://www.jernia.no/viktig-informasjon-om-datainnbrudd-hos-jernia",
+          "type": "official",
+          "note": "Oppdatering 16. desember, omfang og råd."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-interflora",
+      "organization": "Interflora Norge",
+      "sector": "Handel",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-09",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Kunder ble varslet om mulig eksponering hos leverandør av lokale nettbutikker. Opplysninger kan inkludere deler av betalingsinformasjonen.",
+      "scope": "Færre enn 2 000 kunder, ifølge medieomtale.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "personal_data",
+          "payment_card"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring ikke bekreftet."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "99x Solutions",
+      "related_event": null,
+      "organization_advice": "Kontakt banken om kort som ble brukt i berørte nettbutikker; selskapet anbefalte sperring ifølge omtalen.",
+      "sources": [
+        {
+          "title": "Interflora varsler norske kunder om datalekkasje",
+          "url": "https://amoledo.com/nb/news/111269-2526-interflora-varsler-norske-kunder-om-datalekkasje",
+          "type": "media",
+          "note": "Omtale av kundevarselet, kortinformasjon og antall."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-komplett",
+      "organization": "Komplett",
+      "sector": "Handel",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-09",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Et datainnbrudd omfattet kunder som hadde skrevet produktanmeldelser.",
+      "scope": "Et utvalg kunder, uten offentliggjort antall i de gjennomgåtte kildene.",
+      "data": {
+        "confirmed": [
+          "name",
+          "email",
+          "address",
+          "customer_id"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ikke dokumentert at dataene er offentliggjort."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Komplett anbefaler å bytte passord på kontoen; passord er ikke oppgitt som stjålet i FAQ.",
+      "sources": [
+        {
+          "title": "Kundeinformasjon: vanlige spørsmål om datainnbrudd",
+          "url": "https://www.komplett.no/kundeservice/kundeinformasjon-vanlige-spoersmaal-om-datainnbrudd/",
+          "type": "official",
+          "note": "Ofte stilte spørsmål fra Komplett om opplysninger og tiltak."
+        },
+        {
+          "title": "Komplett hacket – kundeopplysninger på avveie etter datainnbrudd- ITavisen",
+          "url": "https://itavisen.no/2026/12/09/komplett-no-hacket/",
+          "type": "media",
+          "note": "Dato og selskapets bekreftelse."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-rfd",
+      "organization": "Renovasjonsselskapet for Drammensregionen (RfD)",
+      "sector": "Offentlig forvaltning",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-09",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Uvedkommende fikk tilgang til et leverandørmiljø med data om renovasjonstjenester.",
+      "scope": "Ukjent antall innbyggere.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "name",
+          "phone",
+          "email",
+          "address",
+          "national_id"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ikke avklart om opplysninger ble kopiert eller publisert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Viktig informasjon om sikkerhetshendelse hos RfDs leverandør",
+          "url": "https://www.rfd.no/sikkerhetshendelse",
+          "type": "official",
+          "note": "RfDs egen redegjørelse om datatyper og tiltak."
+        },
+        {
+          "title": "Dataangrep hos RfD-leverandør: Fødselsnumre kan være på avveie",
+          "url": "https://www.drm24.no/dataangrep-hos-rfd-leverandor-fodselsnumre-kan-vaere-pa-avveie/381690",
+          "type": "media",
+          "note": "Dato og usikkerhet om omfang."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-thon-hotels",
+      "organization": "Thon Hotels",
+      "sector": "Reiseliv",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-09",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Kontaktopplysninger og bestillingsdetaljer ble hentet fra bookingsystemet. Enkelte gjester rapporterte svindelmeldinger.",
+      "scope": "Omtrent 8 000 bookinger, hvorav rundt 450 gjaldt kommende opphold. Antall personer er ukjent.",
+      "data": {
+        "confirmed": [
+          "contact",
+          "travel"
+        ],
+        "possible": [],
+        "not_affected": [
+          "payment_card",
+          "financial"
+        ]
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Det er ikke dokumentert offentlig publisering."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Vær oppmerksom på falske henvendelser som fremstår som hotellet, også i WhatsApp.",
+      "sources": [
+        {
+          "title": "Viktig informasjon om datainnbrudd hos Thon Hotels",
+          "url": "https://www.thonhotels.no/aktuelt/viktig-informasjon-om-datainnbrudd-hos-thon-hotels/",
+          "type": "official",
+          "note": "Kundeinformasjon om omfang og tiltak."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-ecit",
+      "organization": "ECIT F&A Norge",
+      "sector": "Regnskap og IT",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-05",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Et fåtall selskaper i ECIT F&A Norge ble rammet. ECIT legger til grunn at kunde- og personopplysninger er på avveie.",
+      "scope": "Antall berørte personer og presise opplysningstyper ikke publisert.",
+      "data": {
+        "confirmed": [
+          "personal_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering ikke dokumentert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Vær skeptisk til uventede meldinger og telefonsamtaler; ikke del fødselsnummer, passord eller bankopplysninger på forespørsel.",
+      "sources": [
+        {
+          "title": "Informasjon om datainnbrudd | ECIT",
+          "url": "https://www.mynewsdesk.com/no/ecit/pressreleases/informasjon-om-datainnbrudd-3486076",
+          "type": "official",
+          "note": "Selskapets pressemelding og råd."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-watch-media",
+      "organization": "Watch Media Norge",
+      "sector": "Media",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-04",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Et sikkerhetsbrudd hos JP/Politikens Hus ga uvedkommende tilgang til abonnentopplysninger, også om norske kunder.",
+      "scope": "Antall berørte norske kunder ikke oppgitt.",
+      "data": {
+        "confirmed": [
+          "personal_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Offentliggjøring av data ikke bekreftet."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": "JP/Politikens Hus",
+      "related_event": null,
+      "organization_advice": "Berørte er kontaktet.",
+      "sources": [
+        {
+          "title": "JP/Politikens Hus og Watch Media utsatt for sikkerhetsbrudd - Watch Media",
+          "url": "https://watchmedia.group/no/pressemeldinger/pressemelding/jp-politikens-hus-og-watch-media-utsatt-for-sikkerhetsbrudd/",
+          "type": "official",
+          "note": "Egen pressemelding med bekreftelse for Norge."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-power-bazaarvoice",
+      "organization": "Power",
+      "sector": "Handel",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-02",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Kundeopplysninger kom på avveie etter et datainnbrudd hos en leverandør av produktanmeldelser. By og postnummer var blant de berørte detaljene; gateadresser var ikke berørt.",
+      "scope": "Ukjent antall kunder.",
+      "data": {
+        "confirmed": [
+          "email",
+          "name",
+          "username",
+          "purchase",
+          "postal_area",
+          "ip_address"
+        ],
+        "possible": [],
+        "not_affected": [
+          "password",
+          "payment_card",
+          "financial"
+        ]
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring ikke dokumentert i kilden."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": "Bazaarvoice",
+      "related_event": "2026-bazaarvoice",
+      "organization_advice": "Vær særlig oppmerksom på falske henvendelser som viser til tidligere kjøp.",
+      "sources": [
+        {
+          "title": "Power utsatt for dataangrep – kundeopplysninger på avveie",
+          "url": "https://www.aftenposten.no/norge/i/GPawyJ/power-utsatt-for-dataangrep-kundeopplysninger-paa-avveie",
+          "type": "media",
+          "note": "Kundemail gjengitt i mediene med kategorier og råd."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-coop-yotpo",
+      "organization": "Coop (Obs / Obs BYGG)",
+      "sector": "Handel",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Coop bekreftet at kundeopplysninger fra Obs og Obs BYGG var berørt etter innbrudd hos anmeldelsesleverandøren Yotpo.",
+      "scope": "Mediene omtalte rundt én million berørte kunder; Coops egen informasjon oppgir ikke antall.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "name",
+          "email",
+          "purchase"
+        ],
+        "not_affected": [
+          "password",
+          "payment_card",
+          "financial"
+        ]
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering av Coop-data ikke dokumentert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": "Yotpo",
+      "related_event": "2026-yotpo",
+      "organization_advice": "Se særlig opp for svindelhenvendelser som henviser til tidligere kjøp.",
+      "sources": [
+        {
+          "title": "Informasjon til våre kunder - Coop",
+          "url": "https://www.coop.no/informasjon-til-vaare-kunder",
+          "type": "official",
+          "note": "Coops kundeinformasjon, datakategorier og råd."
+        },
+        {
+          "title": "Megaflis rammet av datainnbrudd",
+          "url": "https://www.aftenposten.no/norge/i/qORdPg/megaflis-rammet-av-datainnbrudd",
+          "type": "media",
+          "note": "Omtale av rundt én million kunder."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-ikea-yotpo",
+      "organization": "IKEA Norge",
+      "sector": "Handel",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "IKEA bekreftet at norske kunder var omfattet av datainnbruddet hos leverandøren av produktanmeldelser.",
+      "scope": "Norsk antall ikke oppgitt.",
+      "data": {
+        "confirmed": [
+          "personal_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring av norske opplysninger ikke dokumentert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": "Yotpo",
+      "related_event": "2026-yotpo",
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Third-Party Data Security Incident- Yotpo | Ingka Group",
+          "url": "https://www.ingka.com/newsroom/corporate-statements/third-party-data-security-incident-yotpo/",
+          "type": "official",
+          "note": "Ingka Groups oppdateringer om leverandørhendelsen."
+        },
+        {
+          "title": "Megaflis rammet av datainnbrudd",
+          "url": "https://www.aftenposten.no/norge/i/qORdPg/megaflis-rammet-av-datainnbrudd",
+          "type": "media",
+          "note": "Bekreftelse til NTB om at norske kunder omfattes."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-nammo-basware",
+      "organization": "Nammo",
+      "sector": "Industri",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Nammo var blant virksomhetene berørt av et dataangrep mot programvareleverandøren Basware.",
+      "scope": "Omfang for Nammo ikke oppgitt; informasjon om enkelte faktura- og leverandørprosesser.",
+      "data": {
+        "confirmed": [
+          "business_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "no_indication",
+        "detail": "Ifølge Nammo var det ingen indikasjon på misbruk eller offentliggjøring på tidspunktet for omtalen."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": "Basware",
+      "related_event": "2026-basware",
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Nammo rammet av dataangrep mot underleverandør | VG",
+          "url": "https://www.vg.no/nyheter/i/z0r1Pr/nammo-er-blant-de-beroerte-etter-dataangrep-mot-basware",
+          "type": "media",
+          "note": "Selskapets uttalelser om leverandørhendelsen og publiseringsstatus."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-laerdal",
+      "organization": "Laerdal Medical",
+      "sector": "Helseindustri",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-10-15",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Et angrep mot et system for personaldata ga uvedkommende tilgang til opplysninger om ansatte. Selskapet opplyste at det ikke var tegn til at kunde-, produkt- eller transaksjonsdata var berørt.",
+      "scope": "Ansatte i Laerdal-selskaper i perioden 2018–5. oktober 2026 kan være berørt; antall ukjent.",
+      "data": {
+        "confirmed": [
+          "employment",
+          "personal_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering ikke dokumentert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Dataangrep mot softwareleverandør til Laerdal | Laerdal Norge",
+          "url": "https://www.mynewsdesk.com/no/laerdal/pressreleases/dataangrep-mot-laerdal-3472840",
+          "type": "official",
+          "note": "Selskapets oppdatering om ansatte og avgrensning mot kundedata."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-sit",
+      "organization": "Studentsamskipnaden i Gjøvik, Ålesund og Trondheim (Sit)",
+      "sector": "Utdanning",
+      "organization_type": "other",
+      "incident_year": 2026,
+      "publicly_reported": "2026-08-16",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "En hendelse i kundedatabasen medførte risiko for tilgang til personopplysninger.",
+      "scope": "Opptil 780 studenter; trolig færre, ifølge Sit.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "personal_data"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Uthenting eller videre publisering er ikke bekreftet."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Berørte ble varslet.",
+      "sources": [
+        {
+          "title": "Sit har vært utsatt for et dataangrep | Studentsamskipnaden i Gjøvik, Ålesund og Trondheim",
+          "url": "https://www.mynewsdesk.com/no/sit/pressreleases/sit-har-vaert-utsatt-for-et-dataangrep-3461044",
+          "type": "official",
+          "note": "Sit sin pressemelding med antall og risikovurdering."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-canvas",
+      "organization": "Instructure / Canvas i Norge",
+      "sector": "Utdanning",
+      "organization_type": "other",
+      "incident_year": 2026,
+      "publicly_reported": "2026-05-06",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Datatilsynet mottok en rekke avviksmeldinger etter et internasjonalt innbrudd i læringsplattformen Canvas.",
+      "scope": "Underkant av 20 meldinger fra norske universiteter og høyskoler ved første omtale; antall berørte personer og institusjoner ikke fastslått.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "name",
+          "email",
+          "student_id",
+          "message_content"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Publiseringsstatus for norske data ikke dokumentert i kilden."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": "Instructure",
+      "related_event": null,
+      "organization_advice": "Følg informasjon fra egen utdanningsinstitusjon.",
+      "sources": [
+        {
+          "title": "Datainnbrudd i læringsplattformen Canvas | Datatilsynet",
+          "url": "https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/datainnbrudd-i-laringsplattformen-canvas/",
+          "type": "authority",
+          "note": "Datatilsynets informasjon om meldepliktige hendelser og usikkerhet."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-sats",
+      "organization": "SATS",
+      "sector": "Trening",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-03-24",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Uvedkommende fikk tilgang til interne administrative dokumenter. Medlemssystemet var ikke berørt.",
+      "scope": "En andel medlemmer og en gruppe ansatte, ukjent antall.",
+      "data": {
+        "confirmed": [
+          "name",
+          "contact"
+        ],
+        "possible": [
+          "employment",
+          "personal_data"
+        ],
+        "not_affected": [
+          "password",
+          "payment_card",
+          "photo"
+        ]
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Publisering er ikke avklart i pressemeldingen."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "SATS ASA informerer om oppdatert omfang av datainnbrudd | SATS",
+          "url": "https://www.mynewsdesk.com/no/sats-norge-as/pressreleases/sats-asa-informerer-om-oppdatert-omfang-av-datainnbrudd-3441319",
+          "type": "official",
+          "note": "Oppdatert omfang 1. april, berørte og ikke berørte kategorier."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2025-telia",
+      "organization": "Telia Norge",
+      "sector": "Telekom",
+      "organization_type": "company",
+      "incident_year": 2025,
+      "publicly_reported": "2026-02-13",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Telia bekreftet tyveri av kundeopplysninger og senere publisering av deler av materialet. Analysearbeidet ble avsluttet i april 2026.",
+      "scope": "Privat- og bedriftskunder. Omtrent 16 000 Get Mobil-privatkunder berørt av én del av hendelsen; totalt antall ikke fastslått her.",
+      "data": {
+        "confirmed": [
+          "name",
+          "address",
+          "email",
+          "phone",
+          "birth_date",
+          "ip_address",
+          "traffic",
+          "customer_id"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "published",
+        "detail": "Telia bekreftet at stjålet materiale ble lekket på et kriminelt nettsted. Ingen lenke til dataene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Telia anbefaler årvåkenhet for meldinger, samtaler og lenker som ber om innlogging eller personlige opplysninger.",
+      "sources": [
+        {
+          "title": "Informasjon om datainnbrudd | Telia",
+          "url": "https://www.telia.no/hjelp/datainnbrudd/",
+          "type": "official",
+          "note": "Telias oppdaterte oversikt for privat- og bedriftskunder."
+        },
+        {
+          "title": "Telia avslutter analysearbeidet etter datainnbrudd – saken fortsatt under etterforskning | Telia Norge",
+          "url": "https://kommunikasjon.ntb.no/pressemelding/18884290/telia-avslutter-analysearbeidet-etter-datainnbrudd-saken-fortsatt-under-etterforskning?lang=no&publisherId=17849332",
+          "type": "official",
+          "note": "Analysearbeidet avsluttet og publisering bekreftet."
+        },
+        {
+          "title": "Telia informerer om oppdatert omfang av datainnbrudd | Telia Norge",
+          "url": "https://kommunikasjon.ntb.no/pressemelding/18823626/telia-informerer-om-oppdatert-omfang-av-datainnbrudd%3FpublisherId%3D17849332%26lang%3Dno",
+          "type": "official",
+          "note": "Omfanget av berørte kunder."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2025-visma-oppslag-juridisk",
+      "organization": "Visma Software Nordic",
+      "sector": "IT",
+      "organization_type": "company",
+      "incident_year": 2025,
+      "publicly_reported": "2025-11-12",
+      "incident_type": "intrusion",
+      "status": "possible",
+      "summary": "Et datainnbrudd i perioden 2021–2022 ble kjent i 2025. Brukeropplysninger var lagret på berørt server, men ekstern uthenting av dem er ikke bekreftet i omtalen.",
+      "scope": "17 000 databaseoppføringer, inkludert testdata og duplikater. Antall berørte personer er ukjent.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "name",
+          "email",
+          "employment",
+          "address",
+          "username"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "no_indication",
+        "detail": "Selskapets tekniske undersøkelser fant ikke bevis for at personopplysninger var hentet ut; det kunne ikke utelukkes."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Visma-server hacket og brukt til bitcoin-mining | Digi.no",
+          "url": "https://www.digi.no/hacking/visma-server-hacket-og-brukt-til-bitcoin-mining/2900074",
+          "type": "media",
+          "note": "Selskapets tidslinje og innholdet i databasen."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2025-aneo-profitbase",
+      "organization": "Aneo",
+      "sector": "Energi",
+      "organization_type": "company",
+      "incident_year": 2025,
+      "publicly_reported": "2025-08",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Et dataangrep hos Profitbase kan ha berørt personalopplysninger fra Aneo.",
+      "scope": "Omtrent 450 ansatte i Aneo potensielt omfattet; tidligere og nåværende ansatte hos TrønderEnergi og Midtgard kan også berøres.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "employment",
+          "personal_data"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "no_indication",
+        "detail": "Aneo opplyste at de ikke hadde sett tegn til spredning eller misbruk."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": "Profitbase",
+      "related_event": "2025-profitbase",
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Kraftkonsern utsatt for cyberangrep - Investornytt",
+          "url": "https://www.investornytt.no/ntb-arkiv/kraftkonsern-utsatt-for-cyberangrep/330348",
+          "type": "media",
+          "note": "NTB-omtale av Aneos uttalelser og mulig omfang."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2025-ntnu-extend",
+      "organization": "NTNU",
+      "sector": "Utdanning",
+      "organization_type": "public",
+      "incident_year": 2025,
+      "publicly_reported": "2025-07-09",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Løsepengeangrep hos Extend AS førte til tyveri av en fil fra NTNUs testmiljø.",
+      "scope": "77 573 studenter og ansatte i en fil fra oktober 2023.",
+      "data": {
+        "confirmed": [
+          "name",
+          "email"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Publisering av filen er ikke dokumentert i NTNU-kilden."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": "Extend AS / EQS",
+      "related_event": "2025-extend",
+      "organization_advice": "NTNU vurderte at berørte ikke trengte å gjøre noe særskilt; vær likevel oppmerksom på uventede e-poster.",
+      "sources": [
+        {
+          "title": "NTNU rammet av dataangrep – ingen sensitive personopplysninger er stjålet - NTNU Nyheter",
+          "url": "https://nyheter.ntnu.no/ntnu-rammet-av-dataangrep-ingen-sensitive-personopplysninger-er-stjalet-2/",
+          "type": "official",
+          "note": "NTNUs egen kartlegging og omfang."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2025-hias-extend",
+      "organization": "Hias IKS",
+      "sector": "Vann og avløp",
+      "organization_type": "public",
+      "incident_year": 2025,
+      "publicly_reported": "2025-07",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Hias ble varslet om mulig lekkasje av informasjon fra kvalitetssystemet etter et leverandørangrep.",
+      "scope": "Personer som hadde kontaktet Hias og ansatte; antall ukjent.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "name",
+          "email",
+          "phone",
+          "contact"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Hias vurderte risiko for videre spredning; publisering ikke bekreftet."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": "Extend AS / EQS",
+      "related_event": "2025-extend",
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Dataangrep hos leverandør – mulig lekkasje av informasjon fra Hias IKS - Hias IKS",
+          "url": "https://www.hias.no/nyheter/dataangrep-hos-leverandor-mulig-lekkasje-av-informasjon-fra-hias-iks",
+          "type": "official",
+          "note": "Hias' egen redegjørelse om mulig berørte data."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2025-kiwa-extend",
+      "organization": "Kiwa Norge",
+      "sector": "Tjenester",
+      "organization_type": "company",
+      "incident_year": 2025,
+      "publicly_reported": "2025-07",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Data fra kvalitetssystemet ble stjålet etter angrepet hos Extend AS.",
+      "scope": "Ukjent antall; noen kundenavn inngikk i registrerte tilbakemeldinger.",
+      "data": {
+        "confirmed": [
+          "name",
+          "business_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering ikke dokumentert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": "Extend AS / EQS",
+      "related_event": "2025-extend",
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "EQS rammet av dataangrep | Nyheter | Kiwa Norge",
+          "url": "https://www.kiwa.com/no/no/innsikt/nyheter/eqs-rammet-av-dataangrep/",
+          "type": "official",
+          "note": "Kiwa Norges redegjørelse om stjålet informasjon."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2024-lingalaks",
+      "organization": "Lingalaks",
+      "sector": "Havbruk",
+      "organization_type": "company",
+      "incident_year": 2024,
+      "publicly_reported": "2024-12",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Et datainnbrudd medførte at personal- og kontaktopplysninger ble hentet ut.",
+      "scope": "Nåværende og tidligere medarbeidere samt kunder/leverandører med data frem til 2021; antall ukjent.",
+      "data": {
+        "confirmed": [
+          "national_id",
+          "name",
+          "email",
+          "phone",
+          "contact"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Det er ikke dokumentert hvorvidt stjålne opplysninger ble publisert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Lingalaks rammet av datainnbrudd | iLaks",
+          "url": "https://ilaks.no/lingalaks-rammet-av-datainnbrudd/",
+          "type": "media",
+          "note": "Omtale av selskapets pressemelding og opplysningstyper."
+        },
+        {
+          "title": "Sensitive opplysninger på avveie etter datainnbrudd hos Lingalaks",
+          "url": "https://www.bt.no/hendelser/i/dRMzPO/sensitive-opplysninger-paa-avveie-etter-datainnbrudd-hos-lingalaks",
+          "type": "media",
+          "note": "Bekreftelse på berørte opplysninger."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2024-tensio",
+      "organization": "Tensio",
+      "sector": "Energi",
+      "organization_type": "company",
+      "incident_year": 2024,
+      "publicly_reported": "2024-10-24",
+      "incident_type": "access_error",
+      "status": "confirmed",
+      "summary": "Dokumenter med personalopplysninger ble feilaktig tilgjengelige på internett i forbindelse med en anbudsprosess.",
+      "scope": "Antall ansatte ikke oppgitt.",
+      "data": {
+        "confirmed": [
+          "national_id",
+          "financial",
+          "health",
+          "employment"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "public_exposure",
+        "detail": "Dokumenter var offentlig tilgjengelige; tiltak for å fjerne dem ble gjennomført. Ingen sykdomshistorikk var inkludert."
+      },
+      "actor": {
+        "status": "not_applicable",
+        "name": null,
+        "detail": "Kildene beskriver utilsiktet eksponering, ikke et attribuert angrep."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Ansatte i Tensio rammet av datalekkasje",
+          "url": "https://www.tensio.no/no/kunde/nyheter/ansatte-i-tensio-rammet-av-datalekkasje",
+          "type": "official",
+          "note": "Tensios redegjørelse og spesifikke opplysningstyper."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2024-norwegian-sfs",
+      "organization": "Norwegian",
+      "sector": "Reiseliv",
+      "organization_type": "company",
+      "incident_year": 2024,
+      "publicly_reported": "2024-04-11",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Sikkerhetsbrudd hos leverandøren som bistår passasjerer ved forsinkelser og kanselleringer.",
+      "scope": "Minst 16 000 Norwegian-kunder ifølge medieomtalen; fullstendig omfang ukjent.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "personal_data"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Det er ikke verifisert om data ble kopiert eller publisert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": "Stranded Flight Solutions",
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Personinformasjon om minst 16.000 Norwegian-kunder på avveie | Digi.no",
+          "url": "https://www.digi.no/sikkerhet/personinformasjon-om-minst-16000-norwegian-kunder-pa-avveie/3263267",
+          "type": "media",
+          "note": "Medieomtale av avviksmeldingen og omfang."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2024-telenor-anonymisering",
+      "organization": "Telenor",
+      "sector": "Telekom",
+      "organization_type": "company",
+      "incident_year": 2024,
+      "publicly_reported": "2024-02",
+      "incident_type": "access_error",
+      "status": "confirmed",
+      "summary": "Et anonymiseringsavvik førte til at opplysninger om tidligere kunder ble liggende tilgjengelige for ansatte.",
+      "scope": "Omtrent 24 500 tidligere kunder.",
+      "data": {
+        "confirmed": [
+          "personal_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "no_indication",
+        "detail": "Telenor var ikke kjent med at ansatte hadde brukt dataene; offentliggjøring ikke dokumentert."
+      },
+      "actor": {
+        "status": "not_applicable",
+        "name": null,
+        "detail": "Kildene beskriver utilsiktet eksponering, ikke et attribuert angrep."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Kodefeil fjernet anonymiseringen av 24.500 Telenor-kunder | Digi.no",
+          "url": "https://www.digi.no/telekom/kodefeil-fjernet-anonymiseringen-av-24500-telenor-kunder/3175527",
+          "type": "media",
+          "note": "Omfang, varighet og Telenors vurdering av bruk."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2024-uia",
+      "organization": "Universitetet i Agder",
+      "sector": "Utdanning",
+      "organization_type": "public",
+      "incident_year": 2024,
+      "publicly_reported": "2024-02",
+      "incident_type": "access_error",
+      "status": "confirmed",
+      "summary": "Personopplysninger i Teams var tilgjengelige for ansatte uten tjenstlig behov. Avviket hadde pågått siden 2018.",
+      "scope": "Rundt 16 000 registrerte, inkludert ansatte, studenter og eksterne.",
+      "data": {
+        "confirmed": [
+          "name",
+          "national_id",
+          "education",
+          "contact",
+          "personal_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "limited_access",
+        "detail": "I hovedsak intern tilgjengelighet; ikke bekreftet offentlig publisering."
+      },
+      "actor": {
+        "status": "not_applicable",
+        "name": null,
+        "detail": "Kildene beskriver utilsiktet eksponering, ikke et attribuert angrep."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Overtredelsesgebyr til Universitetet i Agder",
+          "url": "https://www.datatilsynet.no/regelverk-og-verktoy/lover-og-regler/avgjorelser-fra-datatilsynet/2024/overtredelsesgebyr-til-universitetet-i-agder/",
+          "type": "authority",
+          "note": "Vedtak, opplysningskategorier og omfang."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2023-departementene-dss",
+      "organization": "Departementenes sikkerhets- og serviceorganisasjon (DSS)",
+      "sector": "Offentlig forvaltning",
+      "organization_type": "public",
+      "incident_year": 2023,
+      "publicly_reported": "2023-07-24",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Tolv departementer ble berørt av et datainnbrudd i den felles IKT-plattformen. Omfanget av informasjon som kom på avveie var ikke fastslått offentlig.",
+      "scope": "12 departementer; ukjent antall personer.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "business_data"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Offentlig publisering er ikke bekreftet."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "NSM omtalte en avansert trusselaktør. PST henla saken uten å ha fastslått identiteten til aktørene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Departementer utsatt for dataangrep",
+          "url": "https://www.regjeringen.no/no/aktuelt/presseinvitasjon/id2990098/",
+          "type": "authority",
+          "note": "Myndighetenes første redegjørelse."
+        },
+        {
+          "title": "PST henlegger sak om datainnbrudd mot tolv departementer",
+          "url": "https://www.digi.no/sikkerhet/pst-henlegger-sak-om-datainnbrudd-mot-tolv-departementer/3481299",
+          "type": "media",
+          "note": "Senere opplysninger om etterforskning og usikker attribusjon."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2022-domeneshop",
+      "organization": "Domeneshop",
+      "sector": "IT og hosting",
+      "organization_type": "company",
+      "incident_year": 2022,
+      "publicly_reported": "2022-10-18",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Uvedkommende fikk tilgang til opplysninger om e-postkontoer og tilhørende domenenavn, inkludert krypterte passord.",
+      "scope": "Omtrent 340 000 e-postkontoer ifølge medieomtale; antall personer ukjent.",
+      "data": {
+        "confirmed": [
+          "email",
+          "username",
+          "password"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ikke dokumentert om materialet ble publisert videre."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Passord til berørte e-postkontoer ble nullstilt; bytt også gjenbrukte passord på andre tjenester. Innlogging til andre Domeneshop-tjenester var ifølge selskapet ikke berørt.",
+      "sources": [
+        {
+          "title": "Driftsmeldinger",
+          "url": "https://domene.shop/status?id=930",
+          "type": "official",
+          "note": "Driftsmelding med kategorier og selskapets passordråd."
+        },
+        {
+          "title": "Domeneshop «snakker ut» om hackerangrepet og hvorfor de selv brukte toveis kryptering av passord | Digi.no",
+          "url": "https://www.digi.no/sikkerhet/domeneshop-snakker-ut-om-hackerangrepet-og-hvorfor-de-selv-brukte-toveis-kryptering-av-passord/2820623",
+          "type": "media",
+          "note": "Antall berørte e-postkontoer og passord."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2022-norkart",
+      "organization": "Norkart",
+      "sector": "IT og eiendom",
+      "organization_type": "company",
+      "incident_year": 2022,
+      "publicly_reported": "2022-05",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Uvedkommende fikk tilgang til og hentet ut eiendomsrelaterte personopplysninger.",
+      "scope": "Omtrent 3,3 millioner nåværende eller tidligere eiendomseiere. Personer med hemmelig adresse skal ifølge selskapet ikke være omfattet.",
+      "data": {
+        "confirmed": [
+          "name",
+          "address",
+          "national_id"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "public_exposure",
+        "detail": "Data var eksponert på internett og nedlasting er omtalt. Videre publisering av hele datasettet er ikke dokumentert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Følg med på uventede kredittsjekker og mulig identitetsmisbruk; vurder kredittsperre ved behov.",
+      "sources": [
+        {
+          "title": "Datalekkasje hos Norkart | Datatilsynet",
+          "url": "https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2022/datalekkasje-hos-norkart/",
+          "type": "authority",
+          "note": "Omfang, opplysninger og Datatilsynets råd."
+        },
+        {
+          "title": "Angrepet på Norkart ble oppdaget da angriper slettet matrikkeldata | Digi.no",
+          "url": "https://www.digi.no/sikkerhet/angrepet-pa-norkart-ble-oppdaget-da-angriper-slettet-matrikkeldata/3019429",
+          "type": "media",
+          "note": "Bekreftelse på uthenting."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2021-amedia",
+      "organization": "Amedia",
+      "sector": "Media",
+      "organization_type": "company",
+      "incident_year": 2021,
+      "publicly_reported": "2021-12-28",
+      "incident_type": "ransomware",
+      "status": "possible",
+      "summary": "Løsepengeangrepet rammet sentrale systemer. Amedia vurderte at kunde- og personalopplysninger kunne være på avveie. Amedias avgrensning av passord og betalingsdata gjaldt kundene.",
+      "scope": "Antall potensielt berørte ikke oppgitt.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "name",
+          "address",
+          "contact",
+          "employment"
+        ],
+        "not_affected": [
+          "password",
+          "payment_card"
+        ]
+      },
+      "publication": {
+        "status": "no_indication",
+        "detail": "I statusoppdateringen i juni 2022 var Amedia ikke kjent med publisering på aktørens liste; annen spredning er ikke avklart."
+      },
+      "actor": {
+        "status": "official",
+        "name": "Hive (tilknytning)",
+        "detail": "Amedia bekreftet at angriperne samarbeidet med løsepengeaktøren Hive. Identitet og geografisk opprinnelse er ikke fastslått."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "3. januar: Oppdatering om dataangrepet mot Amedia",
+          "url": "https://www.amedia.no/dataangrep/oppdatering-om-dataangrepet-mot-amedia",
+          "type": "official",
+          "note": "Mulige kategorier av persondata og opplysninger som ikke var rammet."
+        },
+        {
+          "title": "Oppdatering om dataangrepet",
+          "url": "https://www.amedia.no/dataangrep/28-juni-2022-oppdatering-om-dataangrepet-mot-amedia",
+          "type": "official",
+          "note": "Selskapets rapport om Hive-tilknytning og publiseringsstatus."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2021-nordic-choice",
+      "organization": "Nordic Choice Hotels (nå Strawberry)",
+      "sector": "Reiseliv",
+      "organization_type": "company",
+      "incident_year": 2021,
+      "publicly_reported": "2021-12-02",
+      "incident_type": "ransomware",
+      "status": "confirmed",
+      "summary": "Løsepengeangrep førte til datatyveri av personalopplysninger. Opplysninger om gjesters opphold ble også vurdert som mulig berørt. For gjestesystemet opplyste Nordic Choice i tidlig varsel at det ikke var indikasjoner på berørte passord eller betalingsopplysninger.",
+      "scope": "Flere tusen ansatte og tidligere ansatte ifølge senere medieomtale; totalt omfang ukjent.",
+      "data": {
+        "confirmed": [
+          "employment",
+          "personal_data"
+        ],
+        "possible": [
+          "name",
+          "email",
+          "phone",
+          "travel"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "published",
+        "detail": "Personalopplysninger ble publisert på internett, ifølge Digi. Gjestedata ble ikke bekreftet lekket i de tidlige varslene."
+      },
+      "actor": {
+        "status": "reported",
+        "name": "Conti",
+        "detail": "Conti er omtalt i mediene som den angivelige gruppen; ikke uavhengig fastslått i kildene her."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Vær oppmerksom på uventede meldinger, e-post og telefoner.",
+      "sources": [
+        {
+          "title": "Oppdatering 6. desember om virusangrepet på Nordic Choice Hotels’ IT-systemer | Strawberry",
+          "url": "https://www.mynewsdesk.com/no/strawberry/pressreleases/oppdatering-6-desember-om-virusangrepet-paa-nordic-choice-hotels-it-systemer-3149122",
+          "type": "official",
+          "note": "Selskapets gjestevarsel og mulige datatyper."
+        },
+        {
+          "title": "Hotellgiganten utsatt for verdikjedeangrep: – Skadevaren er ikke bygd for å rulles tilbake | Digi.no",
+          "url": "https://www.digi.no/sikkerhet/hotellgiganten-utsatt-for-verdikjedeangrep-skadevaren-er-ikke-bygd-for-a-rulles-tilbake/3458954",
+          "type": "media",
+          "note": "Senere bekreftet omtale av personaldata på nett."
+        },
+        {
+          "title": "De angivelige hackerne bak Nordic Choice-angrepet påstår de har begynt å lekke data | DN",
+          "url": "https://www.dn.no/teknologi/petter-a-stordalen/nordic-choice-hotels/datakriminalitet/de-angivelige-hackerne-bak-nordic-choice-angrepet-pastar-de-har-begynt-a-lekke-data/2-1-1121975",
+          "type": "media",
+          "note": "Angivelig aktør og publiseringspåstand."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2021-nordland-fylke",
+      "organization": "Nordland fylkeskommune",
+      "sector": "Offentlig forvaltning",
+      "organization_type": "public",
+      "incident_year": 2021,
+      "publicly_reported": "2021-12",
+      "incident_type": "intrusion",
+      "status": "possible",
+      "summary": "Et dataangrep medførte at fylkeskommunen ikke kunne utelukke at personopplysninger var på avveie.",
+      "scope": "Omtrent 18 000 potensielt berørte personer dersom data faktisk ble hentet ut.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "national_id",
+          "name",
+          "username",
+          "phone",
+          "email"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ikke bekreftet at data ble hentet ut eller publisert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Dataangrepet mot Nordland fylkeskommune: Kan ikke utelukke personopplysninger på avveie  (14.1.2022) - Nordland fylkeskommune",
+          "url": "https://www.nfk.no/aktuelt/dataangrepet-mot-nordland-fylkeskommune-kan-ikke-utelukke-personopplysninger-pa-avveie-14-1-2022.50296.aspx",
+          "type": "official",
+          "note": "Fylkeskommunens vurdering 14. januar 2022."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2021-trumf",
+      "organization": "Trumf (NorgesGruppen)",
+      "sector": "Handel",
+      "organization_type": "company",
+      "incident_year": 2021,
+      "publicly_reported": "2021-12",
+      "incident_type": "access_error",
+      "status": "confirmed",
+      "summary": "Feil i tilgangsstyringen førte til at medlemmer kunne se andre medlemmers handlehistorikk.",
+      "scope": "Ukjent antall personer. Hendelser over flere år; gebyrvedtak i 2022.",
+      "data": {
+        "confirmed": [
+          "purchase"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "limited_access",
+        "detail": "Tilgang for andre brukere, ikke dokumentert åpen publisering."
+      },
+      "actor": {
+        "status": "not_applicable",
+        "name": null,
+        "detail": "Kildene beskriver utilsiktet eksponering, ikke et attribuert angrep."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Gebyr til Trumf | Datatilsynet",
+          "url": "https://www.datatilsynet.no/regelverk-og-verktoy/lover-og-regler/avgjorelser-fra-datatilsynet/2022/gebyr-til-trumf/",
+          "type": "authority",
+          "note": "Datatilsynets vedtak om faktiske brudd og handlehistorikk."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2021-lillestrom",
+      "organization": "Lillestrøm kommune",
+      "sector": "Offentlig forvaltning",
+      "organization_type": "public",
+      "incident_year": 2021,
+      "publicly_reported": "2021-09",
+      "incident_type": "access_error",
+      "status": "confirmed",
+      "summary": "Vedlegg som skulle vært unntatt offentlighet ble tilgjengelige på kommunens nettsted.",
+      "scope": "10 vedlegg; antall berørte personer ukjent.",
+      "data": {
+        "confirmed": [
+          "personal_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "public_exposure",
+        "detail": "Vedleggene var offentlig tilgjengelige; videre kopiering ikke dokumentert."
+      },
+      "actor": {
+        "status": "not_applicable",
+        "name": null,
+        "detail": "Kildene beskriver utilsiktet eksponering, ikke et attribuert angrep."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Gebyr til Lillestrøm kommune",
+          "url": "https://www.datatilsynet.no/regelverk-og-verktoy/lover-og-regler/avgjorelser-fra-datatilsynet/2022/gebyr-til-lillestrom-kommune/",
+          "type": "authority",
+          "note": "Datatilsynets vedtak om publiseringen."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2021-stortinget",
+      "organization": "Stortinget",
+      "sector": "Offentlig forvaltning",
+      "organization_type": "public",
+      "incident_year": 2021,
+      "publicly_reported": "2021-03-10",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Et separat datainnbrudd i mars 2021 førte til bekreftet uthenting av data.",
+      "scope": "Totalt omfang ikke avklart i de gjennomgåtte kildene.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "personal_data"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen verifisert offentlig publisering i kildene."
+      },
+      "actor": {
+        "status": "official",
+        "name": "Kina",
+        "detail": "Regjeringen vurderte at angrepet ble gjennomført fra Kina."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Stortinget utsatt for IT-angrep | Stortinget",
+          "url": "https://kommunikasjon.ntb.no/pressemelding/17903010/stortinget-utsatt-for-it-angrep?publisherId=16587288",
+          "type": "official",
+          "note": "Stortingets bekreftelse på uthenting av data."
+        },
+        {
+          "title": "Meld. St. 9 (2022–2023) - Nasjonal kontroll og digital motstandskraft for å ivareta nasjonal sikkerhet",
+          "url": "https://www.regjeringen.no/no/dokumenter/meld.-st.-9-20222023/id2950130/?ch=3",
+          "type": "authority",
+          "note": "Regjeringens attribusjon."
+        },
+        {
+          "title": "− Uakseptabelt og svært alvorlig | Stortinget",
+          "url": "https://kommunikasjon.ntb.no/pressemelding/17912505/-uakseptabelt-og-svaert-alvorlig?publisherId=16587288",
+          "type": "official",
+          "note": "Stortingets kommentar til attribusjonen."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2021-ostre-toten",
+      "organization": "Østre Toten kommune",
+      "sector": "Offentlig forvaltning",
+      "organization_type": "public",
+      "incident_year": 2021,
+      "publicly_reported": "2021-01",
+      "incident_type": "ransomware",
+      "status": "confirmed",
+      "summary": "Løsepengeangrep rammet kommunens IT-systemer. Data om innbyggere og ansatte ble stjålet.",
+      "scope": "Ukjent antall personer; deler av dokumentene inneholdt svært sensitive opplysninger.",
+      "data": {
+        "confirmed": [
+          "personal_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "published",
+        "detail": "Deler av de stjålne dataene ble publisert, bekreftet av Datatilsynet og regjeringen."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Overtredelsesgebyr til Østre Toten kommune",
+          "url": "https://www.datatilsynet.no/regelverk-og-verktoy/lover-og-regler/avgjorelser-fra-datatilsynet/2022/overtredelsesgebyr-til-ostre-toten-kommune/",
+          "type": "authority",
+          "note": "Datatilsynets vedtak, datatyveri og publisering."
+        },
+        {
+          "title": "Meld. St. 9 (2022–2023) - Nasjonal kontroll og digital motstandskraft for å ivareta nasjonal sikkerhet",
+          "url": "https://www.regjeringen.no/no/dokumenter/meld.-st.-9-20222023/id2950130/?ch=3",
+          "type": "authority",
+          "note": "Regjeringens omtale av hendelsen."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2021-argon-norge",
+      "organization": "Argon Medical Devices (Norge)",
+      "sector": "Helseindustri",
+      "organization_type": "company",
+      "incident_year": 2021,
+      "publicly_reported": "2021",
+      "incident_type": "other",
+      "status": "confirmed",
+      "summary": "Et sikkerhetsbrudd i selskapet berørte personopplysninger om europeiske ansatte, også i Norge.",
+      "scope": "Ukjent norsk del av omfanget.",
+      "data": {
+        "confirmed": [
+          "personal_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering ikke dokumentert i Datatilsynets omtale."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Overtredelsesgebyr til Argon Medical Devices | Datatilsynet",
+          "url": "https://www.datatilsynet.no/regelverk-og-verktoy/lover-og-regler/avgjorelser-fra-datatilsynet/2023/overtredelsesgebyr-til-argon-medical-devices/",
+          "type": "authority",
+          "note": "Hendelsen og omfanget."
+        },
+        {
+          "title": "Personvernnemnda opprettholder gebyr til Argon Medical Devices | Datatilsynet",
+          "url": "https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2025/personvernnemnda-opprettholder-overtredelsesgebyr-til-argon-medical-devices/",
+          "type": "authority",
+          "note": "Oppfølging etter klage i 2025."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2020-nordvik",
+      "organization": "Nordvik Bolig",
+      "sector": "Eiendom",
+      "organization_type": "company",
+      "incident_year": 2020,
+      "publicly_reported": "2021-01-14",
+      "incident_type": "physical_loss",
+      "status": "confirmed",
+      "summary": "En datamaskin som forsvant fra selskapet, inneholdt e-postkorrespondanse mellom kunder og andre involverte i bolighandel.",
+      "scope": "Tusenvis av e-poster omtalt; antall berørte personer ukjent.",
+      "data": {
+        "confirmed": [
+          "email_content"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "limited_access",
+        "detail": "En uvedkommende fant e-postene; ikke dokumentert bred offentliggjøring."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Fortrolig informasjon fra Nordvik på avveie",
+          "url": "https://www.finansavisen.no/nyheter/bolig/2021/01/14/7608705/fortrolig-informasjon-fra-nordvik-pa-avveie",
+          "type": "media",
+          "note": "Omtale av datamaskinen, e-poster og politianmeldelse."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2020-hurtigruten",
+      "organization": "Hurtigruten",
+      "sector": "Reiseliv",
+      "organization_type": "company",
+      "incident_year": 2020,
+      "publicly_reported": "2020-12",
+      "incident_type": "ransomware",
+      "status": "confirmed",
+      "summary": "Kundeinformasjon fra enkelte gjester ble kopiert etter datainnbrudd. Selskapet varslet berørte i 2021.",
+      "scope": "Et begrenset antall gjester på ekspedisjonsreiser; eksakt antall ukjent.",
+      "data": {
+        "confirmed": [
+          "passport",
+          "personal_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "published",
+        "detail": "Medieomtale av selskapets kundevarsel bekrefter at opplysninger var publisert på nett."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Microsoft Word - 54265209_2.docx",
+          "url": "https://oag.ca.gov/system/files/Hurtigruten%20notice.pdf#page=1",
+          "type": "official",
+          "note": "Hurtigrutens kundevarsel arkivert hos californisk myndighet."
+        },
+        {
+          "title": "Exempt from public disclosure:",
+          "url": "https://www.edpb.europa.eu/system/files/2025-02/nosa-2024-05-decisionpublic_redacted.pdf#page=1",
+          "type": "authority",
+          "note": "Personvernvedtak beskriver passopplysninger."
+        },
+        {
+          "title": "Angrepet mot Hurtigruten: Personopplysninger publisert på nett | Digi.no",
+          "url": "https://www.digi.no/sikkerhet/angrepet-mot-hurtigruten-personopplysninger-publisert-pa-nett/2911021",
+          "type": "media",
+          "note": "Selskapets oppfølging og publisering."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2020-stortinget",
+      "organization": "Stortinget",
+      "sector": "Offentlig forvaltning",
+      "organization_type": "public",
+      "incident_year": 2020,
+      "publicly_reported": "2020-09-01",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Data ble hentet fra e-postkontoer til representanter og ansatte.",
+      "scope": "13 e-postkontoer ifølge Stortinget; ukjent antall personer omtalt i e-postene.",
+      "data": {
+        "confirmed": [
+          "email_content"
+        ],
+        "possible": [
+          "national_id",
+          "financial",
+          "health"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ikke bekreftet offentliggjøring i de gjennomgåtte kildene."
+      },
+      "actor": {
+        "status": "official",
+        "name": "Russland",
+        "detail": "Norske myndigheter attribuerte angrepet offentlig til Russland."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "IT-angrep mot Stortinget",
+          "url": "https://www.stortinget.no/no/Hva-skjer-pa-Stortinget/Nyhetsarkiv/Pressemeldingsarkiv/2019-2020/it-angrep-mot-stortinget/",
+          "type": "official",
+          "note": "Stortingets første informasjon om angrepet."
+        },
+        {
+          "title": "Stortingets administrasjon har mottatt forhåndsvarsel fra Datatilsynet",
+          "url": "https://www.stortinget.no/no/Hva-skjer-pa-Stortinget/Nyhetsarkiv/Pressemeldingsarkiv/2021-2022/stortinget-har-mottatt-forhandsvarsel-fra-datatilsynet/",
+          "type": "official",
+          "note": "Antall berørte kontoer."
+        },
+        {
+          "title": "Årsrapport for 2022 | Datatilsynet",
+          "url": "https://www.datatilsynet.no/regelverk-og-verktoy/rapporter-og-utredninger/datatilsynets-arsrapporter/arsrapport-for-2022/?print=true",
+          "type": "authority",
+          "note": "Datatilsynet om mulige opplysningstyper."
+        },
+        {
+          "title": "Meld. St. 9 (2022–2023) - Nasjonal kontroll og digital motstandskraft for å ivareta nasjonal sikkerhet",
+          "url": "https://www.regjeringen.no/no/dokumenter/meld.-st.-9-20222023/id2950130/?ch=3",
+          "type": "authority",
+          "note": "Regjeringens offentlige attribusjon."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2020-nhh",
+      "organization": "Norges Handelshøyskole (NHH)",
+      "sector": "Utdanning",
+      "organization_type": "public",
+      "incident_year": 2020,
+      "publicly_reported": "2020-08-06",
+      "incident_type": "intrusion",
+      "status": "possible",
+      "summary": "NHH varslet om et innbrudd og risiko for at innloggingsopplysninger var stjålet. Omfanget var ikke fastslått.",
+      "scope": "Antall berørte brukere ikke oppgitt i kilden.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "username",
+          "password"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering ikke uavhengig bekreftet her."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Bytt berørte passord, også der samme passord er gjenbrukt.",
+      "sources": [
+        {
+          "title": "Datainnbrudd hos NHH – passord stjålet fra VPN-tjeneste med kjent sikkerhetshull | Digi.no",
+          "url": "https://www.digi.no/sikkerhet/datainnbrudd-hos-nhh-passord-stjalet-fra-vpn-tjeneste-med-kjent-sikkerhetshull/2964295",
+          "type": "media",
+          "note": "NHHs varsel og anbefaling om passordbytte."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2020-asker",
+      "organization": "Asker kommune",
+      "sector": "Offentlig forvaltning",
+      "organization_type": "public",
+      "incident_year": 2020,
+      "publicly_reported": "2020-05",
+      "incident_type": "access_error",
+      "status": "confirmed",
+      "summary": "Dokumenttitler på kommunens nettsider inneholdt opplysninger som skulle vært skjermet.",
+      "scope": "127 navn og fødselsnummer i 170 journalposter, ifølge Datatilsynet.",
+      "data": {
+        "confirmed": [
+          "name",
+          "national_id",
+          "personal_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "public_exposure",
+        "detail": "Opplysninger var offentlig tilgjengelige; selve underliggende dokumentene var ikke åpne."
+      },
+      "actor": {
+        "status": "not_applicable",
+        "name": null,
+        "detail": "Kildene beskriver utilsiktet eksponering, ikke et attribuert angrep."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Gebyr til Asker kommune | Datatilsynet",
+          "url": "https://www.datatilsynet.no/regelverk-og-verktoy/lover-og-regler/avgjorelser-fra-datatilsynet/2021/gebyr-til-asker-kommune/",
+          "type": "authority",
+          "note": "Datatilsynets vedtak om offentlig tilgjengelige journalposter."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2020-ice",
+      "organization": "Ice",
+      "sector": "Telekom",
+      "organization_type": "company",
+      "incident_year": 2020,
+      "publicly_reported": "2020-03",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Uvedkommende fikk tilgang til enkelte kundekontoer. Innbruddet medførte risiko for innsyn i kundeopplysninger.",
+      "scope": "105 kompromitterte brukerkontoer. Antall faktisk leste eller kopierte opplysninger er ukjent.",
+      "data": {
+        "confirmed": [
+          "name",
+          "address",
+          "phone",
+          "financial"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "no_indication",
+        "detail": "Ice opplyste at undersøkelser ikke tydet på videre spredning eller misbruk."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Kundene ble bedt om å bytte passord.",
+      "sources": [
+        {
+          "title": "Ice: – Angrepet kom fra en norsk IP-adresse | Digi.no",
+          "url": "https://www.digi.no/sikkerhet/ice-angrepet-kom-fra-en-norsk-ip-adresse/3072798",
+          "type": "media",
+          "note": "Omfang, berørte opplysninger og uttalelser fra Ice."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2020-sykehuset-innlandet",
+      "organization": "Sykehuset Innlandet",
+      "sector": "Helse",
+      "organization_type": "public",
+      "incident_year": 2020,
+      "publicly_reported": "2020",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Data ble hentet fra en database som også inneholdt sensitive opplysninger fra kvalitetssystemet.",
+      "scope": "25 pasienter og flere ansatte skulle varsles; totalt omfang ukjent.",
+      "data": {
+        "confirmed": [
+          "personal_data"
+        ],
+        "possible": [
+          "health"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering ikke dokumentert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Sykehuset Innlandet skal varsle 25 pasienter og flere ansatte etter dataangrep | Digi.no",
+          "url": "https://www.digi.no/sikkerhet/sykehuset-innlandet-skal-varsle-25-pasienter-og-flere-ansatte-etter-dataangrep/3624003",
+          "type": "media",
+          "note": "Selskapets kartlegging og varsling."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2019-norges-idrettsforbund",
+      "organization": "Norges idrettsforbund",
+      "sector": "Idrett",
+      "organization_type": "other",
+      "incident_year": 2019,
+      "publicly_reported": "2019-12",
+      "incident_type": "access_error",
+      "status": "confirmed",
+      "summary": "Personopplysninger ble utilsiktet tilgjengelige på internett under en test.",
+      "scope": "Omtrent 3,2 millioner personer/oppføringer omtalt.",
+      "data": {
+        "confirmed": [
+          "name",
+          "birth_date",
+          "demographic",
+          "address",
+          "phone",
+          "email",
+          "membership"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "public_exposure",
+        "detail": "Tilgjengelig på internett i 87 dager, ifølge Datatilsynet. Det er ikke det samme som bekreftet nedlasting."
+      },
+      "actor": {
+        "status": "not_applicable",
+        "name": null,
+        "detail": "Kildene beskriver utilsiktet eksponering, ikke et attribuert angrep."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Vedtak om overtredelsesgebyr til Norges idrettsforbund for mangelfull testing | Datatilsynet",
+          "url": "https://www.datatilsynet.no/regelverk-og-verktoy/lover-og-regler/avgjorelser-fra-datatilsynet/2021/vedtak-om-overtredelsesgebyr-til-norges-idrettsforbund-for-mangelfull-testing/",
+          "type": "authority",
+          "note": "Datatilsynets vedtak og opplysningstyper."
+        },
+        {
+          "title": "Norges idrettsforbund ilagt overtredelsesgebyr av Datatilsynet | Norges idrettsforbund",
+          "url": "https://kommunikasjon.ntb.no/pressemelding/17897125/norges-idrettsforbund-ilagt-overtredelsesgebyr-av-datatilsynet?publisherId=89252",
+          "type": "official",
+          "note": "Idrettsforbundets redegjørelse."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2018-aller-typeform",
+      "organization": "Aller Media",
+      "sector": "Media",
+      "organization_type": "company",
+      "incident_year": 2018,
+      "publicly_reported": "2018-07-09",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Brukeropplysninger fra Testpilot ble lekket hos Typeform.",
+      "scope": "Omtrent 19 000 brukere.",
+      "data": {
+        "confirmed": [
+          "email",
+          "phone",
+          "address",
+          "demographic",
+          "birth_year"
+        ],
+        "possible": [],
+        "not_affected": [
+          "password",
+          "payment_card"
+        ]
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen bekreftet offentlig publisering i kilden."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": "Typeform",
+      "related_event": "2018-typeform",
+      "organization_advice": "Aller ba brukerne være oppmerksomme på spam og svindel.",
+      "sources": [
+        {
+          "title": "Persondata på avveie etter datainnbrudd i Aller Media - ITavisen",
+          "url": "https://itavisen.no/2018/07/09/persondata-pa-avveie-etter-datainnbrudd-i-aller-media/",
+          "type": "media",
+          "note": "Selskapets varsel, antall og opplysningstyper."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2018-schibsted-typeform",
+      "organization": "Schibsted (Aftenposten / Bergens Tidende)",
+      "sector": "Media",
+      "organization_type": "company",
+      "incident_year": 2018,
+      "publicly_reported": "2018-07-04",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Data fra brukerundersøkelser ble lekket hos Typeform.",
+      "scope": "Omtrent 8 500 kunder i de to avisene samlet.",
+      "data": {
+        "confirmed": [
+          "name",
+          "email",
+          "demographic",
+          "survey"
+        ],
+        "possible": [],
+        "not_affected": [
+          "password",
+          "payment_card"
+        ]
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Det er ikke avklart om dataene ble viderepublisert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": "Typeform",
+      "related_event": "2018-typeform",
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "8.500 Schibsted-kunder berørt av datalekkasje: Info om Aftenposten og Bergens Tidendes kunder ble lekket",
+          "url": "https://www.m24.no/aftenposten-bergens-tidende-datalekkasje/8500-schibsted-kunder-berort-av-datalekkasje-info-om-aftenposten-og-bergens-tidendes-kunder-ble-lekket/188869",
+          "type": "media",
+          "note": "Datatyper og omfang basert på uttalelse fra Schibsted."
+        },
+        {
+          "title": "8500 Schibsted-kunder berørt av datalekkasje",
+          "url": "https://www.aftenposten.no/kultur/i/L0xOAV/8500-schibsted-kunder-beroert-av-datalekkasje",
+          "type": "media",
+          "note": "Avisenes berørte kunder og leverandør."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2018-bergen-efeide",
+      "organization": "Bergen kommune",
+      "sector": "Offentlig forvaltning",
+      "organization_type": "public",
+      "incident_year": 2018,
+      "publicly_reported": "2018",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Uvedkommende fikk tilgang til personopplysninger i skolens brukersystem.",
+      "scope": "Opptil 35 000 elever og lærere var potensielt berørt.",
+      "data": {
+        "confirmed": [
+          "personal_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Det var ikke avklart om opplysninger var spredt videre."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": "Identum / eFeide",
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Datainnbrudd hos kommune. Frykter at personinfo om 35.000 er spredt for alle vinder | Digi.no",
+          "url": "https://www.digi.no/digitalisering-og-offentlig-it/datainnbrudd-hos-kommune-frykter-at-personinfo-om-35000-er-spredt-for-alle-vinder/3359866",
+          "type": "media",
+          "note": "Tilgang til personopplysninger om elever og lærere."
+        },
+        {
+          "title": "Datatilsynet varsler ileggelse av overtredelsesgebyr overfor Bergen kommune - Artikler - Simonsen Vogt Wiig",
+          "url": "https://svw.no/datatilsynet-varsler-ileggelse-av-overtredelsesgebyr-overfor-bergen-kommune/",
+          "type": "other",
+          "note": "Juridisk omtale av Datatilsynets varsel."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2017-sparebank1-evry",
+      "organization": "SpareBank 1",
+      "sector": "Finans",
+      "organization_type": "company",
+      "incident_year": 2017,
+      "publicly_reported": "2017-05",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Finansiell informasjon fra fakturatjenesten hos Evry ble synlig i søkeresultater.",
+      "scope": "82 kunder ifølge medieomtalen; søkeresultater er ikke det samme som antall kunder.",
+      "data": {
+        "confirmed": [
+          "financial",
+          "purchase"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "public_exposure",
+        "detail": "Opplysninger var synlige i søkeresultater; resultatene ble fjernet."
+      },
+      "actor": {
+        "status": "not_applicable",
+        "name": null,
+        "detail": "Kildene beskriver utilsiktet eksponering, ikke et attribuert angrep."
+      },
+      "supplier": "Evry",
+      "related_event": "2017-evry",
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "16. mai ble det full kriseberedskap i Evry etter datalekkasje. Rotårsaken kan påvirke alle norske selskaper | Digi.no",
+          "url": "https://www.digi.no/sikkerhet/16-mai-ble-det-full-kriseberedskap-i-evry-etter-datalekkasje-rotarsaken-kan-pavirke-alle-norske-selskaper/3371571",
+          "type": "media",
+          "note": "Omfang, fakturainformasjon og fjerning fra søkeresultater."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2017-telenor-hr",
+      "organization": "Telenor",
+      "sector": "Telekom",
+      "organization_type": "company",
+      "incident_year": 2017,
+      "publicly_reported": "2017-04-05",
+      "incident_type": "access_error",
+      "status": "confirmed",
+      "summary": "Interne personalopplysninger var tilgjengelige for ansatte uten nødvendig tilgang.",
+      "scope": "Omtrent 5 300 ansatte i norske Telenor-selskaper.",
+      "data": {
+        "confirmed": [
+          "employment",
+          "health"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "limited_access",
+        "detail": "Tilgang i internt system; ikke dokumentert publisering på internett."
+      },
+      "actor": {
+        "status": "not_applicable",
+        "name": null,
+        "detail": "Kildene beskriver utilsiktet eksponering, ikke et attribuert angrep."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Svikt i Telenor: Sensitive personopplysninger om ansatte lå åpent | ABC Nyheter",
+          "url": "https://www.abcnyheter.no/nyheter/svikt-i-telenor-sensitive-personopplysninger-om-ansatte-la-apent/569349",
+          "type": "media",
+          "note": "Internt avvik, omfang og sykefraværsopplysninger."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2017-statens-vegvesen",
+      "organization": "Statens vegvesen",
+      "sector": "Offentlig forvaltning",
+      "organization_type": "public",
+      "incident_year": 2017,
+      "publicly_reported": "2017",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Omfattende uautorisert uthenting av data fra et kunderegister ble avdekket.",
+      "scope": "Flere millioner innbyggere omtalt; endelig antall ikke dokumentert her.",
+      "data": {
+        "confirmed": [
+          "personal_data"
+        ],
+        "possible": [
+          "birth_date"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen verifisert offentlig publisering i den gjennomgåtte kilden."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Digert datainnbrudd avdekket hos Statens vegvesen | Digi.no",
+          "url": "https://www.digi.no/sikkerhet/digert-datainnbrudd-avdekket-hos-statens-vegvesen/3460247",
+          "type": "media",
+          "note": "Uthenting fra register, personopplysninger og etterforskning."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2016-mdg",
+      "organization": "Miljøpartiet De Grønne (MDG)",
+      "sector": "Politikk",
+      "organization_type": "other",
+      "incident_year": 2016,
+      "publicly_reported": "2016",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Medlemsregisteret ble utsatt for datainnbrudd og sabotasje.",
+      "scope": "Ukjent antall medlemmer.",
+      "data": {
+        "confirmed": [
+          "membership"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ikke dokumentert om medlemsopplysninger ble offentliggjort."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": "Unicornis",
+      "related_event": "2016-hypersys",
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "SVs medlemsregister hacket og manipulert | Digi.no",
+          "url": "https://www.digi.no/datainnbrudd/svs-medlemsregister-hacket-og-manipulert/3384196",
+          "type": "media",
+          "note": "Omtale av tidligere innbrudd mot MDG og felles leverandør."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2016-sv",
+      "organization": "Sosialistisk Venstreparti (SV)",
+      "sector": "Politikk",
+      "organization_type": "other",
+      "incident_year": 2016,
+      "publicly_reported": "2016",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Uvedkommende fikk tilgang til og manipulerte partiets medlemsregister.",
+      "scope": "Ukjent antall medlemmer.",
+      "data": {
+        "confirmed": [
+          "membership"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ikke dokumentert om medlemsopplysninger ble offentliggjort."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": "Unicornis",
+      "related_event": "2016-hypersys",
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "SVs medlemsregister hacket og manipulert | Digi.no",
+          "url": "https://www.digi.no/datainnbrudd/svs-medlemsregister-hacket-og-manipulert/3384196",
+          "type": "media",
+          "note": "Omtale av innbrudd og manipulering av medlemsregisteret."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    }
+  ]
+}
