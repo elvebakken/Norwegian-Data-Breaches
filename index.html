@@ -1,78 +1,152 @@
 <!doctype html>
 <html lang="nb">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Et åpent, kildebelagt register over kjente databrudd i norske virksomheter. Søk etter hendelser, datatyper og råd.">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#090e16">
-<meta name="referrer" content="no-referrer">
-<title>Norske databrudd – Åpent register</title>
-<link rel="icon" href="./assets/mark.svg?v=2">
-<link rel="stylesheet" href="./assets/style.css?v=2">
-<script defer src="./assets/app.js?v=2"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Utforsk dokumenterte databrudd med norsk tilknytning. Søk etter virksomheter, sammenlign hendelser og finn råd for berørte.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#090e16">
+  <meta name="referrer" content="no-referrer">
+  <title>Norske databrudd – Åpent register</title>
+  <link rel="icon" href="./assets/mark.svg?v=3">
+  <link rel="preload" href="./assets/fonts/inter-400.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="./assets/fonts/inter-700.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="./assets/style.css?v=3">
+  <script defer src="./assets/app.js?v=3"></script>
+  <script defer src="./assets/identity.js?v=3"></script>
 </head>
 <body>
 <a class="skip" href="#main">Hopp til innhold</a>
-<header class="topbar"><div class="shell top-inner">
-  <a class="brand" href="#"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M18 4 30 9.5v9c0 7-5.3 11.6-12 14-6.7-2.4-12-7-12-14v-9Z" stroke="currentColor" stroke-width="2" fill="none"/><path d="M18 11v9m0 4v1" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span><span>Norske databrudd<small>Norwegian Data Breaches</small></span></a>
-  <nav aria-label="Hovedmeny"><a href="#register">Register</a><a href="#rad">Råd</a><a href="#om">Om registeret</a><a class="repo-link" href="https://github.com/elvebakken/Norwegian-Data-Breaches" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav>
-</div></header>
-<main id="main" class="shell">
-  <section id="overview" aria-labelledby="hero-title">
+<header class="topbar">
+  <div class="shell top-inner">
+    <a class="brand" href="#register"><img alt="" src="./assets/mark.svg?v=3" width="33" height="36">Norske databrudd</a>
+    <nav aria-label="Hovedmeny">
+      <a href="#register" data-icon="Database" aria-current="page">Register</a>
+      <a href="#statistikk" data-icon="ChartNoAxesColumn">Statistikk</a>
+      <a href="#rad" data-icon="ShieldCheck">Sikkerhetsråd</a>
+      <a href="#om" data-icon="Info">Om</a>
+    </nav>
+    <div class="utilities">
+      <a class="saved-link" href="#lagret" data-icon="Bookmark" title="Vis bokmerker"><span>Lagret</span><b id="saved-count">0</b></a>
+      <a class="repo-link" href="https://github.com/elvebakken/Norwegian-Data-Breaches" target="_blank" rel="noopener noreferrer" data-icon="CodeXml" aria-label="GitHub-prosjektet" title="GitHub-prosjektet"><span>GitHub</span></a>
+    </div>
+  </div>
+</header>
+<main id="main" class="shell" tabindex="-1">
+  <noscript>Aktiver JavaScript for å bruke registeret eller <a href="./data/incidents.json">åpne JSON-filen</a>.</noscript>
+  <div id="error" class="error" hidden role="alert">Registeret kunne ikke lastes. Oppdater siden eller åpne <a href="./data/incidents.json">datasettet</a>.</div>
+  <section id="register" class="view" aria-labelledby="hero-title">
     <div class="hero">
-      <div><div class="eyebrow"><span class="indicator"></span>Åpent og kildebelagt register</div><h1 id="hero-title">Norske databrudd,<br><span>samlet på ett sted.</span></h1><p>Finn dokumenterte hendelser, se hvilke opplysninger som er berørt, og få råd om hvordan du kan beskytte deg.</p><p class="hero-privacy"><strong>Du søker i hendelser, ikke i persondata.</strong> Søkene behandles lokalt, og registeret inneholder ingen lekkede personopplysninger.</p></div>
-      <section class="activity" aria-labelledby="activity-heading">
-        <div class="activity-heading"><div><h2 id="activity-heading">Registrerte hendelser per år</h2><p>Velg et år for å filtrere registeret.</p></div></div>
-        <div id="year-chart" class="chart" role="group" aria-label="Filtrer registrerte hendelser etter år"></div>
-      </section>
-    </div>
-    <div class="stats" aria-label="Registerstatistikk">
-      <div class="stat"><span>Hendelsesoppføringer</span><strong id="stat-total">–</strong><small>Dokumentert i registeret</small></div>
-      <div class="stat"><span>Bekreftede brudd</span><strong id="stat-confirmed">–</strong><small>Tilgang, uthenting eller eksponering</small></div>
-      <div class="stat"><span>Med primærkilde</span><strong id="stat-primary">–</strong><small>Virksomhet eller myndighet</small></div>
-      <div class="stat"><span>Tidsperiode</span><strong class="period" id="stat-years">–</strong><small>Sist gjennomgått <span id="last-review">–</span></small></div>
-    </div>
-    <section id="register" aria-labelledby="register-title">
-      <div class="section-top"><div><h2 id="register-title">Hendelsesregister</h2><p>Søk på en virksomhet eller filtrer hendelsene.</p></div><a class="subtle-link" href="https://github.com/elvebakken/Norwegian-Data-Breaches/issues/new/choose" target="_blank" rel="noopener noreferrer">Tips om hendelse ↗</a></div>
-      <div class="filters">
-        <label for="search" class="search-label">Søk i registeret</label>
-        <div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" type="search" placeholder="Søk etter virksomhet, leverandør eller datatype …" autocomplete="off" spellcheck="false"></div>
-        <div class="filter-grid">
-          <label>År<select id="year"><option value="">Alle år</option></select></label>
-          <label>Virksomhetstype<select id="orgType"><option value="">Alle typer</option></select></label>
-          <label>Datatype<select id="dataType"><option value="">Alle datatyper</option></select></label>
-          <label>Bruddstatus<select id="status"><option value="">Alle statuser</option></select></label>
-          <label>Publisering<select id="publication"><option value="">Alle statuser</option></select></label>
-          <label>Kildetype<select id="sourceType"><option value="">Alle kilder</option></select></label>
+      <div class="hero-text">
+        <div class="eyebrow" data-icon="Activity">Sist gjennomgått <time id="last-review">–</time></div>
+        <h1 id="hero-title">Databrudd i Norge<span>.</span></h1>
+        <p>Finn ut hvilke virksomheter som er rammet, hvilke opplysninger som er berørt og hva du kan gjøre.</p>
+        <div class="search" data-icon="Search">
+          <input id="search" type="search" aria-label="Søk i registeret" placeholder="Søk etter virksomhet, datatype eller aktør" autocomplete="off" spellcheck="false" aria-keyshortcuts="/">
+          <kbd aria-hidden="true">/</kbd>
         </div>
       </div>
-      <div class="results-top"><p id="result-count" role="status" aria-live="polite">Laster registeret …</p><div class="result-actions"><button id="reset" type="button" class="text-button">Nullstill filtre</button><label class="sort-label">Sorter <select id="sort"><option value="recent">Nyeste først</option><option value="oldest">Eldste først</option><option value="name">Navn A–Å</option></select></label></div></div>
-      <div class="record-table">
-        <div class="table-header" aria-hidden="true"><span>Virksomhet / hendelse</span><span>Berørte data</span><span>Bruddstatus</span><span>Publisering</span><span></span></div>
-        <div id="results"></div>
-        <p id="empty" class="empty" hidden>Ingen hendelser passer med søket eller filtrene.</p>
+      <div class="art" role="group" aria-label="Snarveier til datatyper">
+        <canvas id="print" width="840" height="640" aria-hidden="true"></canvas>
+        <div class="scan" aria-hidden="true"></div>
+        <div class="traces" aria-hidden="true"></div>
+        <button data-shortcut="email" data-icon="Mail" type="button" aria-pressed="false">E-post</button>
+        <button data-shortcut="password" data-icon="KeyRound" type="button" aria-pressed="false">Passord</button>
+        <button data-shortcut="national_id" data-icon="IdCard" type="button" aria-pressed="false">Fødselsnummer</button>
+        <button data-shortcut="payment_card" data-icon="CreditCard" type="button" aria-pressed="false">Kortdata</button>
       </div>
-      <div id="error" class="error" hidden role="alert">Registeret kunne ikke lastes. Prøv å oppdatere siden, eller åpne <a href="./data/incidents.json">datasettet</a> direkte.</div>
-      <noscript>Du må aktivere JavaScript for å søke. <a href="./data/incidents.json">Se det åpne JSON-registeret.</a></noscript>
+    </div>
+    <div id="stats" class="stats" role="group" aria-label="Filtrer etter status"></div>
+    <section id="list" aria-labelledby="register-title">
+      <div class="list-head">
+        <h2 id="register-title">Hendelser <span id="result-count" role="status" aria-live="polite">…</span></h2>
+        <div class="list-actions">
+          <button class="compare-open" type="button" data-icon="Columns2">Sammenlign</button>
+          <div class="segmented" role="group" aria-label="Visning">
+            <button id="mode-list" data-icon="List" aria-pressed="true" title="Liste" aria-label="Liste"><span>Liste</span></button>
+            <button id="mode-time" data-icon="History" aria-pressed="false" title="Tidslinje" aria-label="Tidslinje"><span>Tidslinje</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="filters">
+        <label class="select" data-icon="CalendarDays"><select id="year" aria-label="År"><option value="">Alle år</option></select></label>
+        <label class="select" data-icon="Building2"><select id="sector" aria-label="Sektor"><option value="">Alle sektorer</option></select></label>
+        <label class="select" data-icon="Layers"><select id="dataType" aria-label="Datatype"><option value="">Alle datatyper</option></select></label>
+        <button id="more" type="button" data-icon="SlidersHorizontal" aria-controls="advanced" aria-expanded="false">Flere filtre</button>
+        <label class="select sort" data-icon="ArrowDownWideNarrow"><select id="sort" aria-label="Sorter"><option value="recent">Nyeste først</option><option value="oldest">Eldste først</option><option value="name">Navn A–Å</option></select></label>
+      </div>
+      <div id="advanced" hidden>
+        <label>Virksomhetstype<select id="orgType"><option value="">Alle typer</option></select></label>
+        <label>Hendelsestype<select id="kind"><option value="">Alle hendelser</option></select></label>
+        <label>Bruddstatus<select id="status"><option value="">Alle statuser</option></select></label>
+        <label>Publisering<select id="publication"><option value="">Alle statuser</option></select></label>
+        <label>Kildetype<select id="sourceType"><option value="">Alle kilder</option></select></label>
+        <label>Datagrunnlag<select id="evidence"><option value="">Mulig og bekreftet</option><option value="confirmed">Kun bekreftet berørt</option></select></label>
+      </div>
+      <div id="active" hidden><div id="pills"></div><button id="reset" class="text-button" data-icon="RotateCcw">Nullstill</button></div>
+      <div id="list-view" class="record-table">
+        <div class="table-header" aria-hidden="true"><span>Virksomhet</span><span>År</span><span>Berørte data</span><span>Bruddstatus</span><span>Publisering</span><span></span></div>
+        <div id="results"></div>
+      </div>
+      <div id="empty" class="empty" hidden>
+        <div data-icon="SearchX"></div><h3>Ingen treff</h3><p>Prøv et annet søkeord eller fjern et filter.</p>
+        <button id="clear-empty">Vis alle hendelser</button>
+      </div>
+      <div class="list-end">
+        <p data-icon="LockKeyhole">Søk behandles lokalt. Registeret inneholder ingen lekkede personopplysninger.</p>
+        <a href="https://github.com/elvebakken/Norwegian-Data-Breaches/issues/new/choose" target="_blank" rel="noopener noreferrer" data-icon="Plus">Tips om en hendelse</a>
+      </div>
     </section>
   </section>
-  <section id="detail" class="detail-view" hidden aria-labelledby="detail-title"></section>
-  <section id="rad" class="info-section" aria-labelledby="advice-title">
-    <div class="section-top"><div><h2 id="advice-title">Hva gjør jeg etter et databrudd?</h2><p>Tilpass tiltakene til opplysningene som faktisk kan være berørt.</p></div></div>
-    <div id="general-advice" class="advice-grid"></div>
-    <p class="muted">Rådene er generelle. Følg alltid informasjon fra den berørte virksomheten, banken og relevante myndigheter. <span id="advice-links"></span></p>
+  <section id="detail" class="view" hidden aria-labelledby="detail-title"></section>
+  <section id="lagret" class="view" hidden aria-labelledby="saved-title">
+    <div class="page-head"><div><h1 id="saved-title" data-icon="Bookmark">Lagrede hendelser</h1><p id="storage-note">Bokmerker lagres lokalt i denne nettleseren.</p></div>
+      <button class="compare-open" type="button" data-icon="Columns2">Sammenlign</button>
+    </div>
+    <div id="saved-list"></div>
   </section>
-  <section id="om" class="info-section about" aria-labelledby="about-title">
-    <h2 id="about-title">Om registeret</h2>
+  <section id="statistikk" class="view" hidden aria-labelledby="stats-title">
+    <div class="page-head"><div><h1 id="stats-title" data-icon="ChartNoAxesColumn">Statistikk</h1>
+      <p id="coverage"></p><p>Flere virksomheter kan være berørt av samme hendelse. Tallene viser registerets dekning og kan ikke brukes til å måle utviklingen i alle norske databrudd.</p></div>
+    </div>
+    <div class="panel years-panel">
+      <h2 data-icon="CalendarRange">Oppføringer per hendelsesår</h2>
+      <div class="legend"><span>Bekreftet brudd</span><span>Mulig eksponering</span></div>
+      <div id="year-chart" class="year-chart" role="group" aria-label="Velg et år for å åpne treffene i registeret"></div>
+    </div>
+    <div class="breakdowns" id="breakdowns"></div>
+  </section>
+  <section id="rad" class="view" hidden aria-labelledby="advice-title">
+    <div class="page-head"><div><h1 id="advice-title" data-icon="ShieldCheck">Sikkerhetsråd</h1>
+      <p>Velg opplysningene som kan være berørt for å lage en sjekkliste. Valgene forsvinner når du laster siden på nytt.</p></div></div>
+    <div class="guide-layout">
+      <div class="panel"><h2 data-icon="Layers">Hva kan være berørt?</h2><div id="advice-options"></div>
+      <div id="other-types" hidden></div>
+      <div class="guide-actions"><button id="all-types" aria-expanded="false" aria-controls="other-types">Vis alle datatyper</button><button class="text-button" id="clear-guide">Nullstill</button></div></div>
+      <div class="panel"><h2 data-icon="ListChecks">Din sjekkliste</h2><div id="guide"></div></div>
+    </div>
+    <div class="panel references"><h2 data-icon="BookOpen">Kilder til rådene</h2>
+      <p>Rådene er generelle. Følg informasjon fra den berørte virksomheten, banken og relevante myndigheter.</p>
+      <div id="advice-links"></div>
+    </div>
+  </section>
+  <section id="om" class="view" hidden aria-labelledby="about-title">
+    <div class="page-head"><div><h1 id="about-title" data-icon="Info">Om registeret</h1>
+      <p>Norske databrudd er et åpent, uavhengig register. Hver oppføring viser kildene og når informasjonen sist ble gjennomgått.</p></div></div>
     <div class="about-grid">
-      <div><h3>Hva er inkludert?</h3><p>Offentlig dokumenterte hendelser hos norske bedrifter, offentlige virksomheter og andre organisasjoner, samt leverandørhendelser med dokumentert norsk tilknytning. Registeret er uavhengig og ikke uttømmende. En hendelse kan omfatte flere virksomheter; oppføringer må ikke summeres til et estimat over antall berørte personer.</p></div>
-      <div><h3>Hvordan vurderes kildene?</h3><p>Virksomheters egne redegjørelser og myndighetskilder prioriteres. Journalistiske kilder kan supplere. Bekreftet tilgang betyr ikke nødvendigvis at opplysninger er hentet ut. Ukjent publiseringsstatus er ikke det samme som at dataene er trygge.</p></div>
-      <div><h3>Personvern</h3><p>Kun offentlig hendelsesinformasjon, aldri individuelle lekkede opplysninger, passord, prøvefiler eller lenker til lekkasjer. Registeret kan ikke bekrefte om du personlig er berørt. Kontakt den aktuelle virksomheten.</p></div>
-      <div><h3>Bidra med rettelser</h3><p>Har du en kilde til en ny hendelse eller en korrigering? <a href="https://github.com/elvebakken/Norwegian-Data-Breaches/issues/new/choose" target="_blank" rel="noopener noreferrer">Opprett et GitHub-issue</a>. Ikke legg inn personlig eller lekket informasjon.</p><p><a href="./data/incidents.json">Åpent datasett (JSON)</a> · <a href="https://github.com/elvebakken/Norwegian-Data-Breaches/blob/main/METHODOLOGY.md" target="_blank" rel="noopener noreferrer">Metode og kriterier ↗</a></p></div>
+      <article class="panel"><h2 data-icon="Database">Hva er inkludert?</h2><p>Offentlig dokumenterte hendelser hos norske bedrifter, offentlige virksomheter og andre organisasjoner, samt leverandørhendelser med dokumentert norsk tilknytning. Registeret er ikke uttømmende. Én hendelse kan gi flere oppføringer.</p></article>
+      <article class="panel"><h2 data-icon="FileCheck2">Hva er bekreftet?</h2><p>Vi prioriterer virksomhetenes redegjørelser og myndighetskilder. Journalistiske kilder kan supplere. Bekreftet tilgang betyr ikke nødvendigvis at opplysninger er hentet ut eller offentliggjort. Gule datamerker viser mulig eksponering.</p></article>
+      <article class="panel"><h2 data-icon="LockKeyhole">Personvern</h2><p>Registeret inneholder bare offentlig hendelsesinformasjon. Du kan ikke slå opp en person. Kontakt virksomheten for å avklare om du er berørt. Søk og sjekklister behandles i nettleseren. Lagrede hendelses-ID-er ligger på enheten til du fjerner bokmerkene eller tømmer nettstedsdata.</p></article>
+      <article class="panel"><h2 data-icon="GitBranch">Bidra til registeret</h2><p>Har du en ny kilde eller en rettelse? <a href="https://github.com/elvebakken/Norwegian-Data-Breaches/issues/new/choose" target="_blank" rel="noopener noreferrer">Opprett en sak på GitHub</a>. Unngå personopplysninger og lekkede data.</p><p><a href="./data/incidents.json">Åpent datasett (JSON)</a> · <a href="https://github.com/elvebakken/Norwegian-Data-Breaches/blob/main/METHODOLOGY.md" target="_blank" rel="noopener noreferrer">Metode og kriterier</a></p></article>
     </div>
   </section>
 </main>
-<footer class="shell footer"><span>Norske databrudd · Uavhengig, åpent register</span><a href="https://github.com/elvebakken/Norwegian-Data-Breaches">Prosjekt på GitHub ↗</a></footer>
+<dialog id="compare" aria-labelledby="compare-title">
+  <div class="dialog-head"><h2 id="compare-title" data-icon="Columns2">Sammenlign hendelser</h2><button id="close-compare" class="icon-button" data-icon="X" aria-label="Lukk"></button></div>
+  <div class="pair"><label>Første hendelse<select id="first"></select></label><label>Andre hendelse<select id="second"></select></label></div>
+  <div id="comparison"></div>
+</dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<footer class="shell footer"><span>Norske databrudd · Uavhengig, åpent register</span><a href="https://github.com/elvebakken/Norwegian-Data-Breaches/issues/new/choose" data-icon="ArrowUpRight">Bidra på GitHub</a></footer>
 </body>
 </html>

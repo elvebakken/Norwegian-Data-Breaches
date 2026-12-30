@@ -2,7 +2,7 @@
 
 Et åpent, uavhengig og kildebelagt register over offentlig dokumenterte databrudd med norsk tilknytning.
 
-**Nettsted:** [Norske databrudd](https://elvebakken.github.io/Norwegian-Data-Breaches/) (forutsetter at GitHub Pages er aktivert).
+**Nettsted:** [Norske databrudd](https://elvebakken.github.io/Norwegian-Data-Breaches/).
 
 Målet er at publikum skal kunne finne en hendelse, forstå hva som kan være berørt og hva som er bekreftet, lese kildene og finne relevante tiltak. Registeret er ikke et oppslag i stjålne persondata.
 
@@ -16,6 +16,17 @@ Målet er at publikum skal kunne finne en hendelse, forstå hva som kan være be
 - Et statisk, responsivt norsk nettsted med søk, filtrering, sortering og lenkbare hendelsessider. Ingen server, brukerprofil, tredjeparts analyseverktøy eller eksterne skript.
 
 Første kartlegging er ikke en fullstendig historikk. Ikke alle brudd er offentlig kjent. Ukjent status betyr ikke at informasjonen er trygg. Antall kunder, kontoer, dokumenter, personer og oppføringer er ulike måleenheter, og skal ikke summeres.
+
+## Bruk registeret
+
+- Trykk `/` for å gå til søk. Søk etter en virksomhet, leverandør, datatype eller navngitt aktør. Aktørens attribusjon og forbehold står på hendelsessiden.
+- Velg en datatype ved fingeravtrykket, eller kombiner filtre i registeret. Gule datamerker viser mulig eksponering. Under **Flere filtre** kan du avgrense til bekreftet berørte datatyper.
+- Velg liste eller tidslinje. **Statistikk** viser alle registrerte oppføringer. Velg år, sektor, datatype eller status for å åpne et nytt utvalg i registeret. Minigrafene viser antall oppføringer per hendelsesår med egen skala per graf.
+- **Sammenlign** viser to oppføringer side om side. Programmet varsler om mulig overlapp når begge har samme `related_event`.
+- Bokmerker lagrer bare oppførings-ID-er i nettleserens `localStorage`. Hvis lagring ikke er tilgjengelig, holdes de i minnet. **Kopier lenke** deler kun adressen til hendelsen.
+- **Sikkerhetsråd** lager en sjekkliste fra valgte datatyper. Hver hendelse har også en tilpasset sjekkliste. Valg og avkryssinger lagres ikke på enheten.
+
+Fingeravtrykket er en tegnet illustrasjon. Siden ber aldri om biometriske data. Skrifttypen [Inter](assets/fonts/OFL.txt) og [Lucide-ikonene](assets/lucide-license.txt) lastes fra samme nettsted.
 
 ## Kjør lokalt
 
@@ -32,6 +43,8 @@ python3 -m pip install -r requirements-dev.txt
 python3 scripts/validate.py
 node --check assets/app.js
 ```
+
+For grensesnitttestene kjører du `python3 -m pip install 'playwright>=1.50,<2'` og `python3 scripts/test_ui.py`. Kjør `python3 -m playwright install chromium` hvis Chrome ikke er installert. Testene starter en lokal server og bruker en egen nettleserprofil.
 
 ## GitHub Pages
 
