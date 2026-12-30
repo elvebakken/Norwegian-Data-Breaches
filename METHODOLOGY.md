@@ -34,3 +34,9 @@ Ikke last inn, lagre, indeksere, gjengi eller lenke til lekkasjedumper, stjålne
 Råd er generelle og datatypestyrte, med egne kildebaserte virksomhetsråd hvis tilgjengelig. Merk betingede råd; anbefal tiltak som er relevante for den konkrete risikoen, og ikke påstå at misbruk er påvist. Følg offisiell informasjon fra virksomheten, banken, politiet eller Datatilsynet.
 
 Oppdater eller korriger oppføringer når ny, pålitelig informasjon foreligger. Endringer er sporbare i Git. Dersom en påstand ikke lenger kan underbygges, korriger status eller fjern oppføringen. Bruk offentlig rettelsesmal uten inkludering av enkeltpersoners data.
+
+## Påstått av trusselaktør
+
+[data/claims.json](data/claims.json) gjengir metadata fra et RansomLook-utdrag gjennomgått 30. desember 2026. 24 rader ga 23 oppføringer etter sammenslåing av to navnevarianter for Avant IT. Dato er oppføringsdato. Gruppen er angitt av oversikten. Uavhengige kilder må dokumentere hendelsen før den kan inngå i registeret. En annen tjeneste som gjengir samme påstand er ingen bekreftelse.
+
+Fritekstsøket viser disse treffene separat. Hendelsesfiltre og statistikk omfatter bare hovedregisteret. Feltet `context` viser til en dokumentert hendelse hos virksomheten og innebærer ingen bekreftelse av aktør eller sammenheng. Behold ukjente virksomheter anonyme. Dokumenter avkreftelser og korrigeringer i samme oppføring.

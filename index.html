@@ -11,8 +11,8 @@
   <link rel="icon" href="./assets/mark.svg?v=3">
   <link rel="preload" href="./assets/fonts/inter-400.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="./assets/fonts/inter-700.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="./assets/style.css?v=3.2">
-  <script defer src="./assets/app.js?v=3"></script>
+  <link rel="stylesheet" href="./assets/style.css?v=4">
+  <script defer src="./assets/app.js?v=4"></script>
   <script defer src="./assets/identity.js?v=3"></script>
 </head>
 <body>
@@ -88,9 +88,14 @@
         <div id="results"></div>
       </div>
       <div id="empty" class="empty" hidden>
-        <div data-icon="SearchX"></div><h3>Ingen treff</h3><p>Prøv et annet søkeord eller fjern et filter.</p>
+        <div data-icon="SearchX"></div><h3>Ingen treff i dokumenterte hendelser</h3><p>Prøv et annet søkeord eller fjern et filter.</p>
         <button id="clear-empty">Vis alle hendelser</button>
       </div>
+      <details id="claims" hidden>
+        <summary id="claim-count"></summary>
+        <p>RansomLook gjengir påstander fra trusselaktører. Datoen viser når påstanden ble registrert. Verken innbrudd, ansvar eller norske konsekvenser er bekreftet av en slik oppføring alene. Påstandene telles ikke i statistikken.</p>
+        <div id="claim-list"></div>
+      </details>
       <div class="list-end">
         <p data-icon="LockKeyhole">Søk behandles lokalt. Registeret inneholder ingen lekkede personopplysninger.</p>
         <a href="https://github.com/elvebakken/Norwegian-Data-Breaches/issues/new/choose" target="_blank" rel="noopener noreferrer" data-icon="Plus">Tips om en hendelse</a>

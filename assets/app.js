@@ -263,8 +263,30 @@ function matches(i,query) {
     (!$("dataType").value || types.includes($("dataType").value)) &&
     (!$("sourceType").value || i.sources.some(s=>s.type===$("sourceType").value));
 }
+let claims = [];
+function renderClaims(query) {
+  const section=$("claims");
+  const rows=filters.some(k=>$(k).value) ? [] : claims.filter(c=>{
+    const text=normalize([c.title,c.group,c.date,byId.get(c.context)?.organization].join(" "));
+    return query.split(/\s+/).every(word=>text.includes(word));
+  });
+  section.hidden=!rows.length;
+  section.open=!!query && !!rows.length;
+  $("claim-count").textContent="Påstått av trusselaktør · "+rows.length+(rows.length===1?" ubekreftet oppføring":" ubekreftede oppføringer");
+  $("claim-list").replaceChildren(...rows.map(c=>{
+    const item=add(el("article"),el("strong","",c.title),
+      el("p","muted",c.group+" · "+formatDate(c.date)));
+    if(c.note) item.append(el("p","",c.note));
+    if(c.response) item.append(link("Les virksomhetens svar hos Digi ↗",c.response,true));
+    const record=byId.get(c.context);
+    if(record) item.append(link("Dokumentert hendelse · "+record.incident_year,"#hendelse/"+record.id));
+    return item;
+  }));
+}
+
 function renderList() {
   const query=normalize($("search").value).trim();
+  renderClaims(query);
   const visible=incidents.filter(i=>matches(i,query));
   const sort=$("sort").value;
   if(sort==="name")timeline=false;
@@ -594,5 +616,9 @@ if("scrollRestoration" in history)history.scrollRestoration="manual";
 for(const node of all("[data-icon]")) node.prepend(icon(node.dataset.icon));
 Promise.all([fetch("./data/incidents.json"),fetch("./data/taxonomy.json")])
   .then(async responses=>{if(responses.some(r=>!r.ok))throw Error("Could not load register");return Promise.all(responses.map(r=>r.json()));})
-  .then(([data,terms])=>{if(data.schema_version!==1||!Array.isArray(data.incidents))throw Error("Data format");incidents=data.incidents;taxonomy=terms;setup();})
+  .then(([data,terms])=>{if(data.schema_version!==1||!Array.isArray(data.incidents))throw Error("Data format");incidents=data.incidents;taxonomy=terms;setup();
+    fetch("./data/claims.json").then(r=>r.json()).then(data=>{
+      claims=data.claims;
+      renderClaims(normalize($("search").value).trim());
+    }).catch(err=>console.warn("RansomLook:",err));})
   .catch(err=>{console.error("Register:",err);$("result-count").textContent="–";$("error").hidden=false;});

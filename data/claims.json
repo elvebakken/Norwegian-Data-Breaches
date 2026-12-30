@@ -1,0 +1,140 @@
+{
+  "source": "RansomLook",
+  "reviewed": "2026-12-30",
+  "claims": [
+    {
+      "title": "Langset",
+      "group": "The Gentlemen",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Eviny",
+      "group": "N0N",
+      "date": "2026-12-02",
+      "note": "Eviny opplyser at undersøkelser med eksterne fagmiljøer ikke ga indikasjoner på datatyveri.",
+      "response": "https://www.digi.no/sikkerhet/hackere-truer-eviny/7191161"
+    },
+    {
+      "title": "Company #279",
+      "group": "N0N",
+      "date": "2026-11-25",
+      "note": "Anonym oppføring. Virksomheten er ikke identifisert."
+    },
+    {
+      "title": "Serit CC",
+      "group": "The Gentlemen",
+      "date": "2026-10-26"
+    },
+    {
+      "title": "JOSO",
+      "group": "Deadlock",
+      "date": "2026-06-15"
+    },
+    {
+      "title": "Nordfjord Hotell",
+      "group": "Nova",
+      "date": "2026-05-19"
+    },
+    {
+      "title": "Jumbo Transport",
+      "group": "The Gentlemen",
+      "date": "2026-04-19",
+      "note": "Oppføringen gjelder et dansk selskap. Norsk berøring er uavklart."
+    },
+    {
+      "title": "SATS Sports Club Sweden",
+      "group": "The Gentlemen",
+      "date": "2026-04-06",
+      "context": "2026-sats",
+      "note": "Oppføringen gjelder Sverige. En kobling til SATS’ norske varsel er ikke dokumentert."
+    },
+    {
+      "title": "Wilhelmsen.com",
+      "group": "Lockbit5",
+      "date": "2026-02-20",
+      "context": "2026-wilhelmsen-ship-management"
+    },
+    {
+      "title": "DCSNORWAY.COM",
+      "group": "Clop",
+      "date": "2026-01-30"
+    },
+    {
+      "title": "Dynamic Precision Sverige",
+      "group": "Qilin",
+      "date": "2025-10-12",
+      "note": "Det er uklart om den norske virksomheten er berørt."
+    },
+    {
+      "title": "STS Alpresor (alpresor.se)",
+      "group": "Qilin",
+      "date": "2025-08-04",
+      "note": "Det er uklart om norske reisende er berørt."
+    },
+    {
+      "title": "Narvik Havn (narvikhavn.no)",
+      "group": "Teamxxx",
+      "date": "2025-06-10",
+      "context": "2025-narvik-havn"
+    },
+    {
+      "title": "Datatrykk (Norway)",
+      "group": "Nightspire",
+      "date": "2025-06-07"
+    },
+    {
+      "title": "Lars Myhre Østfold AS",
+      "group": "Nightspire",
+      "date": "2025-06-07"
+    },
+    {
+      "title": "Norgeshus",
+      "group": "Sarcoma",
+      "date": "2025-06-02",
+      "context": "2023-norgeshus",
+      "note": "Et tidligere innbrudd er dokumentert. Ingen sikker kobling til denne påstanden."
+    },
+    {
+      "title": "ARRCO LSM",
+      "group": "Ralord",
+      "date": "2025-04-15"
+    },
+    {
+      "title": "Sigmund Espeland AS",
+      "group": "8Base",
+      "date": "2024-05-13"
+    },
+    {
+      "title": "Avant IT Norway",
+      "group": "Ransomhub",
+      "date": "2024-03-28",
+      "context": "2024-avant-it",
+      "source_rows": 2
+    },
+    {
+      "title": "NBBL",
+      "group": "8Base",
+      "date": "2024-01-31",
+      "context": "2024-nbbl"
+    },
+    {
+      "title": "IKM",
+      "group": "Alphv",
+      "date": "2023-10-08",
+      "context": "2023-ikm"
+    },
+    {
+      "title": "Go-Ahead Group",
+      "group": "Dunghill",
+      "date": "2023-09-26",
+      "note": "Det er uklart om norske togoperasjoner er berørt."
+    },
+    {
+      "title": "GK.no",
+      "group": "Hive",
+      "date": "2022-01-25",
+      "context": "2021-gk",
+      "note": "GK bekreftet datatyveri i 2021. Det er uklart om oppføringen gjelder samme hendelse."
+    }
+  ]
+}

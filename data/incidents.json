@@ -1132,6 +1132,53 @@
       "last_reviewed": "2026-12-30"
     },
     {
+      "id": "2026-wilhelmsen-ship-management",
+      "organization": "Wilhelmsen Ship Management",
+      "sector": "Transport",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-02",
+      "incident_type": "ransomware",
+      "status": "confirmed",
+      "summary": "Angrepet rammet datamaskiner om bord på ett skip. Passopplysninger og informasjon om ansattes pårørende kom på avveie.",
+      "scope": "Ett skip. Antall berørte personer er ukjent.",
+      "data": {
+        "confirmed": [
+          "passport",
+          "personal_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring er ikke bekreftet i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Digi – Opplysninger om ansatte og pårørende",
+          "url": "https://www.digi.no/sikkerhet/stjal-informasjon-om-ansattes-parorende-fra-wilhelmsen-skip/3418040",
+          "type": "media",
+          "note": "Bygger på innsyn i avviksmeldingen til Datatilsynet."
+        },
+        {
+          "title": "Digi – Løsepengeangrep mot Wilhelmsen",
+          "url": "https://www.digi.no/sikkerhet/shippinggigant-utsatt-for-ransomware/2984689",
+          "type": "media",
+          "note": "Selskapet avgrenser angrepet til ett skip."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
       "id": "2025-visma-oppslag-juridisk",
       "organization": "Visma Software Nordic",
       "sector": "IT",
@@ -1342,6 +1389,52 @@
       "last_reviewed": "2026-12-30"
     },
     {
+      "id": "2025-narvik-havn",
+      "organization": "Narvik Havn",
+      "sector": "Transport",
+      "organization_type": "public",
+      "incident_year": 2025,
+      "publicly_reported": "2025-06",
+      "incident_type": "ransomware",
+      "status": "confirmed",
+      "summary": "I mars ble to servere kryptert. Havnedirektøren bekreftet at angriperne kopierte eldre dokumenter og skannede filer.",
+      "scope": "Om lag 10 GB kopiert. Antall personer er ukjent.",
+      "data": {
+        "confirmed": [
+          "business_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring er ikke bekreftet i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "VG / NTB – Narvik havn rammet av datainnbrudd",
+          "url": "https://www.vg.no/nyheter/i/MneW3B/narvik-havn-rammet-av-datainnbrudd",
+          "type": "media",
+          "note": "Havnedirektøren bekrefter uthenting og omfang."
+        },
+        {
+          "title": "Digi – Datainnbrudd i Narvik havn",
+          "url": "https://www.digi.no/datainnbrudd/narvik-havn-rammet-av-datainnbrudd/3567631",
+          "type": "media",
+          "note": "Kryptering og krav om løsepenger."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
       "id": "2024-lingalaks",
       "organization": "Lingalaks",
       "sector": "Havbruk",
@@ -1435,6 +1528,44 @@
       "last_reviewed": "2026-12-30"
     },
     {
+      "id": "2023-norgeshus",
+      "organization": "Norgeshus",
+      "sector": "Bygg og anlegg",
+      "organization_type": "company",
+      "incident_year": 2023,
+      "publicly_reported": "2024-05-07",
+      "incident_type": "ransomware",
+      "status": "confirmed",
+      "summary": "Etter et innbrudd ble tilgangen solgt videre. En annen aktør utløste løsepengevirus i november. Selskapet kunne ikke bekrefte at filer var spredt.",
+      "scope": "Antall berørte og eventuelt datauttak er ukjent.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring er ikke bekreftet i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Digi – Norgeshus om innbruddet og videresalg av tilgang",
+          "url": "https://www.digi.no/sikkerhet/hackere-slo-til-mot-norgeshus-sa-ble-tilgangen-solgt-videre-forst-etter-en-maned-gikk-systemene-ned-for-telling/2948994",
+          "type": "media",
+          "note": "Dokumenterer innbruddet før omtalen i 2024. Kobling til en påstand fra 2025 er ikke påvist."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
       "id": "2024-norwegian-sfs",
       "organization": "Norwegian",
       "sector": "Reiseliv",
@@ -1470,6 +1601,44 @@
           "url": "https://www.digi.no/sikkerhet/personinformasjon-om-minst-16000-norwegian-kunder-pa-avveie/3263267",
           "type": "media",
           "note": "Medieomtale av avviksmeldingen og omfang."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2024-avant-it",
+      "organization": "Avant IT",
+      "sector": "IT",
+      "organization_type": "company",
+      "incident_year": 2024,
+      "publicly_reported": "2024-04-03",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Angripere fikk tilgang til en begrenset del av nettverket i påsken. Ifølge daglig leder var ingen kunder direkte berørt.",
+      "scope": "Det er ukjent hvilke opplysninger angriperne kan ha kopiert.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring er ikke bekreftet i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Digi – Norsk IT-leverandør hacket i påsken",
+          "url": "https://www.digi.no/datainnbrudd/norsk-it-leverandor-hacket-i-pasken-vi-bygger-ikke-den-gamle-serveren-opp-igjen/3544419",
+          "type": "media",
+          "note": "Ledelsen beskriver innbruddet og avgrenser kundekonsekvensene."
         }
       ],
       "last_reviewed": "2026-12-30"
@@ -1554,6 +1723,82 @@
           "url": "https://www.datatilsynet.no/regelverk-og-verktoy/lover-og-regler/avgjorelser-fra-datatilsynet/2024/overtredelsesgebyr-til-universitetet-i-agder/",
           "type": "authority",
           "note": "Vedtak, opplysningskategorier og omfang."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2024-nbbl",
+      "organization": "Norske Boligbyggelags Landsforbund (NBBL)",
+      "sector": "Bolig",
+      "organization_type": "other",
+      "incident_year": 2024,
+      "publicly_reported": "2024-01-25",
+      "incident_type": "ransomware",
+      "status": "possible",
+      "summary": "NBBL oppdaget et løsepengeangrep 21. januar. Da organisasjonen varslet offentlig, undersøkte den fortsatt hvilke opplysninger angriperne kunne ha fått tilgang til.",
+      "scope": "Antall berørte og datatyper er ikke avklart.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring er ikke bekreftet i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "NBBL er rammet av dataangrep",
+          "url": "https://www.nbbl.no/aktuelt/25-01-2024-nbbl-er-rammet-av-dataangrep/",
+          "type": "official",
+          "note": "NBBLs egen melding om angrepet og usikkerheten rundt datatilgang."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2023-ikm",
+      "organization": "IKM Gruppen",
+      "sector": "Industri",
+      "organization_type": "company",
+      "incident_year": 2023,
+      "publicly_reported": "2023-12-22",
+      "incident_type": "ransomware",
+      "status": "possible",
+      "summary": "Digi omtaler IKM Gruppen som rammet av en gruppe som bruker utpressingsvirus. Det er uklart hvilke data som kan ha vært eksponert.",
+      "scope": "Ukjent omfang og ukjente datatyper.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring er ikke bekreftet i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Digi – Omtale av angrepet mot IKM Gruppen",
+          "url": "https://www.digi.no/utpressingsvare/hackergruppe-gjenerobret-kontrollen-over-egen-beslaglagte-nettside/3631136",
+          "type": "media",
+          "note": "Omtaler IKM som tidligere rammet, uten å fastslå datauttak."
         }
       ],
       "last_reviewed": "2026-12-30"
@@ -1930,6 +2175,52 @@
           "url": "https://www.datatilsynet.no/regelverk-og-verktoy/lover-og-regler/avgjorelser-fra-datatilsynet/2022/gebyr-til-lillestrom-kommune/",
           "type": "authority",
           "note": "Datatilsynets vedtak om publiseringen."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2021-gk",
+      "organization": "GK Gruppen",
+      "sector": "Bygg og anlegg",
+      "organization_type": "company",
+      "incident_year": 2021,
+      "publicly_reported": "2021-07",
+      "incident_type": "ransomware",
+      "status": "confirmed",
+      "summary": "GK bekreftet at data ble stjålet fra serverne i juli. Konsernet varslet Datatilsynet fordi personopplysninger kunne være berørt.",
+      "scope": "Ukjent mengde data og ukjent antall berørte.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "personal_data"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring er ikke bekreftet i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "E24 – GK bekrefter datatyveri",
+          "url": "https://e24.no/teknologi/i/jzXoq0/entreprenoerkonsern-hacket-data-er-stjaalet",
+          "type": "media",
+          "note": "Selskapet bekrefter at data ble stjålet."
+        },
+        {
+          "title": "SecurityWorldMarket – Dataangrep mot GK",
+          "url": "https://www.securityworldmarket.com/no/Nyheter/Bedriftsnyheter/gk-har-blitt-utsatt-for-et-dataangrep",
+          "type": "media",
+          "note": "Omtaler risiko for personopplysninger og varsling."
         }
       ],
       "last_reviewed": "2026-12-30"

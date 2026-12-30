@@ -511,3 +511,10 @@ dialog::backdrop{background:#03080dcc;backdrop-filter:blur(5px)}
   #advanced{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important}}
+
+#claims{margin:20px 0;border:1px solid #394456;border-radius:14px;padding:16px;background:var(--card);overflow-wrap:anywhere}
+#claims summary{cursor:pointer;color:#ffcc82;font-weight:700}
+#claims p{margin:8px 0;line-height:1.55;font-size:14px}
+#claim-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px;margin-top:18px}
+#claim-list article{border-top:1px solid #394456;padding:14px 0}
+#claim-list a{display:block;color:#84c5ff;font-size:14px}

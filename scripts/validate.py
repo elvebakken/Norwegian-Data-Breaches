@@ -48,3 +48,18 @@ if set(taxonomy["data_types"])!=set(schema["properties"]["incidents"]["items"]["
     errors.append("taxonomy changed: regenerate schema")
 if errors: sys.exit("\n".join(errors))
 print(f"OK — {len(seen)} records; schema, dates, IDs, data categories, sources and attribution validated.")
+
+claims = load("data/claims.json")
+keys = set()
+for row in claims["claims"]:
+    key = (row["title"].casefold(), row["group"].casefold(), date.fromisoformat(row["date"]))
+    if not all(key) or key in keys or key[2] > date.fromisoformat(claims["reviewed"]):
+        sys.exit(f"Invalid or duplicate claim: {key}")
+    keys.add(key)
+    if "context" in row and row["context"] not in seen:
+        sys.exit(f"Unknown context: {key}")
+    if "response" in row:
+        url = urlsplit(row["response"])
+        if url.scheme != "https" or not url.hostname or url.hostname.endswith(".onion") or url.username:
+            sys.exit(f"Invalid response URL: {key}")
+print(f"OK — {len(keys)} separate claims.")
