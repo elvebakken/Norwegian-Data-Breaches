@@ -17,6 +17,8 @@ Målet er at publikum skal kunne finne en hendelse, forstå hva som kan være be
 
 Første kartlegging er ikke en fullstendig historikk. Ikke alle brudd er offentlig kjent. Ukjent status betyr ikke at informasjonen er trygg. Antall kunder, kontoer, dokumenter, personer og oppføringer er ulike måleenheter, og skal ikke summeres.
 
+Ved ett felles leverandørbrudd kan feltet `affected_organizations` liste virksomheter som kildene knytter til hendelsen. Navnene vises under omfang og kan søkes opp. Listen gir ingen ekstra hendelser i statistikken.
+
 ## Bruk registeret
 
 - Trykk `/` for å gå til søk. Søk etter en virksomhet, leverandør, datatype eller navngitt aktør. Aktørens attribusjon og forbehold står på hendelsessiden.

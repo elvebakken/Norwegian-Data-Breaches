@@ -52,6 +52,9 @@ def exercise(page, url):
     results = get("#results .record")
     expect(results).to_have_count(len(rows))
     check_width(page)
+    for name in ("Bergans", "Active Brands", "Upstairs Stryn"):
+        get("#search").fill(name)
+        expect(results.filter(has_text="Front Systems AS")).to_have_count(1)
     get("#search").fill("Eviny")
     expect(get("#claim-list article")).to_have_count(1)
     expect(get("#claim-list")).to_contain_text("indikasjoner på datatyveri")

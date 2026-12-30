@@ -285,6 +285,11 @@
               }
             }
           },
+          "affected_organizations": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": { "type": "string", "pattern": "\\S" }
+          },
           "supplier": {
             "type": [
               "string",

@@ -2,6 +2,77 @@
   "schema_version": 1,
   "incidents": [
     {
+      "id": "2026-front-systems",
+      "organization": "Front Systems AS",
+      "sector": "Kassasystemer",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-11-11",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "5. november 2026 fikk uvedkommende tilgang til kassasystemet Front Systems i rundt fire timer og hentet ut data. EG opplyser at tilgangen er stengt og saken politianmeldt.",
+      "scope": "EG anslår at uttrekket utgjorde 0,2 % av produksjonsdatabasen. Antall personer er ukjent. EG nevner navn og e-post som mulig berørt. Active Brands nevner også telefonnummer, adresse og fødselsdato. For Upstairs Stryn gjelder varselet kunder registrert i den fysiske butikken.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "name",
+          "email",
+          "phone",
+          "address",
+          "birth_date",
+          "employment",
+          "gift_card"
+        ],
+        "not_affected": [
+          "payment_card"
+        ]
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen dokumentert informasjon om videre publisering i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Active Brands og Upstairs Stryn ber kunder være på vakt mot svindel. Vær særlig skeptisk til e-post, SMS og telefoner der noen ber om betaling, passord eller personopplysninger.",
+      "sources": [
+        {
+          "title": "EG om datainnbruddet hos Front Systems",
+          "url": "https://egsoftware.com/no/detaljhandel-engros/front-systems/pressemeldinger/informasjon-om-datainnbrudd-hos-front-systems",
+          "type": "official",
+          "note": "Bekrefter uttrekket og opplyser at systemet ikke lagrer kredittkortinformasjon."
+        },
+        {
+          "title": "Active Brands – kundevarsel",
+          "url": "https://activebrands.com/front-systems-incident",
+          "type": "official",
+          "note": "Oppgir mulige datatyper og råd mot svindel."
+        },
+        {
+          "title": "Upstairs Stryn – informasjon om datainnbrot",
+          "url": "https://www.upstairsstryn.no/informasjon-om-datainnbrot",
+          "type": "official",
+          "note": "Avgrenser varselet til fysisk butikk og utelukker betalingsopplysninger."
+        },
+        {
+          "title": "NTB i Bergens Tidende om norske kleskjeder",
+          "url": "https://www.bt.no/innenriks/i/lM1B59/opplysninger-om-ansatte-og-kunder-i-norske-kleskjeder-kan-vaere-paa-avveie",
+          "type": "media",
+          "note": "Omtaler Bergans og mulig eksponering av personalopplysninger, gavekort og tilgodelapper."
+        }
+      ],
+      "last_reviewed": "2026-12-30",
+      "affected_organizations": [
+        "Bergans",
+        "Active Brands",
+        "Upstairs Stryn"
+      ]
+    },
+    {
       "id": "2026-dnb-finans",
       "organization": "DNB Finans",
       "sector": "Finans",

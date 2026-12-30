@@ -253,7 +253,7 @@ function reset(draw=true) {
 }
 function matches(i,query) {
   const types=$("evidence").value ? i.data.confirmed : [...i.data.confirmed,...i.data.possible];
-  const haystack=normalize([i.organization,i.sector,i.supplier,i.related_event,i.summary,i.scope,i.incident_year,i.publicly_reported,
+  const haystack=normalize([i.organization,...(i.affected_organizations||[]),i.sector,i.supplier,i.related_event,i.summary,i.scope,i.incident_year,i.publicly_reported,
     i.actor.name,taxonomy.incident_types[i.incident_type],taxonomy.organization_types[i.organization_type],
     taxonomy.statuses[i.status],...types.map(dataLabel)].join(" "));
   const fields={year:String(i.incident_year),sector:i.sector,orgType:i.organization_type,kind:i.incident_type,status:i.status,publication:i.publication.status};
@@ -566,6 +566,9 @@ function renderDetail(i){
   const risk=panel("Hva bør du gjøre?","ListChecks",el("p","muted","Generelle råd basert på berørte datatyper. Avkryssinger gjelder mens du har hendelsen åpen."),adviceFor(i));
   if(i.organization_advice)risk.append(add(el("div","detail-note"),el("strong","","Råd og oppfølging fra virksomheten"),el("p","",i.organization_advice)));
   const scope=panel("Omfang","Users",el("p","",i.scope),el("h3","","Hendelsestype"),el("p","",taxonomy.incident_types[i.incident_type]),i.supplier?el("h3","","Leverandør"):null,i.supplier?el("p","",i.supplier):null);
+  if(i.affected_organizations?.length) add(scope,
+    el("h3","","Berørte virksomheter"),
+    add(el("ul",""),...i.affected_organizations.map(name=>el("li","",name))));
   const sources=panel("Kilder og dokumentasjon","FileCheck2",sourceList(i),el("p","muted","Sist gjennomgått "+formatDate(i.last_reviewed)));
   const related=i.related_event?incidents.filter(o=>o.id!==i.id&&o.related_event===i.related_event):[];
   const relPanel=related.length?panel("Samme hendelse","Network",add(el("div","related-list"),...related.map(o=>titleLink(o.organization,"#hendelse/"+encodeURIComponent(o.id),"CornerDownRight"))),el("p","muted","Omfanget kan overlappe mellom virksomhetene.")):null;
