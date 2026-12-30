@@ -3092,6 +3092,280 @@
         }
       ],
       "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-deichman-planyo",
+      "organization": "Deichman",
+      "sector": "Kultur",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-23",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Uvedkommende fikk tilgang til personopplysninger og reservasjoner hos Planyo, som håndterer bestillinger for Deichman. Innbruddet startet 30. november og ble stanset 1. desember 2026.",
+      "scope": "Deichman fikk beskjed 21. desember og varslet 56 000 berørte kunder. Det kan dreie seg om bestillinger av rom, utstyr og besøk for skoler og barnehager.",
+      "data": {
+        "confirmed": [
+          "personal_data",
+          "purchase"
+        ],
+        "possible": [
+          "name",
+          "email",
+          "phone"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen dokumentert informasjon om videre publisering i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "Planyo",
+      "related_event": null,
+      "organization_advice": "Vær oppmerksom på mistenkelige e-poster, SMS-er og WhatsApp-meldinger. Unngå ukjente lenker og ikke betal krav du ikke kjenner igjen.",
+      "sources": [
+        {
+          "title": "NTB i Radio Stavanger – 56 000 bibliotekkunder rammet av datainnbrudd hos Deichman",
+          "url": "https://radiostavanger.no/?p=39787",
+          "type": "media",
+          "note": "Gjengir Deichmans opplysninger om tidslinje, berørte kunder, mulige datatyper og råd."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2025-ringsaker-extend",
+      "organization": "Ringsaker kommune",
+      "sector": "Offentlig forvaltning",
+      "organization_type": "public",
+      "incident_year": 2025,
+      "publicly_reported": "2025-07-07",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Angripere stjal informasjon fra kommunens kvalitetssystem EQS under løsepengeangrepet mot Extend.",
+      "scope": "Tyveriet omfattet blant annet navn, e-postadresser og tjenestested, hovedsakelig for ansatte. Antall berørte er ukjent. Avviksmeldinger og beredskapsplaner kan også være berørt.",
+      "data": {
+        "confirmed": [
+          "name",
+          "email",
+          "employment"
+        ],
+        "possible": [
+          "business_data"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen dokumentert informasjon om videre publisering i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "Extend AS / EQS",
+      "related_event": "2025-extend",
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Ringsaker kommune – Dataangrep mot internkontrollsystem",
+          "url": "https://www.ringsaker.kommune.no/artikler/2025/q3/2025-07-07-pressemelding-dataangrep-mot-internkontrollsystem",
+          "type": "official",
+          "note": "Kommunen beskriver hvilke opplysninger som ble stjålet og hvilke dokumenter som kan være berørt."
+        },
+        {
+          "title": "NTB i VG – Flere kommuner rammet av dataangrep",
+          "url": "https://www.vg.no/nyheter/i/OoxnQk/flere-kommuner-rammet-av-dataangrep",
+          "type": "media",
+          "note": "Navngir tre kommuner som ble rammet gjennom Extend."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2025-drammen-extend",
+      "organization": "Drammen kommune",
+      "sector": "Offentlig forvaltning",
+      "organization_type": "public",
+      "incident_year": 2025,
+      "publicly_reported": "2025-07-07",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Etter angrepet mot Extend vurderte kommunen at uvedkommende kan ha fått tak i alt innholdet i kvalitetssystemet EQS.",
+      "scope": "Mulig eksponering av rutinebeskrivelser, avvik og risikovurderinger. Kildene bekrefter ikke at opplysninger om identifiserbare personer ble stjålet.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "business_data"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen dokumentert informasjon om videre publisering i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "Extend AS / EQS",
+      "related_event": "2025-extend",
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Eikernytt – Kommunen rammet av hackerangrep",
+          "url": "https://www.eikernytt.no/2025/07/07/kommunen-rammet-av-hackerangrep-data-pa-avveie/",
+          "type": "media",
+          "note": "Gjengir Drammen kommunes foreløpige vurdering av omfanget."
+        },
+        {
+          "title": "NTB i VG – Flere kommuner rammet av dataangrep",
+          "url": "https://www.vg.no/nyheter/i/OoxnQk/flere-kommuner-rammet-av-dataangrep",
+          "type": "media",
+          "note": "Navngir tre kommuner som ble rammet gjennom Extend."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2025-kristiansand-extend",
+      "organization": "Kristiansand kommune",
+      "sector": "Offentlig forvaltning",
+      "organization_type": "public",
+      "incident_year": 2025,
+      "publicly_reported": "2025-07-07",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Angrepet mot Extend berørte bare en testdatabase for EQS i Kristiansand. Kommunen bekreftet at produksjonsdatabasen var uberørt.",
+      "scope": "Kommunen gjennomgikk testbasen og fant ingen sensitive personopplysninger. Det er ikke spesifisert hvilke enkeltopplysninger som kom på avveie.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen dokumentert informasjon om videre publisering i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "Extend AS / EQS",
+      "related_event": "2025-extend",
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Kristiansand kommune – Kvalitetssystemet ikke berørt",
+          "url": "https://www.kristiansand.kommune.no/aktuelt/2025/kvalitetssystemet-ikke-berort/",
+          "type": "official",
+          "note": "Kommunen skiller mellom testbasen og produksjonsbasen."
+        },
+        {
+          "title": "NTB i VG – Flere kommuner rammet av dataangrep",
+          "url": "https://www.vg.no/nyheter/i/OoxnQk/flere-kommuner-rammet-av-dataangrep",
+          "type": "media",
+          "note": "Navngir tre kommuner som ble rammet gjennom Extend."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2024-tibber",
+      "organization": "Tibber",
+      "sector": "Energi",
+      "organization_type": "company",
+      "incident_year": 2024,
+      "publicly_reported": "2024-11-12",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Tibber bekreftet at noen stjal opplysninger om kunder som kjøpte smarte produkter i selskapets tyske nettbutikk.",
+      "scope": "Have I Been Pwned oppgir rundt 50 000 e-postadresser. Dataene omfattet også navn, by, postnummer og samlet kjøpsbeløp. Kildene bekrefter ikke at norske kunder ble rammet. Tibber opplyste at kredittinformasjon og personnumre ikke var på avveie.",
+      "data": {
+        "confirmed": [
+          "name",
+          "email",
+          "postal_area",
+          "purchase"
+        ],
+        "possible": [],
+        "not_affected": [
+          "national_id"
+        ]
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen dokumentert informasjon om videre publisering i kildene."
+      },
+      "actor": {
+        "status": "reported",
+        "name": "888",
+        "detail": "Have I Been Pwned knytter hendelsen til 888. Attribusjonen er ikke bekreftet av Tibber i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "NTB i BT – Tibber bekrefter datainnbrudd – tyske kunder rammet",
+          "url": "https://www.bt.no/innenriks/i/pP9exE/tibber-bekrefter-datainnbrudd-tyske-kunder-rammet",
+          "type": "media",
+          "note": "Tibbers bekreftelse og geografiske avgrensning."
+        },
+        {
+          "title": "Have I Been Pwned – Tibber Data Breach",
+          "url": "https://haveibeenpwned.com/Breach/tibber",
+          "type": "other",
+          "note": "Oppgir antall e-postadresser, datatyper og attribusjon."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2024-avarn-security",
+      "organization": "Avarn Security AS",
+      "sector": "Tjenester",
+      "organization_type": "company",
+      "incident_year": 2024,
+      "publicly_reported": "2024-03-19",
+      "incident_type": "ransomware",
+      "status": "possible",
+      "summary": "Avarn Security bekreftet et løsepengeangrep 22. februar 2024. Selskapet isolerte en server for fjerntjenester og stanset angrepet samme morgen.",
+      "scope": "Skadevare rammet enkelte kunder. Avarn oppga ikke antall berørte eller om uvedkommende fikk tilgang til personopplysninger.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen dokumentert informasjon om videre publisering i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Avarn Security – Respons på og håndtering av løsepengevirusangrep",
+          "url": "https://www.avarnsecurity.no/aktuelt/respons-pa--og-handtering-av--losepengevirusangrep/",
+          "type": "official",
+          "note": "Selskapets redegjørelse 19. mars 2024 bekrefter angrepet og beskriver konsekvenser for kunder."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
     }
   ]
 }
