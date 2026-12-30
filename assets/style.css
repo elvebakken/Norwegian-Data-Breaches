@@ -119,9 +119,9 @@ kbd{border:1px solid #354557;border-radius:5px;font:13px/21px ui-monospace,monos
 .select select option{background:var(--card);color:var(--ink)}
 .select .ico{position:absolute;left:12px;pointer-events:none;color:var(--muted);width:16px;height:16px}
 .select:after{content:"";position:absolute;right:13px;width:6px;height:6px;transform:translateY(-2px) rotate(45deg);border-bottom:1.5px solid var(--muted);border-right:1.5px solid var(--muted);pointer-events:none}
-.select:has(#year){width:130px}
-.select:has(#sector){width:165px}
-.select:has(#dataType){width:177px}
+.select:where(:has(#year)){width:130px}
+.select:where(:has(#sector)){width:165px}
+.select:where(:has(#dataType)){width:177px}
 .sort{margin-left:auto;width:163px}
 #more{white-space:nowrap}
 #more .ico{color:var(--muted)}
