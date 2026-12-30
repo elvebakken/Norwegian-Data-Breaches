@@ -10,4 +10,6 @@
 
 **Ikke del** lekkede data, personopplysninger om enkeltpersoner, passord, tekniske tilgangsdetaljer eller lenker til lekkasjer. Rapportér kun offentlig hendelsesinformasjon. Ved innsyn eller spørsmål om dine egne opplysninger kontakt den berørte virksomheten.
 
+For direkte kundevarsler (`customer_notice`), følg [kravene til anonymisering og kildekontroll](METHODOLOGY.md#direkte-kundevarsel) før du laster opp noe.
+
 Du kan også bruke GitHub Issues for å foreslå en ny hendelse eller rettelse.

@@ -27,6 +27,10 @@ Alle felter i [malen](templates/incident.json) må foreligge. Bruk ISO-dato med 
 
 Legg ved minst én offentlig, etterprøvbar kilde per hendelse. Kildetype: `official` (virksomhetens egen redegjørelse, inklusive NTB/Mynewsdesk), `authority` (tilsyn, myndighet), `media` (journalistikk), `other` (annen egnet kilde). Feltet `note` forklarer hvilke påstander kilden dekker. Skill indirekte omtale av selskapets uttalelse fra primærkilde. Siter med lenke, bruk eget språk, unngå omfattende direkte sitater.
 
+### Direkte kundevarsel
+
+Bruk `customer_notice` for et kundevarsel som kan leses i en offentlig, anonymisert kopi. Innhent tillatelse til publisering og fjern mottakerdata, personlige lenker og metadata. Oppgi hva som er kontrollert og om avsender eller innhold er uavhengig bekreftet. Flere bilder av samme varsel teller som én kilde. Bruk første dokumenterte offentlige omtale som `publicly_reported`. Dersom registeret først gjør varselet offentlig, oppgi dette i kildenotatet.
+
 ## Personvern og ansvarlig publisering
 
 Ikke last inn, lagre, indeksere, gjengi eller lenke til lekkasjedumper, stjålne persondata, individuelle opplysninger, innloggingsdetaljer eller angrepsinfrastruktur. Ikke søk etter berørte personer eller autentiser om en persons opplysninger finnes i et brudd. Kun offentlig hendelsesmetadata og defensive råd. Bruk ikke offentliggjøring av lekkasjer som oppfordring til å oppsøke dem.

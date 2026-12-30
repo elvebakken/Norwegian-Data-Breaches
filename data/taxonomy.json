@@ -62,7 +62,7 @@
   "actor_status":{"official":"Offentlig attribusjon","reported":"Rapportert, ikke uavhengig bekreftet","unknown":"Ukjent aktør","not_applicable":"Ikke et attribuert angrep"},
   "incident_types":{"intrusion":"Datainnbrudd","ransomware":"Løsepengeangrep","supplier":"Leverandørhendelse","access_error":"Tilgangs- / publiseringsfeil","physical_loss":"Tap av fysisk enhet","other":"Annet sikkerhetsbrudd"},
   "organization_types":{"company":"Bedrift","public":"Offentlig virksomhet","other":"Annen organisasjon"},
-  "source_types":{"official":"Virksomhetens egen informasjon","authority":"Myndighet / tilsyn","media":"Redaktørstyrt eller journalistisk omtale","other":"Annen dokumentert kilde"},
+  "source_types":{"customer_notice":"Direkte kundevarsel","official":"Virksomhetens egen informasjon","authority":"Myndighet / tilsyn","media":"Redaktørstyrt eller journalistisk omtale","other":"Annen dokumentert kilde"},
   "advice_sources":[
     {"title":"Datatilsynet – forebygg og oppdag identitetstyveri","url":"https://www.datatilsynet.no/personvern-pa-ulike-omrader/internett-og-apper/id-tyveri/oppdage-forebygge/"},
     {"title":"Datatilsynet – råd ved ID-tyveri","url":"https://www.datatilsynet.no/personvern-pa-ulike-omrader/internett-og-apper/id-tyveri/rad-til-deg-som-er-utsatt-for-id-tyveri/"},
