@@ -35,7 +35,11 @@ def check_width(page):
     """The plot can scroll internally on narrow screens, the page should not."""
     page.evaluate("document.fonts.ready")
     width, content = page.evaluate("[innerWidth, document.documentElement.scrollWidth]")
-    assert content <= width + 1, (page.url, width, content)
+    if content > width + 1:
+        items = page.evaluate("""[...document.body.querySelectorAll('*')].filter(n =>
+          n.getBoundingClientRect().right > innerWidth + 1 && !n.closest('.year-chart')
+        ).slice(0, 12).map(n => [n.tagName, n.id, n.className, n.getBoundingClientRect().right])""")
+        raise AssertionError((page.url, width, content, items))
 
 
 def exercise(page, url):
