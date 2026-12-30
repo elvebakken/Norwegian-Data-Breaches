@@ -44,6 +44,7 @@ function setup() {
   byId = new Map(incidents.map(i=>[i.id,i]));
   const years = [...new Set(incidents.map(i=>i.incident_year))].sort((a,b)=>b-a);
   options("year",years.map(y=>[String(y),String(y)]));
+  renderYearChart(years);
   options("orgType",Object.entries(taxonomy.organization_types));
   options("dataType",Object.entries(taxonomy.data_types).map(([k,v])=>[k,v.label]).sort((a,b)=>a[1].localeCompare(b[1],"nb")));
   options("status",Object.entries(taxonomy.statuses));
@@ -66,6 +67,28 @@ function setup() {
   taxonomy.advice_sources.forEach((s,i)=>{if(i) $("advice-links").append(document.createTextNode(" · "));$("advice-links").append(link(s.title,s.url,true));});
   window.addEventListener("hashchange",route); renderList(); route();
 }
+function renderYearChart(years) {
+  const chart = $("year-chart");
+  const counts = [...years].sort((a,b)=>a-b).map(year=>[year,incidents.filter(i=>i.incident_year===year).length]);
+  const max = Math.max(1,...counts.map(([,count])=>count));
+  chart.style.setProperty("--years", String(counts.length || 1));
+  chart.replaceChildren(...counts.map(([year,count])=>{
+    const button=el("button","chart-year");
+    button.type="button";
+    button.dataset.year=String(year);
+    button.setAttribute("aria-label",year+": "+count+" hendelsesoppføringer. Filtrer etter år.");
+    button.setAttribute("aria-pressed","false");
+    button.title=year+": "+count+" hendelsesoppføringer";
+    const bar=el("span","chart-bar");
+    bar.style.setProperty("--bar",Math.max(2,count/max*88)+"px");
+    add(button,add(el("span","chart-track"),el("span","chart-value",count),bar),el("span","chart-label","’"+String(year).slice(-2)));
+    button.addEventListener("click",()=>{
+      $("year").value=$("year").value===String(year)?"":String(year);
+      renderList();
+    });
+    return button;
+  }));
+}
 function matches(i, query) {
   const types = [...i.data.confirmed,...i.data.possible];
   const haystack = normalize([i.organization,i.sector,i.supplier,i.related_event,i.summary,i.scope,i.incident_year,i.publicly_reported,
@@ -80,6 +103,7 @@ function matches(i, query) {
 }
 const newest = (a,b)=>b.incident_year-a.incident_year||b.publicly_reported.localeCompare(a.publicly_reported)||a.organization.localeCompare(b.organization,"nb");
 function renderList(){
+  for(const button of $("year-chart").children) button.setAttribute("aria-pressed",String(button.dataset.year===$("year").value));
   const query=normalize($("search").value).trim();
   const visible=incidents.filter(i=>matches(i,query));
   const sort=$("sort").value;

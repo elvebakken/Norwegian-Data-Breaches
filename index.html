@@ -4,12 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Et åpent, kildebelagt register over kjente databrudd i norske virksomheter. Søk etter hendelser, datatyper og råd.">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#090e16">
 <meta name="referrer" content="no-referrer">
 <title>Norske databrudd – Åpent register</title>
-<link rel="icon" href="./assets/mark.svg">
-<link rel="stylesheet" href="./assets/style.css">
-<script defer src="./assets/app.js"></script>
+<link rel="icon" href="./assets/mark.svg?v=2">
+<link rel="stylesheet" href="./assets/style.css?v=2">
+<script defer src="./assets/app.js?v=2"></script>
 </head>
 <body>
 <a class="skip" href="#main">Hopp til innhold</a>
@@ -20,8 +21,11 @@
 <main id="main" class="shell">
   <section id="overview" aria-labelledby="hero-title">
     <div class="hero">
-      <div><div class="eyebrow"><span class="indicator"></span>Åpent og kildebelagt register</div><h1 id="hero-title">Norske databrudd,<br><span>samlet på ett sted.</span></h1><p>Finn dokumenterte hendelser, se hvilke opplysninger som er berørt, og få råd om hva du kan gjøre for å beskytte deg.</p></div>
-      <div class="hero-aside"><div class="small-rule"></div><strong>Du søker i hendelser, ikke i persondata.</strong><p>Registeret lagrer ikke lekkede data eller opplysninger om enkeltpersoner. Søkene behandles lokalt i nettleseren.</p></div>
+      <div><div class="eyebrow"><span class="indicator"></span>Åpent og kildebelagt register</div><h1 id="hero-title">Norske databrudd,<br><span>samlet på ett sted.</span></h1><p>Finn dokumenterte hendelser, se hvilke opplysninger som er berørt, og få råd om hvordan du kan beskytte deg.</p><p class="hero-privacy"><strong>Du søker i hendelser, ikke i persondata.</strong> Søkene behandles lokalt, og registeret inneholder ingen lekkede personopplysninger.</p></div>
+      <section class="activity" aria-labelledby="activity-heading">
+        <div class="activity-heading"><div><h2 id="activity-heading">Registrerte hendelser per år</h2><p>Velg et år for å filtrere registeret.</p></div></div>
+        <div id="year-chart" class="chart" role="group" aria-label="Filtrer registrerte hendelser etter år"></div>
+      </section>
     </div>
     <div class="stats" aria-label="Registerstatistikk">
       <div class="stat"><span>Hendelsesoppføringer</span><strong id="stat-total">–</strong><small>Dokumentert i registeret</small></div>
@@ -45,7 +49,7 @@
       </div>
       <div class="results-top"><p id="result-count" role="status" aria-live="polite">Laster registeret …</p><div class="result-actions"><button id="reset" type="button" class="text-button">Nullstill filtre</button><label class="sort-label">Sorter <select id="sort"><option value="recent">Nyeste først</option><option value="oldest">Eldste først</option><option value="name">Navn A–Å</option></select></label></div></div>
       <div class="record-table">
-        <div class="table-header" aria-hidden="true"><span>Virksomhet / hendelse</span><span>Berørte data</span><span>Status</span><span></span></div>
+        <div class="table-header" aria-hidden="true"><span>Virksomhet / hendelse</span><span>Berørte data</span><span>Bruddstatus</span><span>Publisering</span><span></span></div>
         <div id="results"></div>
         <p id="empty" class="empty" hidden>Ingen hendelser passer med søket eller filtrene.</p>
       </div>
