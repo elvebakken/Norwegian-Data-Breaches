@@ -3411,6 +3411,299 @@
         }
       ],
       "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2017-telemarksforsking",
+      "organization": "Telemarksforsking",
+      "sector": "Forskning",
+      "organization_type": "other",
+      "incident_year": 2017,
+      "publicly_reported": "2017",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Telemarksforsking meldte at noen hadde hentet ut personopplysninger fra intranettet. En oppfølgingsmelding omtalte innbruddet i en webapplikasjon.",
+      "scope": "Antall berørte personer er ukjent.",
+      "data": {
+        "confirmed": [
+          "personal_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Det er ukjent om opplysninger ble offentliggjort."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen aktør er identifisert i kildematerialet."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Avviksportalen – Datatilsynets sak 2017/779 – Telemarksforsking",
+          "url": "https://norske-postlister.no/avviksportalen/kategori/datainnbrudd",
+          "type": "other",
+          "note": "Journalpostene fra 7. og 16. juni beskriver uthentingen, men spesifiserer ikke opplysningene."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2016-funcom-forum",
+      "organization": "Funcom Oslo AS",
+      "sector": "Spill",
+      "organization_type": "company",
+      "incident_year": 2016,
+      "publicly_reported": "2016",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Funcom meldte om innbrudd i selskapets diskusjonsforum. Avviksmeldingen gjaldt e-postadresser, brukernavn og krypterte passord knyttet til forumkontoer.",
+      "scope": "Antall berørte forumkontoer er ukjent.",
+      "data": {
+        "confirmed": [
+          "email",
+          "username",
+          "password"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Det er ukjent om opplysninger ble offentliggjort."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen aktør er identifisert i kildematerialet."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Avviksportalen – Datatilsynets sak 2016/1354 – Funcom Oslo AS",
+          "url": "https://norske-postlister.no/avviksportalen/sak/2016/2016-1354",
+          "type": "other",
+          "note": "Journalposten fra 26. august beskriver forumkontoene og omtaler passordene som krypterte."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2016-opera-sync",
+      "organization": "Opera Software AS",
+      "sector": "Teknologi",
+      "organization_type": "company",
+      "incident_year": 2016,
+      "publicly_reported": "2016-08-26",
+      "incident_type": "intrusion",
+      "status": "possible",
+      "summary": "Uvedkommende fikk tilgang til Opera Sync. Opera opplyste at kontoinformasjon og passord kan ha blitt eksponert. Synkroniserte passord var kryptert, mens passord for innlogging var lagret som saltede hashverdier.",
+      "scope": "Antallet Sync-kontoer med eksponerte opplysninger er ukjent.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "email",
+          "username",
+          "password"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Det er ukjent om opplysninger ble offentliggjort."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen aktør er identifisert i kildematerialet."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Opera tilbakestilte passordene og ba brukerne endre passordet for Sync-kontoen.",
+      "sources": [
+        {
+          "title": "Opera – Opera server breach incident",
+          "url": "https://blogs.opera.com/security/2016/08/opera-server-breach-incident/",
+          "type": "official",
+          "note": "Opera bekrefter tilgang til Sync, forklarer passordlagringen og beskriver tiltakene."
+        },
+        {
+          "title": "Avviksportalen – Datatilsynets sak 2016/1358 – Opera Software AS",
+          "url": "https://norske-postlister.no/avviksportalen/sak/2016/2016-1358",
+          "type": "other",
+          "note": "Meldingen fra 26. august omtaler mulig eksponering av e-postadresser og passord."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2014-oslo-vann-avlop",
+      "organization": "Oslo kommune – Vann- og avløpsetaten",
+      "sector": "Kommunal sektor",
+      "organization_type": "public",
+      "incident_year": 2014,
+      "publicly_reported": "2014",
+      "incident_type": "physical_loss",
+      "status": "possible",
+      "summary": "Ved et innbrudd ble det stjålet datamaskiner som inneholdt personopplysninger. Det er ukjent om noen åpnet eller kopierte filene.",
+      "scope": "Antall berørte personer er ukjent.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "personal_data"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Det er ukjent om opplysninger ble offentliggjort."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen aktør er identifisert i kildematerialet."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Avviksportalen – Datatilsynets sak 2014/1393 – Oslo kommune – Vann- og avløpsetaten",
+          "url": "https://norske-postlister.no/avviksportalen/sak/2014/2014-1393",
+          "type": "other",
+          "note": "Journalposten fra 3. desember dokumenterer tyveriet og at maskinene inneholdt personopplysninger."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2013-coop-hotellkupp",
+      "organization": "Coop Norge SA",
+      "sector": "Handel",
+      "organization_type": "company",
+      "incident_year": 2013,
+      "publicly_reported": "2013-11-14",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Et innbrudd hos Loyaltybuild, som drev Coop HotellKupp, førte til at kredittkortopplysninger og kontaktinformasjon om norske kunder kom på avveie. Coop varslet kundene og stengte tjenesten.",
+      "scope": "96 000 Coop HotellKupp-kunder i Norge, ifølge Coop.",
+      "data": {
+        "confirmed": [
+          "payment_card",
+          "contact"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Det er ukjent om opplysninger ble offentliggjort."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen aktør er identifisert i kildematerialet."
+      },
+      "supplier": "Loyaltybuild",
+      "related_event": null,
+      "organization_advice": "Coop ba kundene kontrollere kortbelastninger etter 18. oktober 2013 og straks kontakte banken eller kortutstederen ved ukjente transaksjoner.",
+      "sources": [
+        {
+          "title": "Coop Norge – Hotellbestillingstjeneste berørt av datainnbrudd",
+          "url": "https://www.mynewsdesk.com/no/coop-norge/pressreleases/hotellbestillingstjeneste-beroert-av-datainnbrudd-929230",
+          "type": "official",
+          "note": "Coop bekrefter omfanget i Norge, datatypene, leverandøren og rådene til kundene."
+        },
+        {
+          "title": "Avviksportalen – Datatilsynets sak 2013/1270 – Coop Norge SA",
+          "url": "https://norske-postlister.no/avviksportalen/kategori/datainnbrudd",
+          "type": "other",
+          "note": "Avviksmeldingen fra 15. november knytter innbruddet til Coop HotellKupp."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2013-warm-system",
+      "organization": "Warm System AS",
+      "sector": "Ukjent",
+      "organization_type": "company",
+      "incident_year": 2013,
+      "publicly_reported": "2013",
+      "incident_type": "intrusion",
+      "status": "possible",
+      "summary": "Warm System meldte om et innbrudd i en database. Journalen oppgir ikke hvilke opplysninger databasen inneholdt eller om noen hentet ut data.",
+      "scope": "Antall berørte personer er ukjent.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Det er ukjent om opplysninger ble offentliggjort."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen aktør er identifisert i kildematerialet."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Avviksportalen – Datatilsynets sak 2013/755 – Warm System AS",
+          "url": "https://norske-postlister.no/avviksportalen/sak/2013/2013-755",
+          "type": "other",
+          "note": "Journalen viser en melding 28. juni og avslutning av saken 28. august."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2011-hammerfest-vgs",
+      "organization": "Hammerfest videregående skole",
+      "sector": "Utdanning",
+      "organization_type": "public",
+      "incident_year": 2011,
+      "publicly_reported": "2011",
+      "incident_type": "intrusion",
+      "status": "possible",
+      "summary": "Skolen meldte om et datainnbrudd. De offentlige journalopplysningene sier ikke hvilke systemer eller personer som kan ha vært berørt.",
+      "scope": "Antall berørte personer er ukjent.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Det er ukjent om opplysninger ble offentliggjort."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen aktør er identifisert i kildematerialet."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Avviksportalen – Datatilsynets sak 2011/639 – Hammerfest videregående skole",
+          "url": "https://norske-postlister.no/avviksportalen/sak/2011/2011-639",
+          "type": "other",
+          "note": "Journalen viser avviksmeldingen 31. mai, tilleggsopplysninger 6. juni og avslutning 30. august."
+        }
+      ],
+      "last_reviewed": "2026-12-30"
     }
   ]
 }
