@@ -134,7 +134,7 @@
       "incident_type": "supplier",
       "status": "possible",
       "summary": "Et angrep mot SMS-leverandøren til en digital behandlingsplattform kan ha eksponert pasientopplysninger.",
-      "scope": "Ukjent antall pasienter.",
+      "scope": "Ukjent antall pasienter i regionen. Ved Rusklinikken på St. Olavs hospital gjelder varselet pasienter som kan ha fått SMS via Youwell 12.–20. desember 2026. Meldingene kan røpe at mottakeren får rusbehandling.",
       "data": {
         "confirmed": [],
         "possible": [
@@ -162,9 +162,15 @@
           "url": "https://www.helse-midt.no/nyheter/2026/ny-side4/",
           "type": "official",
           "note": "Helseforetakets omtale av omfang, mulige opplysninger og råd."
+        },
+        {
+          "title": "St. Olavs hospital – informasjon til pasienter ved Rusklinikken",
+          "url": "https://www.stolav.no/avdelinger/klinikk-for-rus-og-avhengighetsmedisin/datainnbrudd/",
+          "type": "official",
+          "note": "Avgrenser perioden ved Rusklinikken og beskriver varsling i HelsaMi og telefonoppfølging etter nyttår."
         }
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     {
       "id": "2026-helse-nord-sveve",
@@ -3871,6 +3877,300 @@
         }
       ],
       "last_reviewed": "2026-12-30"
+    },
+    {
+      "id": "2026-vanylven-sveve",
+      "organization": "Vanylven kommune",
+      "sector": "Kommune",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-26",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Vanylven kommune bruker Kapitalkontroll, som sender SMS via Sveve. Etter innbruddet hos Sveve 19. desember er det uavklart om uvedkommende fikk tilgang til kommunens meldinger om betalingskrav.",
+      "scope": "Ukjent antall innbyggere. Den berørte databasen inneholdt meldinger fra de siste tolv månedene.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "phone",
+          "message_content",
+          "financial"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering ikke dokumentert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "Sveve AS / Kapitalkontroll",
+      "related_event": "2026-sveve",
+      "organization_advice": "Ikke betal via SMS-lenker. Kontakt kommunen ved tvil og banken straks hvis du har betalt et mistenkelig krav.",
+      "sources": [
+        {
+          "title": "Vanylven kommune – varsel om datainnbrudd hos SMS-leverandør",
+          "url": "https://www.vanylven.kommune.no/aktuelt/sms-system-som-blir-brukt-av-ein-leverandor-til-vanylven-kommune-er-ramma-av-datainnbrot.171642.aspx",
+          "type": "official",
+          "note": "Kommunen beskriver leverandørkjeden og risikoen for falske betalingskrav."
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2026-fedje-sveve",
+      "organization": "Fedje kommune",
+      "sector": "Kommune",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-24",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Fedje kommune bruker Kapitalkontroll, som sender SMS via Sveve. Etter innbruddet hos Sveve 19. desember er det uavklart om uvedkommende fikk tilgang til kommunens meldinger om betalingskrav.",
+      "scope": "Kommunen undersøker om noen av meldingene fra Fedje var berørt.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "phone",
+          "message_content",
+          "financial"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering ikke dokumentert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "Sveve AS / Kapitalkontroll",
+      "related_event": "2026-sveve",
+      "organization_advice": "Kontroller kravet gjennom en trygg kanal før du betaler.",
+      "sources": [
+        {
+          "title": "Fedje kommune – varsel om datainnbrudd hos SMS-leverandør",
+          "url": "https://www.fedje.kommune.no/nyhet/735c7570-9259-43cb-863e-a76111b43fa0",
+          "type": "official",
+          "note": "Kommunen beskriver leverandørkjeden og risikoen for falske betalingskrav."
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2026-aseral-sveve",
+      "organization": "Åseral kommune",
+      "sector": "Kommune",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-25",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Åseral kommune bruker Kapitalkontroll, som sender SMS via Sveve. Etter innbruddet hos Sveve 19. desember er det uavklart om uvedkommende fikk tilgang til kommunens meldinger om betalingskrav.",
+      "scope": "Ukjent antall innbyggere med inkassokrav.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "phone",
+          "message_content",
+          "financial"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering ikke dokumentert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "Sveve AS / Kapitalkontroll",
+      "related_event": "2026-sveve",
+      "organization_advice": "Vær på vakt mot uventede betalingskrav og lenker på SMS og e-post.",
+      "sources": [
+        {
+          "title": "Åseral kommune – varsel om datainnbrudd hos SMS-leverandør",
+          "url": "https://www.aseral.kommune.no/aktuelt/datainnbrot-ver-merksam-pa-betalingsoppmodingar-pa-sms-og-epost.4594.aspx",
+          "type": "official",
+          "note": "Kommunen beskriver leverandørkjeden og risikoen for falske betalingskrav."
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2026-aurskog-holand-sveve",
+      "organization": "Aurskog-Høland kommune",
+      "sector": "Kommune",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-26",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Aurskog-Høland kommune bruker Kapitalkontroll, som sender SMS via Sveve. Etter innbruddet hos Sveve 19. desember er det uavklart om uvedkommende fikk tilgang til kommunens meldinger om betalingskrav.",
+      "scope": "675 kunder kan være berørt av SMS-påminnelser om utestående krav.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "phone",
+          "message_content",
+          "financial"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering ikke dokumentert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "Sveve AS / Kapitalkontroll",
+      "related_event": "2026-sveve",
+      "organization_advice": "Vær særlig oppmerksom på SMS med betalingskrav og lenker.",
+      "sources": [
+        {
+          "title": "Aurskog-Høland kommune – varsel om datainnbrudd hos SMS-leverandør",
+          "url": "https://www.aurskog-holand.kommune.no/nyheter2/dataangrep-hos-leverandor--var-oppmerksom-pa-falske-sms-er-med-betalingskrav/",
+          "type": "official",
+          "note": "Kommunen beskriver leverandørkjeden og risikoen for falske betalingskrav."
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2026-karmoy-sveve",
+      "organization": "Karmøy kommune",
+      "sector": "Kommune",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-28",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Karmøy kommune bruker Kapitalkontroll, som sender SMS via Sveve. Etter innbruddet hos Sveve 19. desember er det uavklart om uvedkommende fikk tilgang til kommunens meldinger om betalingskrav.",
+      "scope": "Gjelder bare forfalte kommunale krav som det er purret på. De som betalte innen fristen er ikke berørt ifølge kommunen.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "phone",
+          "message_content",
+          "financial"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering ikke dokumentert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "Sveve AS / Kapitalkontroll",
+      "related_event": "2026-sveve",
+      "organization_advice": "Ikke del BankID-koder. Kontakt banken hvis du har delt opplysninger eller betalt et mistenkelig krav.",
+      "sources": [
+        {
+          "title": "Karmøy kommune – varsel om datainnbrudd hos SMS-leverandør",
+          "url": "https://www.karmoy.kommune.no/aktuelt-og-nyheter/sms-system-rammet-av-datainnbrudd.30967.aspx",
+          "type": "official",
+          "note": "Kommunen beskriver leverandørkjeden og risikoen for falske betalingskrav."
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2026-alver-sveve",
+      "organization": "Alver kommune",
+      "sector": "Kommune",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-25",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Alver kommune bruker Kapitalkontroll, som sender SMS via Sveve. Etter innbruddet hos Sveve 19. desember er det uavklart om uvedkommende fikk tilgang til kommunens meldinger om betalingskrav.",
+      "scope": "Ukjent antall mottakere av inkassomeldinger.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "phone",
+          "message_content",
+          "financial"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering ikke dokumentert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "Sveve AS / Kapitalkontroll",
+      "related_event": "2026-sveve",
+      "organization_advice": "Ikke åpne betalingslenker i SMS. Kommunen har satt SMS-purringer på pause fra 24. desember til 31. januar.",
+      "sources": [
+        {
+          "title": "Alver kommune – varsel om datainnbrudd hos SMS-leverandør",
+          "url": "https://www.alver.kommune.no/artikkel/sms-system-som-blir-brukt-av-ein-leverandoer-i-alver-kommune-er-ramma-av-datainnbrot",
+          "type": "official",
+          "note": "Kommunen beskriver leverandørkjeden og risikoen for falske betalingskrav."
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2026-haegebostad-sveve",
+      "organization": "Hægebostad kommune",
+      "sector": "Kommune",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Hægebostad kommune bruker Kapitalkontroll, som sender SMS via Sveve. Etter innbruddet hos Sveve 19. desember er det uavklart om uvedkommende fikk tilgang til kommunens meldinger om betalingskrav.",
+      "scope": "Ukjent antall innbyggere med inkassokrav.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "phone",
+          "message_content",
+          "financial"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering ikke dokumentert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "Sveve AS / Kapitalkontroll",
+      "related_event": "2026-sveve",
+      "organization_advice": "Vær skeptisk til betalingskrav på SMS og e-post selv om saksnummer eller beløp stemmer.",
+      "sources": [
+        {
+          "title": "Hægebostad kommune – varsel om datainnbrudd hos SMS-leverandør",
+          "url": "https://haegebostad.kommune.no/aktuelt/datainnbrudd-var-oppmerksom-pa-betalingsforesporsler-pa-sms-og-e-post.2852.aspx",
+          "type": "official",
+          "note": "Kommunen beskriver leverandørkjeden og risikoen for falske betalingskrav."
+        }
+      ],
+      "last_reviewed": "2026-12-31"
     }
   ]
 }
