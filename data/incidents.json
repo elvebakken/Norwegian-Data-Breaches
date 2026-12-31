@@ -446,7 +446,7 @@
       "incident_type": "intrusion",
       "status": "confirmed",
       "summary": "En leverandør av gavekortløsninger meldte at kunde- og gavekortopplysninger var på avveie i Norge og andre nordiske land.",
-      "scope": "Ukjent antall kjøpere av gavekort på nett.",
+      "scope": "Ukjent antall kjøpere av gavekort på nett. NorgesGruppen stanset midlertidig salget i butikk. Mulig eksponering av personopplysninger gjaldt nettkjøp.",
       "data": {
         "confirmed": [
           "gift_card"
@@ -475,9 +475,18 @@
           "url": "https://kommunikasjon.ntb.no/pressemelding/19179077/datainnbrudd-hos-everspring-eksponerer-kunders-e-post-og-telefonnummer?lang=no&publisherId=17855915",
           "type": "official",
           "note": "Pressemelding om gavekort, mulige datatyper og avgrensning."
+        },
+        {
+          "title": "NorgesGruppen – Informasjon om gavekort",
+          "url": "https://www.norgesgruppen.no/presse/nyhetsarkiv/aktuelt/informasjon-om-gavekort/",
+          "type": "official",
+          "note": "Bekrefter Everspring og skiller nettkjøp fra butikkjøp."
         }
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31",
+      "affected_organizations": [
+        "NorgesGruppen"
+      ]
     },
     {
       "id": "2026-forskningsradet",
@@ -661,9 +670,21 @@
           "url": "https://amoledo.com/nb/news/111269-2526-interflora-varsler-norske-kunder-om-datalekkasje",
           "type": "media",
           "note": "Omtale av kundevarselet, kortinformasjon og antall."
+        },
+        {
+          "title": "TechWatch – Angrepet hos 99x Solutions",
+          "url": "https://no.linkedin.com/posts/techwatch-no_it-leverand%C3%B8r-i-sentrum-for-dataangrep-mot-activity-7537061054393090048-aOWy",
+          "note": "Redaksjonen navngir Interflora, RfD og Hellstrøm.no. Uttrekk er uavklart.",
+          "type": "media"
+        },
+        {
+          "title": "TechWatch – Flere norske virksomheter rammet",
+          "url": "https://techwatch.no/nyheter/strategi/article19916918.ece",
+          "note": "Ingressen bekrefter leverandør og usikkert omfang.",
+          "type": "media"
         }
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     {
       "id": "2026-komplett",
@@ -745,7 +766,7 @@
         "name": null,
         "detail": "Ingen navngitt aktør i kildene."
       },
-      "supplier": null,
+      "supplier": "99x Solutions",
       "related_event": null,
       "organization_advice": null,
       "sources": [
@@ -760,9 +781,21 @@
           "url": "https://www.drm24.no/dataangrep-hos-rfd-leverandor-fodselsnumre-kan-vaere-pa-avveie/381690",
           "type": "media",
           "note": "Dato og usikkerhet om omfang."
+        },
+        {
+          "title": "TechWatch – Angrepet hos 99x Solutions",
+          "url": "https://no.linkedin.com/posts/techwatch-no_it-leverand%C3%B8r-i-sentrum-for-dataangrep-mot-activity-7537061054393090048-aOWy",
+          "note": "Redaksjonen navngir Interflora, RfD og Hellstrøm.no. Uttrekk er uavklart.",
+          "type": "media"
+        },
+        {
+          "title": "TechWatch – Flere norske virksomheter rammet",
+          "url": "https://techwatch.no/nyheter/strategi/article19916918.ece",
+          "note": "Ingressen bekrefter leverandør og usikkert omfang.",
+          "type": "media"
         }
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     {
       "id": "2026-thon-hotels",
@@ -4318,6 +4351,560 @@
           "url": "https://www.tb.no/datainbrudd-hos-restauranter-over-27-000-nordmenn-kan-vare-berort/s/80-76-119515",
           "type": "media",
           "note": "Lokal omtale av hendelsen."
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2026-ryde",
+      "organization": "Ryde Technology",
+      "sector": "Transport",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-08",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Ryde oppdaget 2. august at uvedkommende hadde kopiert kundedata. Alle kundekontoer var berørt.",
+      "scope": "Rundt 4,5 millioner kontoer i fire land. Feltene varierer per konto. Kortdata var begrenset til de seks første og fire siste sifrene. Betalingshistorikk og stedet der kontoen ble opprettet kan inngå, men ikke kjøreruter.",
+      "data": {
+        "confirmed": [
+          "personal_data"
+        ],
+        "possible": [
+          "phone",
+          "email",
+          "birth_date",
+          "payment_card",
+          "name",
+          "address",
+          "purchase"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen dokumentert informasjon om videre publisering i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Ryde sier at kortet ikke trenger å sperres. Vær skeptisk selv om avsender kjenner beløp og kortsifre.",
+      "sources": [
+        {
+          "title": "Ryde – Informasjon om datainnbruddet",
+          "url": "https://www.ryde-technology.com/security-incident-2026-08-02",
+          "note": "Beskriver kopiering, avgrensninger og råd.",
+          "type": "official"
+        },
+        {
+          "title": "Digi / NTB – 4,5 millioner Ryde-kontoer",
+          "url": "https://www.digi.no/nyhetsstudio/45-millioner-ryde-kontoer-i-flere-land-rammet-av-datainnbruddet/127406?showFeed=1",
+          "note": "Anslag for Norge, Sverige, Finland og Tyskland.",
+          "type": "media"
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2026-ikea-github",
+      "organization": "IKEA Norge",
+      "sector": "Varehandel",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-07-10",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Et innbrudd i mars ga tilgang til IKEAs utviklingsmiljø på GitHub. Angriperne lastet ned datasett med norske kunde- og ansattopplysninger.",
+      "scope": "Navn og adresse knyttet til 42 370 kunder og opplysninger om inntil 3 261 ansatte. Dubletter og fiktive data gjør antall unike personer usikkert.",
+      "data": {
+        "confirmed": [
+          "name",
+          "address",
+          "personal_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen dokumentert informasjon om videre publisering i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "IKEA IT AB",
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Digi – Datainnbrudd hos Ikea",
+          "url": "https://www.digi.no/dataangrep/datainnbrudd-hos-ikea/2865384",
+          "note": "Gjengir den norske avviksmeldingen om GitHub-hendelsen.",
+          "type": "media"
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2026-bouvet-cv",
+      "organization": "Bouvet",
+      "sector": "IT og rådgivning",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-02",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Bouvet anmeldte et datainnbrudd der uvedkommende hentet ut CV-er til ansatte. Selskapet varslet også NSM.",
+      "scope": "Antall ansatte og hvilke felt CV-ene inneholdt var ikke avklart i omtalen.",
+      "data": {
+        "confirmed": [
+          "employment"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen dokumentert informasjon om videre publisering i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Digi – Bouvet anmelder datainnbrudd",
+          "url": "https://www.digi.no/sikkerhet/bouvet-anmelder-datainnbrudd/7191034",
+          "note": "Bouvet beskriver uttrekk av CV-er og pågående undersøkelser.",
+          "type": "media"
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2026-kilden-tixly",
+      "organization": "Kilden teater og konserthus",
+      "sector": "Kultur",
+      "organization_type": "other",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-10",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "En SMS-leverandør ble rammet 21.–22. november. Kilden fikk beskjed 9. desember og varslet kundene direkte.",
+      "scope": "Fornavn, telefonnummer og deler av SMS-innholdet til 6 255 kunder kan ha blitt eksponert. Øvrige billettopplysninger var ikke berørt.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "name",
+          "phone",
+          "message_content"
+        ],
+        "not_affected": [
+          "email",
+          "password",
+          "payment_card"
+        ]
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen dokumentert informasjon om videre publisering i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "SMS-underleverandør til Tixly",
+      "related_event": null,
+      "organization_advice": "Kilden advarer mot SMS-er med mistenkelige lenker eller betalingskrav.",
+      "sources": [
+        {
+          "title": "Kilden – Datainnbrudd hos underleverandør",
+          "url": "https://kilden.com/datainnbrudd-hos-underleverandor/",
+          "note": "Kildens varsel oppgir tidsrom, antall og avgrensninger.",
+          "type": "official"
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2026-rago-onlinecity",
+      "organization": "Rågo",
+      "sector": "Matlevering",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-11-30",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Rågo på Frosta varslet kunder på SMS etter et innbrudd hos den danske SMS-leverandøren Onlinecity.",
+      "scope": "Telefonnummer og meldingsinnhold fra den siste måneden kan ha lekket. Ifølge Rågo gjelder dette bare kunder som fikk SMS-varsel.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "phone",
+          "message_content"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen dokumentert informasjon om videre publisering i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "Onlinecity",
+      "related_event": null,
+      "organization_advice": "Rågo ber varslede kunder følge ekstra med på uventede meldinger fra ukjente.",
+      "sources": [
+        {
+          "title": "Adresseavisen – Datainnbrudd hos underleverandør til lokal grønnsaksleverandør",
+          "url": "https://www.adressa.no/nyhetsstudio/i/nLAygL/datainnbrudd-hos-lokal-groennsakleverandoer",
+          "note": "Gjengir Rågos varsel til kundene og melding til Datatilsynet.",
+          "type": "media"
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2026-hellstrom-99x",
+      "organization": "Hellstrøm.no",
+      "sector": "Mat og drikke",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "TechWatch identifiserer Hellstrøm.no som en av tjenestene som ble rammet av innbruddet hos 99x Solutions.",
+      "scope": "Leverandøren kunne ikke utelukke uttrekk. Det er ukjent om personopplysninger fra Hellstrøm.no var berørt, hvilke felt det i så fall gjelder og hvor mange brukere det gjelder.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "personal_data"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen dokumentert informasjon om videre publisering i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "99x Solutions",
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "TechWatch – Angrepet hos 99x Solutions",
+          "url": "https://no.linkedin.com/posts/techwatch-no_it-leverand%C3%B8r-i-sentrum-for-dataangrep-mot-activity-7537061054393090048-aOWy",
+          "note": "Redaksjonen navngir Interflora, RfD og Hellstrøm.no. Uttrekk er uavklart.",
+          "type": "media"
+        },
+        {
+          "title": "TechWatch – Flere norske virksomheter rammet",
+          "url": "https://techwatch.no/nyheter/strategi/article19916918.ece",
+          "note": "Ingressen bekrefter leverandør og usikkert omfang.",
+          "type": "media"
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2026-lyko",
+      "organization": "Lyko AS",
+      "sector": "Varehandel",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-11-18",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Lyko oppdaget 12. november at uvedkommende hadde fått tilgang til kundeopplysninger. Selskapet bekreftet overfor SVT at også det norske markedet var berørt.",
+      "scope": "60 000 kunder på tvers av markedene. Ordredata var også berørt for 95 kunder totalt. Norske delsummer er ukjent.",
+      "data": {
+        "confirmed": [
+          "name",
+          "address",
+          "phone",
+          "purchase"
+        ],
+        "possible": [],
+        "not_affected": [
+          "national_id",
+          "payment_card",
+          "password"
+        ]
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen dokumentert informasjon om videre publisering i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Lyko – Redegjørelse om datainnbruddet",
+          "url": "https://lyko.com/en/about-lyko/media/press-releases/lyko-has-addressed-a-data-breach-in-a-limited-part-of-its-system",
+          "note": "Oppdaterte tall for hele konsernet og berørte datatyper.",
+          "type": "official"
+        },
+        {
+          "title": "SVT – Lyko hackat",
+          "url": "https://www.svt.se/nyheter/inrikes/lyko-hackat-kundernas-personuppgifter-har-stulits",
+          "note": "Kommunikasjonssjefen bekrefter at Norge er berørt.",
+          "type": "media"
+        },
+        {
+          "title": "Lyko – Norske kjøpsvilkår",
+          "url": "https://lyko.com/no/info/kopinformation",
+          "note": "Lyko AS i Oslo er selger i Norge.",
+          "type": "official"
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2026-kino-nettsider",
+      "organization": "Trondheim Kino, Aurora Kino og Edda Kino",
+      "sector": "Kultur",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-11-27",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Uvedkommende fikk 24. november tilgang til systemer hos kinoenes leverandør. Flere kinoer varslet kunder 27. november.",
+      "scope": "Ukjent antall kunder. Mulig innsyn i kontaktdata, fødselsdato, profilfelt, gavekortnumre og billettkjøp. Aurora-varselet omfatter blant annet Alta, Kirkenes, Vardø, Lakselv, Narvik og Fokus i Tromsø.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "name",
+          "email",
+          "phone",
+          "birth_date",
+          "postal_area",
+          "demographic",
+          "gift_card",
+          "purchase"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen dokumentert informasjon om videre publisering i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "Felles leverandør av nettsider og app",
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Viruset – Datainnbrudd hos kinoleverandør",
+          "url": "https://viruset.no/datainnbrudd-kinoleverandor-kunder-varslet",
+          "note": "Sammenstiller varsler, kinonavn og datatyper.",
+          "type": "media"
+        },
+        {
+          "title": "Radio Haugaland – Edda kino varsler",
+          "url": "https://radioh.no/dataangrep-rammer-edda-kino-advarer-kundene-mot-svindel/",
+          "note": "Bekrefter dato og leverandørhendelse i Haugesund.",
+          "type": "media"
+        },
+        {
+          "title": "Nyhetspressen – Varsel fra Aurora Kino",
+          "url": "https://www.nyhetspressen.com/6870063.html",
+          "note": "Gjengir hvilke kinoer Aurora varslet om.",
+          "type": "media"
+        }
+      ],
+      "last_reviewed": "2026-12-31",
+      "affected_organizations": [
+        "Trondheim Kino",
+        "Nova kino",
+        "Prinsen kino",
+        "Kimen kino",
+        "Steinkjer kino",
+        "Bryne kino",
+        "Caroline kino",
+        "Aurora Kino",
+        "Edda kino",
+        "Heggelia mil kino",
+        "Setermoen mil kino",
+        "Skjold mil kino"
+      ]
+    },
+    {
+      "id": "2026-oslo-restauranter-superb",
+      "organization": "Oslo-restauranter",
+      "sector": "Servering",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-04",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Kafeteria August meldte om innbrudd i bookingsystemet. Gjester fikk falske krav om forskuddsbetaling for å beholde bordet. Superb leverer systemet til blant andre Kafeteria August og Mon Oncle.",
+      "scope": "Aftenposten omtaler navn og telefonnummer. Antallet er ukjent. Restaurantene på listen varslet gjester, men omfanget ved hvert sted er uavklart.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "name",
+          "phone"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen dokumentert informasjon om videre publisering i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "Superb",
+      "related_event": null,
+      "organization_advice": "Kafeteria August ber gjestene unngå lenker og ikke oppgi personopplysninger i svar på mistenkelige meldinger.",
+      "sources": [
+        {
+          "title": "Aftenposten – Oslo-restauranter advarer gjestene",
+          "url": "https://www.aftenposten.no/oslo/i/0vKkmG/oslo-restauranter-utsatt-for-datainnbrudd-advarer-gjestene",
+          "note": "Gjengir varslene og intervjuer om svindelforsøkene.",
+          "type": "media"
+        }
+      ],
+      "last_reviewed": "2026-12-31",
+      "affected_organizations": [
+        "Kafeteria August",
+        "Mon Oncle",
+        "Hot Shop",
+        "Kontrast",
+        "Substans",
+        "Bule",
+        "Izakaya by Vladimir Pak",
+        "The Little Pickle",
+        "Betong"
+      ]
+    },
+    {
+      "id": "2023-norwegian-amadeus",
+      "organization": "Norwegian og Widerøe",
+      "sector": "Luftfart",
+      "organization_type": "company",
+      "incident_year": 2023,
+      "publicly_reported": "2026-11-12",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Norwegian meldte til Datatilsynet at passasjeropplysninger var på avveie etter innbruddet hos Amadeus. Tilgangen skal ha startet i 2023 og ble stengt i september 2026.",
+      "scope": "144 249 passasjerer hos de to flyselskapene samlet. Hvilke reise- og kontaktopplysninger som var tilgjengelige kan variere med bestillingen. Passnummer og fødselsdato er omtalt som mulige berørte felt. Det er ikke dokumentert at dette gjelder alle.",
+      "data": {
+        "confirmed": [
+          "personal_data"
+        ],
+        "possible": [
+          "travel",
+          "contact",
+          "passport",
+          "birth_date"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen dokumentert informasjon om videre publisering i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "Amadeus",
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "NordiskPost – Norwegian og Widerøe rammet",
+          "url": "https://www.nordiskpost.com/2026/11/13/norwegian-wideroe-amadeus-data-breach-144249/",
+          "note": "Omtaler avviksmeldingen, leverandøren og tidsrommet.",
+          "type": "media"
+        },
+        {
+          "title": "NRK via Nesnanett – Over 144 000 passasjerer",
+          "url": "https://www.nesnanett.com/index.cfm?action=main.article&id=69668",
+          "note": "Gjengir NRKs rapportering 12. november.",
+          "type": "media"
+        },
+        {
+          "title": "Teksiden – Tilgang til passasjerdata i over tre år",
+          "url": "https://teksiden.no/nyheter/hackere-hadde-tilgang-til-norwegian-og-wideroe-data-i-over-tre-ar-144-000-passasjerers-passnummer-er-lekket/",
+          "type": "media",
+          "note": "Omtaler passnumre, fødselsdato og reiseruter."
+        }
+      ],
+      "last_reviewed": "2026-12-31",
+      "affected_organizations": [
+        "Norwegian",
+        "Widerøe"
+      ]
+    },
+    {
+      "id": "2026-norwegian-betalingskort",
+      "organization": "Norwegian",
+      "sector": "Luftfart",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-11-19",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Etter et innbrudd hos en leverandør ble skadelig kode lagt inn på deler av Norwegians nettsted 16. november.",
+      "scope": "Omtrent 5 000 kunder ble varslet om mulig eksponering av kortnummer, utløpsdato og sikkerhetskode ved betaling i det aktuelle tidsrommet.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "payment_card"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ingen dokumentert informasjon om videre publisering i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": "Leverandør til Norwegians nettsider",
+      "related_event": null,
+      "organization_advice": "Norwegian ba varslede kunder straks kontakte banken eller kortutstederen for å sperre kortet de brukte.",
+      "sources": [
+        {
+          "title": "Aftenposten / NTB – Norwegian ber kunder sperre kort",
+          "url": "https://www.aftenposten.no/okonomi/i/Pv9wvR/datainnbrudd-hos-norwegian-leverandoer-5000-kunder-blir-bedt-om-aa-sperre-bankkortet",
+          "note": "Gjengir kundebrevet om kortdata og tiltak.",
+          "type": "media"
         }
       ],
       "last_reviewed": "2026-12-31"
