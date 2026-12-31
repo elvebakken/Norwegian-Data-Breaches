@@ -2,6 +2,50 @@
   "schema_version": 1,
   "incidents": [
     {
+      "id": "2026-mercell",
+      "organization": "Mercell",
+      "sector": "Digitale anskaffelser",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-01",
+      "incident_type": "intrusion",
+      "status": "possible",
+      "summary": "Internasjonale medier omtalte Mercell 1. desember som en av virksomhetene rammet av angrepskampanjen React2Keys. Ifølge Anbud365 varslet Mercell kunder 20. desember. Det er uavklart om varselet gjelder samme hendelse.",
+      "scope": "Det er ukjent hvilke systemer og hvor mange norske kunder som kan være berørt. Kildene bekrefter ikke at uvedkommende fikk tilgang til personopplysninger, tilbudsdokumenter eller priser hos Mercell.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Det er ukjent om data fra Mercell er offentliggjort."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "React2Keys er navnet på kampanjen. Kildene identifiserer ikke angriperen."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Anbud365 – Mercell blant de hardest rammede i omfattende internasjonalt dataangrep",
+          "url": "https://www.anbud365.no/nyheter/mercell-blant-de-hardest-rammede-i-omfattende-internasjonalt-dataangrep/232569",
+          "type": "media",
+          "note": "Omtaler kundevarselet og usikkerheten rundt koblingen til React2Keys."
+        },
+        {
+          "title": "Loop Data – Mercell named among React2Keys victims",
+          "url": "https://loopdata.com/hacked/mercell-ai-attack-12-01-2026",
+          "type": "media",
+          "note": "Oppsummerer SecurityWeeks omtale av Mercell 1. desember."
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
       "id": "2026-front-systems",
       "organization": "Front Systems AS",
       "sector": "Kassasystemer",
