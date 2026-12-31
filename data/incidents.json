@@ -2,6 +2,359 @@
   "schema_version": 1,
   "incidents": [
     {
+      "id": "2026-lea-bank",
+      "organization": "Lea Bank (Norge)",
+      "sector": "Bank og finans",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-23",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Uvedkommende hentet ut person- og kontoopplysninger fra bankens kundeportal i desember. Banken oppdaget innbruddet 21. desember, stengte tilgangen og varslet berørte kunder og svenske tilsynsmyndigheter.",
+      "scope": "Omtrent 2 100 aktive kunder i Norge og noe flere i Sverige, ifølge bankens administrerende direktør. Banken opplyste at ingen penger var tatt fra kundenes kontoer. Lea Bank AB er svensk, med registrert norsk filial (Lea Bank AB NUF).",
+      "data": {
+        "confirmed": [
+          "national_id",
+          "financial"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "E24 – Datainnbrudd i bank – personopplysninger på avveie",
+          "url": "https://e24.no/boers-og-finans/i/3BJwx9/datainnbrudd-i-bank-personopplysninger-paa-avveie",
+          "type": "media",
+          "note": "Bygger på kundevarsel og svar fra banksjefen; bekrefter norsk omfang, fødselsnummer, kontonummer og mottakerkonto."
+        },
+        {
+          "title": "Aftenposten – Hackerangrep mot bank pågikk i flere dager",
+          "url": "https://www.aftenposten.no/norge/i/AR3mMn/oppdaget-hackerangrep-to-dager-foer-julaften",
+          "type": "media",
+          "note": "Bankens bekreftelse og opplysninger om fusjonen inn i svenske Lea Bank AB."
+        },
+        {
+          "title": "Finanstilsynet – LEA BANK AB NUF",
+          "url": "https://www.finanstilsynet.no/virksomhetsregisteret/detalj/?id=248794",
+          "type": "authority",
+          "note": "Dokumenterer den norske filialen, ikke selve datainnbruddet."
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2026-den-norske-opera-ballett",
+      "organization": "Den Norske Opera & Ballett AS",
+      "sector": "Kultur",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-15",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Et datainnbrudd hos en leverandør av SMS-utsendelser ga uvedkommende tilgang til telefonnumre kunder hadde oppgitt ved billettbestilling. Virksomheten varslet kundene og meldte hendelsen til Datatilsynet.",
+      "scope": "11 228 kunder ifølge VårtOslo. Selskapet er et norsk, heleid statlig aksjeselskap.",
+      "data": {
+        "confirmed": [
+          "phone"
+        ],
+        "possible": [],
+        "not_affected": [
+          "payment_card",
+          "username",
+          "password",
+          "email",
+          "address"
+        ]
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon i de gjennomgåtte kildene."
+      },
+      "supplier": "Ikke navngitt SMS-leverandør",
+      "related_event": null,
+      "organization_advice": "Vær oppmerksom på mistenkelige telefoner og SMS-er.",
+      "sources": [
+        {
+          "title": "VårtOslo – Over 11.000 berørte. Operaen advarer publikum",
+          "url": "https://www.vartoslo.no/bjorvika-bydel-gamle-oslo-datalekkasje/over-11000-berorte-operaen-advarer-publikum-vaer-pa-vakt/1373093",
+          "type": "media",
+          "note": "Gjengir kundevarselet og kommunikasjonssjefens bekreftelse; spesifiserer omfang og avgrensning."
+        },
+        {
+          "title": "Aftenposten – Operaen advarer etter datalekkasje",
+          "url": "https://www.aftenposten.no/kultur/i/M515oK/operaen-advarer-etter-datalekkasje-over-11000-kunder-beroert",
+          "type": "media",
+          "note": "Supplerende omtale av kundevarsel og rapportering til Datatilsynet."
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2026-lazy-boyz",
+      "organization": "Lazy Boyz AS",
+      "sector": "Detaljhandel",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-09-17",
+      "incident_type": "ransomware",
+      "status": "confirmed",
+      "summary": "Selskapet oppdaget et cyberangrep 3. september og bekreftet senere at data fra filserverne var lekket. Det ble stilt løsepengekrav; selskapet valgte ikke å betale og varslet Kripos/NC3 og Datatilsynet.",
+      "scope": "Ukjent mengde lekket materiale. Selskapet kartla omfanget; konkrete personopplysninger og antall berørte personer er ikke oppgitt.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "published",
+        "detail": "Selskapet bekreftet at data fra filserverne var lekket på et kriminelt nettsted. Det er ikke dokumentert hvilke konkrete data det gjelder."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Lazy Boyz AS – Informasjon vedrørende cyberangrep (publisert av Bike)",
+          "url": "https://www.bike.no/nyheter/informasjon-fra-lazy-boyz-as-vedrorende-cyberangrep/",
+          "type": "official",
+          "note": "Selskapets egen pressemelding bekrefter tidspunkt, lekkasje, løsepengekrav og varsling."
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2025-dynamic-precision",
+      "organization": "Dynamic Precision",
+      "sector": "Elektronikkproduksjon",
+      "organization_type": "company",
+      "incident_year": 2025,
+      "publicly_reported": "2025-10-20",
+      "incident_type": "ransomware",
+      "status": "confirmed",
+      "summary": "Daglig leder i den norske elektronikkprodusenten på Kjeller bekreftet overfor Digi et omfattende datainnbrudd med løsepengekrav. Digi omtalte påstått datatyveri og publisering av materiale.",
+      "scope": "Angriperne hevdet å ha stjålet 49 GB. Mengde, konkrete datakategorier og antall berørte personer er ikke uavhengig bekreftet. Eksakt tidspunkt for innbruddet er ikke avklart.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "claimed",
+        "detail": "Digi rapporterte at angriperne hadde begynt å lekke materiale. Materialets autentisitet og omfang er ikke uavhengig dokumentert i omtalen."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon. En separat sporingsoppføring for Dynamic Precision Sverige er ikke tilstrekkelig til å tilskrive den norske hendelsen."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Digi – Hackere slo til mot norsk elektronikkselskap",
+          "url": "https://www.digi.no/sikkerhet/hackere-slo-til-mot-norsk-elektronikkselskap/2971731",
+          "type": "media",
+          "note": "Intervju med daglig leder dokumenterer datainnbruddet; oppgir angripernes påstand om mengde og omtaler mulig publisering."
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2025-bjorklund",
+      "organization": "Bjørklund Norge AS",
+      "sector": "Detaljhandel",
+      "organization_type": "company",
+      "incident_year": 2025,
+      "publicly_reported": "2025-04-04",
+      "incident_type": "intrusion",
+      "status": "possible",
+      "summary": "Et dataangrep i slutten av mars førte til midlertidige driftsproblemer. Bjørklund varslet kundeklubbmedlemmer om at opplysninger kan ha vært tilgjengelige for uvedkommende, men bekreftet ikke datatyveri.",
+      "scope": "Ukjent antall berørte kunder. Varslet omfattet mulig eksponering av kontaktopplysninger, kjøpshistorikk og bonuspoengstatus.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "name",
+          "address",
+          "postal_area",
+          "email",
+          "phone",
+          "purchase",
+          "membership"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "no_indication",
+        "detail": "I kundevarselet 4. april opplyste kjeden at den ikke hadde sett tegn til misbruk. Eventuell uthenting eller publisering er ikke avklart."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Vær oppmerksom på uvanlige henvendelser, ikke del personopplysninger, unngå gjenbruk av passord og bruk totrinnsverifisering der det er mulig.",
+      "sources": [
+        {
+          "title": "kode24 – Bjørklund angrepet – kunders kjøp kan være på avveie",
+          "url": "https://www.kode24.no/artikkel/bjorklund-angrepet-kunders-kjop-kan-vaere-pa-avveie/232589",
+          "type": "media",
+          "note": "Gjengir kundevarselet, mulige datakategorier og råd."
+        },
+        {
+          "title": "Bjørklund Norge AS – årsregnskap 2024, side 7",
+          "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/964086192/2024#page=7",
+          "type": "official",
+          "note": "Styrets redegjørelse dokumenterer dataangrepet i slutten av mars 2025 og driftskonsekvenser."
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2025-accelerator",
+      "organization": "Accelerator AS",
+      "sector": "Transport og logistikk",
+      "organization_type": "company",
+      "incident_year": 2025,
+      "publicly_reported": "2025-01-21",
+      "incident_type": "intrusion",
+      "status": "possible",
+      "summary": "Logistikkselskapet bekreftet et hackerangrep 20. januar. Egne servere ble formatert og bygget opp igjen, og driften ble gradvis gjenopptatt.",
+      "scope": "Selskapet opplyste at om lag 90 % av dataene ble driftet og lagret i skyløsninger. Om kryptering, uthenting eller eksponering av bestemte filer eller personopplysninger fant sted, er ikke dokumentert.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon; selskapets egen redegjørelse navngir ingen aktør."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Accelerator – Driftsoppdatering etter hackerangrep",
+          "url": "https://www.accelerator.no/driftsoppdatering-etter-hackerangrep",
+          "type": "official",
+          "note": "Bekrefter hackerangrepet og gjenoppbygging av serverne. Datatyveri er ikke bekreftet i den indekserte redegjørelsen."
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2024-skanlog",
+      "organization": "Skanlog (norsk virksomhet)",
+      "sector": "Transport og logistikk",
+      "organization_type": "company",
+      "incident_year": 2024,
+      "publicly_reported": "2024-04-25",
+      "incident_type": "ransomware",
+      "status": "confirmed",
+      "summary": "Et løsepengeangrep mot det skandinaviske logistikkselskapet i april krypterte filer og systemer og rammet leveranser i både Norge og Sverige. Dagens Næringsliv omtalte uautorisert nettverkstilgang og ødelagte sikkerhetskopier.",
+      "scope": "Omfanget av berørte filer i den norske virksomheten og eventuell uthenting av personopplysninger er ukjent. Skanlog AS er konsernets norske virksomhet; angrepet omtales på konsernnivå. Selskapet undersøkte om data i tillegg var stjålet.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "DN omtaler LockBit-løsepengevirus; bruk av denne skadevaren er ikke i seg selv sikker identifikasjon av aktøren."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "DN – Omfattende cyberangrep rammer leveranser av vin og brennevin",
+          "url": "https://www.dn.no/teknologi/cyberangrep/vinmonopolet/omfattende-cyberangrep-rammer-leveranser-av-vin-og-brennevin/2-1-1633137",
+          "type": "media",
+          "note": "Dokumenterer nettverkskompromittering, løsepengevirus og kryptering, samt konsekvenser i Norge."
+        },
+        {
+          "title": "Logistikk Inside – Hackere overtok kontrollen over drikkevarene",
+          "url": "https://www.logistikkinside.no/cyberangrep-datasikkerhet-skanlog/hackere-overtok-kontrollen-over-drikkevarene/553722",
+          "type": "media",
+          "note": "Dokumenterer konsekvenser for konsernets norske virksomhet og avgrenser den norske enheten."
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2023-inventum-ost",
+      "organization": "Inventum Øst AS",
+      "sector": "IT",
+      "organization_type": "company",
+      "incident_year": 2023,
+      "publicly_reported": "2023-10-09",
+      "incident_type": "ransomware",
+      "status": "possible",
+      "summary": "IT-leverandøren på Gjøvik ble ifølge Digi utsatt for et løsepengeangrep i oktober. Flere lokale virksomheter i Innlandet mistet tilgang til systemene sine.",
+      "scope": "Hvilke filer som ble kryptert eller hentet ut, konkrete personopplysninger og antall berørte personer er ikke dokumentert.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon i de gjennomgåtte kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Digi – Har permittert alle ansatte etter angrep på IT-leverandør",
+          "url": "https://www.digi.no/it-bransjen/har-permittert-alle-ansatte-etter-angrep-pa-it-leverandor-vi-er-sjakk-matt/2925582",
+          "type": "media",
+          "note": "Dokumenterer rapportert løsepengeangrep og konsekvenser for lokale kunder."
+        }
+      ],
+      "last_reviewed": "2026-12-31"
+    },
+    {
       "id": "2026-avinor-frequentis",
       "organization": "Avinor AS",
       "sector": "Luftfart",
@@ -497,12 +850,15 @@
       "publicly_reported": "2026-12-15",
       "incident_type": "supplier",
       "status": "confirmed",
-      "summary": "Data fra søknader og prosjekter ble stjålet hos en tidligere leverandør.",
-      "scope": "Berørte søknader og prosjekter tilsvarer omtrent 5 % av totalen, ifølge Forskningsrådet. Antall mennesker ukjent.",
+      "summary": "Data fra søknader og prosjekter ble stjålet fra sikkerhetskopier hos den tidligere skyleverandøren OutSystems. Sikkerhetskopiene skulle ha vært slettet. Forskningsrådets egne systemer ble ikke kompromittert.",
+      "scope": "Forskningsrådet oppga 18. desember at data om rundt 28 000 personer var berørt. Berørte søknader og prosjekter omfatter omtrent 5 % av totalen. For andre registrerte e-postadresser undersøkes det om ytterligere data er lekket.",
       "data": {
         "confirmed": [
           "business_data",
-          "personal_data"
+          "personal_data",
+          "name",
+          "phone",
+          "email"
         ],
         "possible": [],
         "not_affected": []
@@ -518,13 +874,13 @@
       },
       "supplier": "OutSystems",
       "related_event": null,
-      "organization_advice": "Følg det direkte varselet fra Forskningsrådet.",
+      "organization_advice": "Følg det direkte varselet fra Forskningsrådet. Vær på vakt mot svindel og vurder kredittsperre dersom risikoen for identitetsmisbruk er økt.",
       "sources": [
         {
           "title": "Datainnbrudd hos leverandør",
           "url": "https://www.forskningsradet.no/nyheter/2026/datainnbrudd-hos-leverandor/?trk=public_post_comment-text",
           "type": "official",
-          "note": "Bekreftet tyveri av søknadsdata."
+          "note": "Bekrefter tyveri fra sikkerhetskopier, om lag 28 000 berørte personer, datatyper og at egne systemer ikke ble rammet (oppdatert 18. desember)."
         },
         {
           "title": "Oppdateringer om datainnbruddet",
@@ -539,7 +895,7 @@
           "note": "Omtale av prosjekt- og personopplysninger."
         }
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
     },
     {
       "id": "2026-kondomeriet",
