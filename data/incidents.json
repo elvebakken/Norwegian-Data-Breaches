@@ -793,7 +793,7 @@
       "publicly_reported": "2026-12-02",
       "incident_type": "supplier",
       "status": "confirmed",
-      "summary": "Kundeopplysninger kom på avveie etter et datainnbrudd hos en leverandør av produktanmeldelser. By og postnummer var blant de berørte detaljene; gateadresser var ikke berørt.",
+      "summary": "Fra 15. til 22. oktober 2026 hentet uvedkommende ut data hos Bazaarvoice, som sender ut invitasjoner til produktanmeldelser for Power. Power varslet kunder 2. desember om at blant annet e-postadresser og i noen tilfeller ordreopplysninger kom på avveie. Gateadresser var ikke berørt.",
       "scope": "Ukjent antall kunder.",
       "data": {
         "confirmed": [
@@ -813,12 +813,12 @@
       },
       "publication": {
         "status": "unknown",
-        "detail": "Videre offentliggjøring ikke dokumentert i kilden."
+        "detail": "Bazaarvoice opplyser at angriperen 9. desember publiserte data som angivelig stammet fra innbruddet. Det er uavklart om publiseringen omfattet Power-kunder."
       },
       "actor": {
-        "status": "unknown",
-        "name": null,
-        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+        "status": "reported",
+        "name": "n0n",
+        "detail": "Ifølge Bazaarvoice har n0n påtatt seg ansvaret for innbruddet hos leverandøren. Påstanden er ikke uavhengig bekreftet."
       },
       "supplier": "Bazaarvoice",
       "related_event": "2026-bazaarvoice",
@@ -829,9 +829,60 @@
           "url": "https://www.aftenposten.no/norge/i/GPawyJ/power-utsatt-for-dataangrep-kundeopplysninger-paa-avveie",
           "type": "media",
           "note": "Kundemail gjengitt i mediene med kategorier og råd."
+        },
+        {
+          "title": "Bazaarvoice – Update on recent security incident",
+          "url": "https://www.bazaarvoice.com/press/cybersecurity-incident-nov-2026",
+          "type": "official",
+          "note": "Leverandørens tidslinje, omtale av ansvarspåstanden og informasjon om publisering. Rapporten spesifiserer ikke hvilke Power-data som eventuelt ble publisert."
         }
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2026-floyd-yotpo",
+      "organization": "FLOYD.no AS",
+      "sector": "Handel",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "FLOYD.no meldte hendelsen til Datatilsynet etter at uvedkommende fikk tilgang til data hos Yotpo, som håndterer kundeanmeldelser. Nettbutikken og betalingsløsningen var ikke rammet.",
+      "scope": "FLOYD.no oppgir ikke hvor mange kunder som kan være berørt.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "name",
+          "email",
+          "phone",
+          "purchase"
+        ],
+        "not_affected": [
+          "payment_card"
+        ]
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Det er ikke dokumentert at opplysninger om FLOYD.no-kunder er publisert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i de gjennomgåtte kildene."
+      },
+      "supplier": "Yotpo",
+      "related_event": "2026-yotpo",
+      "organization_advice": "Vær oppmerksom på uventede e-poster og SMS-er om bestillinger. FLOYD ber aldri om passord eller kortopplysninger.",
+      "sources": [
+        {
+          "title": "FLOYD.no – Sikkerhetshendelse hos vår leverandør Yotpo",
+          "url": "https://www.floyd.no/pages/kundeservice",
+          "type": "official",
+          "note": "Udatert kundevarsel på kundeservicesiden, observert i desember 2026. FLOYD oppgir hvilke data som kan være berørt."
+        }
+      ],
+      "last_reviewed": "2026-12-31"
     },
     {
       "id": "2026-coop-yotpo",
