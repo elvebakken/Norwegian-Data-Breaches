@@ -4269,6 +4269,58 @@
         }
       ],
       "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2026-pincho-nation",
+      "organization": "Pincho Nation",
+      "sector": "Restaurant",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-29",
+      "incident_type": "intrusion",
+      "status": "possible",
+      "summary": "Pincho Nation bekreftet et angrep mot bookingsystemet i november 2026. Navn, e-postadresser, telefonnumre og fritekst fra bordbestillinger kan ha kommet på avveie. Ifølge NTB ble verken passord eller betalingsopplysninger lekket.",
+      "scope": "27 600 kunder ved elleve norske restauranter kan være berørt. Totalt ble 160 000 personer varslet i fem land, inkludert Norge.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "name",
+          "email",
+          "phone",
+          "message_content"
+        ],
+        "not_affected": [
+          "password",
+          "payment_card"
+        ]
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering ikke dokumentert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen navngitt aktør i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Kontroller avsenderen av e-post fra restauranten. Pincho Nation ber aldri om kortopplysninger for å bekrefte en reservasjon eller om innlogging med BankID.",
+      "sources": [
+        {
+          "title": "Radio Haugaland / NTB – Datainnbrudd hos restauranter",
+          "url": "https://radioh.no/datainbrudd-hos-restauranter-over-27-000-nordmenn-kan-vaere-berort/",
+          "type": "media",
+          "note": "Omtaler omfang, opplysninger og råd til gjestene."
+        },
+        {
+          "title": "Tønsbergs Blad – Over 27 000 nordmenn kan være berørt",
+          "url": "https://www.tb.no/datainbrudd-hos-restauranter-over-27-000-nordmenn-kan-vare-berort/s/80-76-119515",
+          "type": "media",
+          "note": "Lokal omtale av hendelsen."
+        }
+      ],
+      "last_reviewed": "2026-12-31"
     }
   ]
 }
