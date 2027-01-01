@@ -58,8 +58,9 @@ for row in claims["claims"]:
     keys.add(key)
     if "context" in row and row["context"] not in seen:
         sys.exit(f"Unknown context: {key}")
-    if "response" in row:
-        url = urlsplit(row["response"])
-        if url.scheme != "https" or not url.hostname or url.hostname.endswith(".onion") or url.username:
-            sys.exit(f"Invalid response URL: {key}")
+    for field in ("source", "response"):
+        if field in row:
+            url = urlsplit(row[field])
+            if url.scheme != "https" or not url.hostname or url.hostname.endswith(".onion") or url.username or url.password:
+                sys.exit(f"Invalid claim {field} URL: {key}")
 print(f"OK — {len(keys)} separate claims.")
