@@ -2,6 +2,438 @@
   "schema_version": 1,
   "incidents": [
     {
+      "id": "2026-ohma",
+      "organization": "Ohma (Bodø)",
+      "sector": "Restaurant",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-29",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Avisa Nordland rapporterte at bookingsystemet som restauranten Ohma bruker, var utsatt for datainnbrudd. Gjestene kan være utsatt for svindelforsøk.",
+      "scope": "Flere hundre gjester kan være berørt. Leverandør, konkrete datatyper og omfanget av eventuell uthenting er ikke avklart i den tilgjengelige omtalen.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon i de gjennomgåtte kildene."
+      },
+      "affected_organizations": [],
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Avisa Nordland – Bookingsystemet til bodørestaurant hacket",
+          "url": "https://www.an.no/bookingsystemet-til-bodorestaurant-hacket-flere-hundre-gjester-kan-vare-utsatt-for-svindelforsok/s/80-4-96881",
+          "type": "media",
+          "note": "Artikkeltittel og ingress er tilgjengelige i mediets nyhetsfeed; full artikkel var ikke tilgjengelig ved gjennomgangen."
+        },
+        {
+          "title": "Avisa Nordland – Nyhetsfeed",
+          "url": "https://livecenter.norkon.net/frame/avisanordland/22991/default?p=lc-11483126-22991-avisanordland",
+          "type": "media",
+          "note": "Gjengir artikkeltittelen og identifiserer Ohma."
+        }
+      ],
+      "last_reviewed": "2027-01-01"
+    },
+    {
+      "id": "2026-hyttetorget",
+      "organization": "Hyttetorget AS",
+      "sector": "Handel",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-29",
+      "incident_type": "intrusion",
+      "status": "possible",
+      "summary": "Hyttetorget ble omtalt som rammet av et dataangrep og varslet kunder om mulig eksponering av opplysninger. En aktørpåstand om ansvar foreligger, men er ikke verifisert.",
+      "scope": "Ukjent antall berørte og ukjente datatyper i tilgjengelig omtale. Det er ikke dokumentert at data ble hentet ut.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "reported",
+        "name": "The Gentlemen",
+        "detail": "Overvåkingstjenester gjengir gruppens egen påstand. Denne er ikke bekreftet av virksomheten eller myndigheter."
+      },
+      "affected_organizations": [],
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Sandefjords Blad – Utsatt for dataangrep",
+          "url": "https://www.sb.no/utsatt-for-dataangrep-viktig-at-informasjonen-kommer-sa-raskt-som-mulig/s/80-73-62053",
+          "type": "media",
+          "note": "Artikkelens ingress omtaler kundevarsel; full artikkel var ikke tilgjengelig ved gjennomgangen."
+        },
+        {
+          "title": "FM CyberSecurity – Dataangrep i Skandinavia",
+          "url": "https://fmcybersecurity.com/innsikt/dataangrep/skandinavia/",
+          "type": "other",
+          "note": "Oppsummerer medieomtalen 29. desember og identifiserer Hyttetorget; ikke uavhengig bekreftelse av datatyveri."
+        },
+        {
+          "title": "Ransomfeed – Norske aktørpåstander i desember 2026",
+          "url": "https://www.ransomfeed.it/?country=Norway&page=country-monthlist&y=2026-12",
+          "type": "other",
+          "note": "Registrert gruppepåstand; dokumenterer ikke hvem som utførte angrepet."
+        }
+      ],
+      "last_reviewed": "2027-01-01"
+    },
+    {
+      "id": "2026-sveve",
+      "organization": "Sveve AS",
+      "sector": "IT og telekommunikasjon",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-25",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "SMS-leverandøren Sveve ble utsatt for et datainnbrudd 19.–20. desember. En berørt kundeorganisasjon bekreftet at uvedkommende fikk tilgang til en database med telefonnumre og SMS-innhold. Meldingene kunne blant annet dreie seg om betalingskrav og digital behandling.",
+      "scope": "Totalt antall berørte er ukjent. Ifølge Vanylven kommune inneholdt databasen meldinger fra de siste tolv månedene. Det er uavklart hvilke klienters konkrete meldinger som ble hentet ut. Kundeorganisasjonenes registreringer kan overlappe denne leverandøroppføringen.",
+      "data": {
+        "confirmed": [
+          "phone",
+          "message_content"
+        ],
+        "possible": [
+          "financial",
+          "health"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon i de gjennomgåtte kildene."
+      },
+      "affected_organizations": [],
+      "supplier": null,
+      "related_event": "2026-sveve",
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Vanylven kommune – Datainnbrudd i SMS-system",
+          "url": "https://www.vanylven.kommune.no/aktuelt/sms-system-som-blir-brukt-av-ein-leverandoer-til-vanylven-kommune-er-ramma-av-datainnbrot.171642.aspx",
+          "type": "official",
+          "note": "Bekrefter tilgang til database og beskriver mulig innhold i betalingsmeldinger."
+        },
+        {
+          "title": "Helse Midt-Norge – Dataangrep mot leverandør av SMS-tjenester",
+          "url": "https://www.helse-midt.no/nyheter/2026/ny-side4/",
+          "type": "official",
+          "note": "Bekrefter leverandør og hendelsesdato; pasientrelatert informasjon kan være eksponert."
+        }
+      ],
+      "last_reviewed": "2027-01-01"
+    },
+    {
+      "id": "2026-ramirent-basware",
+      "organization": "Ramirent (Norge)",
+      "sector": "Utleie og bygg",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-24",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Fakturabehandlingsleverandøren Basware ble utsatt for uautorisert tilgang. Ramirents oppdaterte varsel bekrefter at en begrenset mengde virksomhetsrelatert informasjon knyttet til konsernet var berørt.",
+      "scope": "Norsk antall eller antall berørte fakturaer er ikke oppgitt. Første varsel omtalte mulige leverandør-, faktura- og brukerkontoopplysninger; den senere oppdateringen spesifiserer ikke hvilke av disse kategoriene som faktisk var eksponert.",
+      "data": {
+        "confirmed": [
+          "business_data"
+        ],
+        "possible": [
+          "financial",
+          "username"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Ramirent opplyste 28. desember at det ikke var indikasjoner på misbruk eller endringer av data. Videre publisering er ikke avklart."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon i de gjennomgåtte kildene."
+      },
+      "affected_organizations": [],
+      "supplier": "Basware",
+      "related_event": "2026-basware",
+      "organization_advice": "Bekreft forespørsler om endret betalingsinformasjon med en kjent kontakt hos Ramirent, og kontroller uventede betalingskrav.",
+      "sources": [
+        {
+          "title": "Ramirent Norge – Informasjon til våre kunder, leverandører og samarbeidspartnere",
+          "url": "https://www.ramirent.no/presserom/informasjon-til-vare-kunder-leverandorer-og-samarbeidspartnere",
+          "type": "official",
+          "note": "Oppdatert norsk varsel 28. desember; bekrefter begrenset mengde virksomhetsinformasjon."
+        },
+        {
+          "title": "Ramirent Group – Security incident at our service provider Basware",
+          "url": "https://www.ramirent.com/stories/security-incident-at-our-service-provider-basware/",
+          "type": "official",
+          "note": "Opprinnelig varsel 22. desember og oppdatering 24. desember; mulige kategorier og risikoråd."
+        },
+        {
+          "title": "VG – Nammo rammet av dataangrep mot underleverandør",
+          "url": "https://www.vg.no/nyheter/i/z0r1Pr/nammo-er-blant-de-beroerte-etter-dataangrep-mot-basware",
+          "type": "media",
+          "note": "Norsk omtale av Ramirents tilknytning 24. desember."
+        }
+      ],
+      "last_reviewed": "2027-01-01"
+    },
+    {
+      "id": "2026-bauhaus-yotpo",
+      "organization": "BAUHAUS Norge KS",
+      "sector": "Handel",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-21",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "BAUHAUS bekreftet i kundeinformasjon at anmeldelsesleverandøren Yotpo hadde vært utsatt for uautorisert tilgang til kundeopplysninger, også for norske kunder.",
+      "scope": "Norsk antall er ikke oppgitt. Hendelsen berører kunder i Sverige, Norge og Danmark. BAUHAUS Norge KS er under avvikling etter at norske varehus stengte 29. oktober 2026; oppføringen gjelder tidligere norske kunder.",
+      "data": {
+        "confirmed": [
+          "name",
+          "email",
+          "phone",
+          "purchase"
+        ],
+        "possible": [],
+        "not_affected": [
+          "national_id",
+          "password",
+          "payment_card"
+        ]
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon i de gjennomgåtte kildene."
+      },
+      "affected_organizations": [],
+      "supplier": "Yotpo",
+      "related_event": "2026-yotpo",
+      "organization_advice": "Vær særlig oppmerksom på meldinger som viser til ekte tidligere kjøp. Bekreft avsenderen via en kjent kanal og ikke del passord eller betalingsinformasjon.",
+      "sources": [
+        {
+          "title": "BAUHAUS – Kund-FAQ om Yotpo",
+          "url": "https://www.bauhaus.se/yotpo",
+          "type": "official",
+          "note": "Oppdatert 23. desember; bekrefter norsk berøring, datakategorier og avgrensninger."
+        },
+        {
+          "title": "Persondatakoll – Dataläcka hos BAUHAUS",
+          "url": "https://persondatakoll.se/aktuellt/bauhaus-datalacka-yotpo",
+          "type": "other",
+          "note": "Omtale 21. desember av kundevarelet og den norske tilknytningen."
+        },
+        {
+          "title": "BAUHAUS Norge – Avvikling",
+          "url": "https://www.bauhaus.no/",
+          "type": "official",
+          "note": "Bekrefter status for norsk virksomhet; ikke kilde til selve innbruddet."
+        }
+      ],
+      "last_reviewed": "2027-01-01"
+    },
+    {
+      "id": "2026-tripletex",
+      "organization": "Tripletex AS",
+      "sector": "Regnskapsprogramvare",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-17",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Tripletex bekreftet en sikkerhetshendelse som førte til at kundedata kom på avveie. Hendelsen ble oppdaget 16. desember, tilgangen ble stengt, og selskapet begynte å kontakte berørte kunder.",
+      "scope": "Antall berørte kunder og konkrete datatyper var ikke offentlig oppgitt i den gjennomgåtte omtalen. Antall brukere av tjenesten er ikke det samme som antall rammede.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon i de gjennomgåtte kildene."
+      },
+      "affected_organizations": [],
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Berørte kunder oppfordres til å kontakte Tripletex direkte dersom de trenger mer informasjon om sitt tilfelle.",
+      "sources": [
+        {
+          "title": "VG – Tripletex utsatt for hackerangrep",
+          "url": "https://www.vg.no/nyheter/i/53nLdE/kundedata-paa-avveie-etter-angrep-mot-tripletex",
+          "type": "media",
+          "note": "Selskapets uttalelser bekrefter hendelsen og eksponering, men angir ikke datatyper eller antall."
+        }
+      ],
+      "last_reviewed": "2027-01-01"
+    },
+    {
+      "id": "2026-strawberry-booking",
+      "organization": "Strawberry",
+      "sector": "Hotell og reiseliv",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-17",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "En tredjepartsleverandør som håndterer bestillinger for Strawberry-hoteller, blant annet Quality Hotel Grand i Kristiansund, ble omtalt som utsatt for et datainnbrudd. Gjestene ble advart mot målrettede svindelforsøk.",
+      "scope": "Antall berørte er ikke oppgitt i tilgjengelig omtale. En faglig nyhetsoppsummering oppgir kontakt- og oppholdsopplysninger, men full originalartikkel var ikke tilgjengelig ved kontrollen.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "name",
+          "email",
+          "phone",
+          "travel"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon i de gjennomgåtte kildene."
+      },
+      "affected_organizations": [],
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Vær kritisk til uventede meldinger om en hotellbestilling og kontroller eventuelle betalingsforespørsler direkte med hotellet.",
+      "sources": [
+        {
+          "title": "Tidens Krav – Datainnbrudd hos booking-leverandør",
+          "url": "https://www.tk.no/datainnbrudd-hos-booking-leverandor-advarer-hotellgjester-mot-svindel/s/80-51-74270",
+          "type": "media",
+          "note": "Tittel og ingress er kontrollert gjennom mediets nyhetsfeed; full artikkel var ikke tilgjengelig."
+        },
+        {
+          "title": "Reiselivskunnskap – Nyhetsoppsummering",
+          "url": "https://www.reiselivskunnskap.no/lofoten-crossing-pa-turistskatten-flesland-rekord-ny-oslo-rute-til-mo-i-rana-kjedeskifte-i-arendal-resort-i-kongsberg/",
+          "type": "other",
+          "note": "Gjengir Tidens Krav om mulig berørte opplysninger og svindelrisiko; ikke uavhengig bekreftelse."
+        }
+      ],
+      "last_reviewed": "2027-01-01"
+    },
+    {
+      "id": "2026-nomestiftelsen-lyfti",
+      "organization": "Sparebankstiftelsen Nome",
+      "sector": "Stiftelse og gavetildeling",
+      "organization_type": "other",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-21",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Det ble meldt om et dataangrep mot søknadsportalen Lyfti. Stiftelsen orienterte om mulig eksponering av personopplysninger og annen sensitiv informasjon og stengte portalen midlertidig.",
+      "scope": "Ukjent antall berørte. Varselet gjelder personer og organisasjoner som har opprettet profil, sendt søknad eller lastet opp informasjon i portalen.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "personal_data"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon i de gjennomgåtte kildene."
+      },
+      "affected_organizations": [],
+      "supplier": "Lyfti",
+      "related_event": "2026-lyfti",
+      "organization_advice": "Vær kritisk til henvendelser om søknader eller tildeling. Kontakt stiftelsen direkte ved tvil, og ikke del passord, BankID eller bankinformasjon.",
+      "sources": [
+        {
+          "title": "Sparebankstiftelsen Nome – Viktig informasjon om dataangrep mot Lyfti",
+          "url": "https://nomestiftelsen.no/dataangrep-mot-soknadsportalen-lyfti/",
+          "type": "official",
+          "note": "Datert 21. desember og omtaler hendelsen, risikoen og tiltakene."
+        }
+      ],
+      "last_reviewed": "2027-01-01"
+    },
+    {
+      "id": "2026-skuestiftelsene-lyfti",
+      "organization": "Skuestiftelsene",
+      "sector": "Stiftelse og gavetildeling",
+      "organization_type": "other",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Skuestiftelsenes felles varsel bekrefter at data kom på avveie ved angrepet mot søknadsportalen Lyfti. Portalen ble gjenåpnet etter sikkerhetstiltak, og de berørte skal ha fått e-post fra leverandøren.",
+      "scope": "Ukjent antall berørte og ikke spesifiserte datatyper. Fellesvarselet fordeler ikke berørte søkere mellom de enkelte stiftelsene.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre offentliggjøring er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen verifisert attribusjon i de gjennomgåtte kildene."
+      },
+      "affected_organizations": [],
+      "supplier": "Lyfti",
+      "related_event": "2026-lyfti",
+      "organization_advice": "Bruk søknadsportalen for henvendelser om kontonummer. Stiftelsene krever ikke gebyr for utbetaling av støtte og ber ikke om kontonummerbekreftelse via lenker i e-post eller SMS.",
+      "sources": [
+        {
+          "title": "Skuestiftelsene – Viktig informasjon om sikkerhetshendelse",
+          "url": "https://www.skuestiftelsene.no/aktuelt/viktig-informasjon-om-soknadsportalen",
+          "type": "official",
+          "note": "Fellesvarsel som bekrefter hendelse og at data kom på avveie, men ikke oppgir datatyper."
+        }
+      ],
+      "last_reviewed": "2027-01-01"
+    },
+    {
       "id": "2026-lea-bank",
       "organization": "Lea Bank (Norge)",
       "sector": "Bank og finans",
@@ -418,10 +850,13 @@
       "incident_type": "intrusion",
       "status": "possible",
       "summary": "Internasjonale medier omtalte Mercell 1. desember som en av virksomhetene rammet av angrepskampanjen React2Keys. Ifølge Anbud365 varslet Mercell kunder 20. desember. Det er uavklart om varselet gjelder samme hendelse.",
-      "scope": "Det er ukjent hvilke systemer og hvor mange norske kunder som kan være berørt. Kildene bekrefter ikke at uvedkommende fikk tilgang til personopplysninger, tilbudsdokumenter eller priser hos Mercell.",
+      "scope": "Det er ukjent hvilke systemer og hvor mange norske kunder som kan være berørt. CNytt omtalte 21. desember mulig uautorisert tilgang til brukerdata og at berørte leverandører og innkjøpere var varslet. Konkrete datatyper og uthenting er fortsatt uavklart.",
       "data": {
         "confirmed": [],
-        "possible": [],
+        "possible": [
+          "personal_data",
+          "business_data"
+        ],
         "not_affected": []
       },
       "publication": {
@@ -448,9 +883,15 @@
           "url": "https://loopdata.com/hacked/mercell-ai-attack-12-01-2026",
           "type": "media",
           "note": "Oppsummerer SecurityWeeks omtale av Mercell 1. desember."
+        },
+        {
+          "title": "CNytt – Mercell har hatt datainnbrudd",
+          "url": "https://cnytt.no/2026/12/21/datainnbrudd-hos-mercell-tilbudsdata-skal-vaere-pa-avveie/",
+          "type": "media",
+          "note": "Tilgjengelig ingress omtaler tilgang eller forsøk på tilgang til brukerdata og kundevarsler. Full artikkel var ikke tilgjengelig."
         }
       ],
-      "last_reviewed": "2026-12-31"
+      "last_reviewed": "2027-01-01"
     },
     {
       "id": "2026-front-systems",
@@ -1481,7 +1922,7 @@
       "sector": "Industri",
       "organization_type": "company",
       "incident_year": 2026,
-      "publicly_reported": "2026-12",
+      "publicly_reported": "2026-12-24",
       "incident_type": "supplier",
       "status": "confirmed",
       "summary": "Nammo var blant virksomhetene berørt av et dataangrep mot programvareleverandøren Basware.",
@@ -1513,7 +1954,7 @@
           "note": "Selskapets uttalelser om leverandørhendelsen og publiseringsstatus."
         }
       ],
-      "last_reviewed": "2026-12-30"
+      "last_reviewed": "2027-01-01"
     },
     {
       "id": "2026-laerdal",

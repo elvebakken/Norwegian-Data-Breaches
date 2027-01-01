@@ -41,6 +41,6 @@ Oppdater eller korriger oppføringer når ny, pålitelig informasjon foreligger.
 
 ## Påstått av trusselaktør
 
-[data/claims.json](data/claims.json) gjengir metadata fra et RansomLook-utdrag gjennomgått 30. desember 2026. 24 rader ga 23 oppføringer etter sammenslåing av to navnevarianter for Avant IT. Dato er oppføringsdato. Gruppen er angitt av oversikten. Uavhengige kilder må dokumentere hendelsen før den kan inngå i registeret. En annen tjeneste som gjengir samme påstand er ingen bekreftelse.
+[data/claims.json](data/claims.json) gjengir metadata fra et RansomLook-utdrag gjennomgått 30. desember 2026. 24 rader ga 23 oppføringer etter sammenslåing av to navnevarianter for Avant IT. Supplerende påstander fra andre offentlige overvåkingstjenester kan registreres med egen kilde; disse er heller ikke uavhengig bekreftelse. Dato er oppføringsdato. Gruppen er angitt av oversikten. Uavhengige kilder må dokumentere hendelsen før den kan inngå i registeret. En annen tjeneste som gjengir samme påstand er ingen bekreftelse.
 
 Fritekstsøket viser disse treffene separat. Hendelsesfiltre og statistikk omfatter bare hovedregisteret. Feltet `context` viser til en dokumentert hendelse hos virksomheten og innebærer ingen bekreftelse av aktør eller sammenheng. Behold ukjente virksomheter anonyme. Dokumenter avkreftelser og korrigeringer i samme oppføring.

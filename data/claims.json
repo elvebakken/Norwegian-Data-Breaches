@@ -1,7 +1,28 @@
 {
-  "source": "RansomLook",
-  "reviewed": "2026-12-30",
+  "source": "RansomLook og SOCRadar RansomwareRadar",
+  "reviewed": "2027-01-01",
   "claims": [
+    {
+      "title": "Sira-Kvina kraftselskap",
+      "group": "Sanguis",
+      "date": "2026-12-29",
+      "note": "Registrert aktørpåstand; ingen uavhengig bekreftelse av innbrudd eller dataeksponering ved gjennomgangen.",
+      "source": "https://ransomware.socradar.io/victims/sira-kvina-sanguis-c9e9c9ec"
+    },
+    {
+      "title": "Klinikk Hausken",
+      "group": "WhiteArmor",
+      "date": "2026-12-28",
+      "note": "Aktørpåstand om utpressing; ingen uavhengig bekreftelse av innbrudd, antall berørte eller pasientdata ved gjennomgangen.",
+      "source": "https://ransomware.socradar.io/victims/klinikk-hausken-whitearmor-d6241169"
+    },
+    {
+      "title": "Erotikk1.no",
+      "group": "WhiteArmor",
+      "date": "2026-12-24",
+      "note": "Registrert aktørpåstand; ingen uavhengig bekreftelse av innbrudd eller databaseeksponering ved gjennomgangen.",
+      "source": "https://ransomware.socradar.io/victims/erotikk1-whitearmor-dea558ad"
+    },
     {
       "title": "Langset",
       "group": "The Gentlemen",

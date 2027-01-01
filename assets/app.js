@@ -277,6 +277,7 @@ function renderClaims(query) {
     const item=add(el("article"),el("strong","",c.title),
       el("p","muted",c.group+" · "+formatDate(c.date)));
     if(c.note) item.append(el("p","",c.note));
+    if(c.source) item.append(link("Kilde til aktørpåstand ↗",c.source,true));
     if(c.response) item.append(link("Les virksomhetens svar hos Digi ↗",c.response,true));
     const record=byId.get(c.context);
     if(record) item.append(link("Dokumentert hendelse · "+record.incident_year,"#hendelse/"+record.id));
@@ -623,5 +624,5 @@ Promise.all([fetch("./data/incidents.json"),fetch("./data/taxonomy.json")])
     fetch("./data/claims.json").then(r=>r.json()).then(data=>{
       claims=data.claims;
       renderClaims(normalize($("search").value).trim());
-    }).catch(err=>console.warn("RansomLook:",err));})
+    }).catch(err=>console.warn("Aktørpåstander:",err));})
   .catch(err=>{console.error("Register:",err);$("result-count").textContent="–";$("error").hidden=false;});
