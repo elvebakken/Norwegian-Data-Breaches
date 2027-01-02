@@ -5828,7 +5828,7 @@
         "detail": "Ingen navngitt aktør i kildene."
       },
       "supplier": "SMS-underleverandør til Tixly",
-      "related_event": null,
+      "related_event": "2026-tixly-sms",
       "organization_advice": "Kilden advarer mot SMS-er med mistenkelige lenker eller betalingskrav.",
       "sources": [
         {
@@ -5838,7 +5838,7 @@
           "type": "official"
         }
       ],
-      "last_reviewed": "2026-12-31"
+      "last_reviewed": "2027-01-02"
     },
     {
       "id": "2026-rago-onlinecity",
@@ -5988,7 +5988,7 @@
     },
     {
       "id": "2026-kino-nettsider",
-      "organization": "Trondheim Kino, Aurora Kino og Edda Kino",
+      "organization": "Kinoer og filmfestivaler på Filmgrail",
       "sector": "Kultur",
       "organization_type": "company",
       "incident_year": 2026,
@@ -5996,7 +5996,7 @@
       "incident_type": "supplier",
       "status": "possible",
       "summary": "Uvedkommende fikk 24. november tilgang til systemer hos kinoenes leverandør. Flere kinoer varslet kunder 27. november.",
-      "scope": "Ukjent antall kunder. Mulig innsyn i kontaktdata, fødselsdato, profilfelt, gavekortnumre og billettkjøp. Aurora-varselet omfatter blant annet Alta, Kirkenes, Vardø, Lakselv, Narvik og Fokus i Tromsø.",
+      "scope": "Om lag 130 000 kunder hos Bergen Kino og 6 000 hos BIFF kan være berørt. Samlet antall er ukjent. Mulig innsyn i kontaktdata, fødselsdato, profilfelt, gavekortnumre og billettkjøp. Aurora-varselet omfatter blant annet Alta, Kirkenes, Vardø, Lakselv, Narvik og Fokus i Tromsø.",
       "data": {
         "confirmed": [],
         "possible": [
@@ -6020,7 +6020,7 @@
         "name": null,
         "detail": "Ingen navngitt aktør i kildene."
       },
-      "supplier": "Felles leverandør av nettsider og app",
+      "supplier": "Filmgrail AS",
       "related_event": null,
       "organization_advice": null,
       "sources": [
@@ -6041,9 +6041,15 @@
           "url": "https://www.nyhetspressen.com/6870063.html",
           "note": "Gjengir hvilke kinoer Aurora varslet om.",
           "type": "media"
+        },
+        {
+          "title": "Kode24 – dataangrep hos Filmgrail",
+          "url": "https://www.kode24.no/artikkel/kino-sider-hacket-advarer-mot-svindel/279925",
+          "type": "media",
+          "note": "Identifiserer leverandøren, kinoer og festivaler og oppgir lokale anslag."
         }
       ],
-      "last_reviewed": "2026-12-31",
+      "last_reviewed": "2027-01-02",
       "affected_organizations": [
         "Trondheim Kino",
         "Nova kino",
@@ -6056,12 +6062,15 @@
         "Edda kino",
         "Heggelia mil kino",
         "Setermoen mil kino",
-        "Skjold mil kino"
+        "Skjold mil kino",
+        "Bergen Kino",
+        "Bergen internasjonale filmfestival (BIFF)",
+        "Den norske filmfestivalen i Haugesund"
       ]
     },
     {
       "id": "2026-oslo-restauranter-superb",
-      "organization": "Oslo-restauranter",
+      "organization": "Norske restauranter på Superb",
       "sector": "Servering",
       "organization_type": "company",
       "incident_year": 2026,
@@ -6069,12 +6078,13 @@
       "incident_type": "supplier",
       "status": "possible",
       "summary": "Kafeteria August meldte om innbrudd i bookingsystemet. Gjester fikk falske krav om forskuddsbetaling for å beholde bordet. Superb leverer systemet til blant andre Kafeteria August og Mon Oncle.",
-      "scope": "Aftenposten omtaler navn og telefonnummer. Antallet er ukjent. Restaurantene på listen varslet gjester, men omfanget ved hvert sted er uavklart.",
+      "scope": "Gjester i blant annet Oslo, Stavanger og Lindesnes ble varslet. Navn, telefonnummer og reservasjonsdetaljer kan være berørt. Antall gjester i Norge er ukjent.",
       "data": {
         "confirmed": [],
         "possible": [
           "name",
-          "phone"
+          "phone",
+          "purchase"
         ],
         "not_affected": []
       },
@@ -6096,9 +6106,27 @@
           "url": "https://www.aftenposten.no/oslo/i/0vKkmG/oslo-restauranter-utsatt-for-datainnbrudd-advarer-gjestene",
           "note": "Gjengir varslene og intervjuer om svindelforsøkene.",
           "type": "media"
+        },
+        {
+          "title": "TV 2 – svindelforsøk mot restaurantgjester",
+          "url": "https://www.tv2.no/nyheter/svindelforsok-i-hele-landet-veldig-dumt-og-ekkelt/19502728/",
+          "type": "media",
+          "note": "Gjengir uttalelser fra Bellies og Re-Naa."
+        },
+        {
+          "title": "Briev – svindelforsøk i Stavanger",
+          "url": "https://briev.ai/story/hackers-target-stavanger-restaurants-booking-system-sending-fake-payment-85e39d60/",
+          "type": "other",
+          "note": "Omtaler også Lai og Spiseriet."
+        },
+        {
+          "title": "Under – varsel til gjester, gjengitt på Pixnoy",
+          "url": "https://www.pixnoy.com/post/6713174948687129445553/",
+          "type": "other",
+          "note": "Restauranten opplyser at Superb har kontaktet gjestene."
         }
       ],
-      "last_reviewed": "2026-12-31",
+      "last_reviewed": "2027-01-02",
       "affected_organizations": [
         "Kafeteria August",
         "Mon Oncle",
@@ -6108,7 +6136,12 @@
         "Bule",
         "Izakaya by Vladimir Pak",
         "The Little Pickle",
-        "Betong"
+        "Betong",
+        "Bellies",
+        "Re-Naa",
+        "Lai",
+        "Spiseriet",
+        "Under"
       ]
     },
     {
@@ -6144,7 +6177,7 @@
         "detail": "Ingen navngitt aktør i kildene."
       },
       "supplier": "Amadeus",
-      "related_event": null,
+      "related_event": "2023-amadeus",
       "organization_advice": null,
       "sources": [
         {
@@ -6166,7 +6199,7 @@
           "note": "Omtaler passnumre, fødselsdato og reiseruter."
         }
       ],
-      "last_reviewed": "2026-12-31",
+      "last_reviewed": "2027-01-02",
       "affected_organizations": [
         "Norwegian",
         "Widerøe"
@@ -6211,6 +6244,1050 @@
         }
       ],
       "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "2026-orsta-sveve",
+      "organization": "Ørsta kommune",
+      "sector": "Kommune",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Ørsta kommune varslet om innbrudd i SMS-systemet som brukes til å sende betalingspåminnelser. Det er uavklart om opplysninger om kommunens innbyggere ble hentet ut.",
+      "scope": "Telefonnummer og meldinger om forfalte krav kan ha vært tilgjengelige. Meldingene kan inneholde saksnummer og beløp.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "phone",
+          "message_content",
+          "financial"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": "Sveve AS / Kapitalkontroll",
+      "related_event": "2026-sveve",
+      "organization_advice": "Vær oppmerksom på falske betalingskrav, selv når meldingen inneholder riktig beløp eller saksnummer.",
+      "sources": [
+        {
+          "title": "Ørsta kommune om SMS-innbruddet",
+          "url": "https://www.orsta.kommune.no/aktuelt/dataangrep-mot-sms-system-til-kommunen-sin-inkassoleverandor.207171.aspx",
+          "type": "official",
+          "note": "Omtaler mulig eksponering av opplysninger om betalingskrav."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2026-ulstein-sveve",
+      "organization": "Ulstein kommune",
+      "sector": "Kommune",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Ulstein kommune varslet om innbrudd i SMS-systemet som brukes til å sende betalingspåminnelser. Det er uavklart om opplysninger om kommunens innbyggere ble hentet ut.",
+      "scope": "Telefonnummer og meldinger om forfalte krav kan ha vært tilgjengelige. Meldingene kan inneholde saksnummer og beløp.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "phone",
+          "message_content",
+          "financial"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": "Sveve AS / Kapitalkontroll",
+      "related_event": "2026-sveve",
+      "organization_advice": "Vær oppmerksom på falske betalingskrav, selv når meldingen inneholder riktig beløp eller saksnummer.",
+      "sources": [
+        {
+          "title": "Ulstein kommune om SMS-innbruddet",
+          "url": "https://www.ulstein.kommune.no/aktuelt/dataangrep-mot-sms-system-til-kommunen-sin-inkassoleverandor.207169.aspx",
+          "type": "official",
+          "note": "Omtaler mulig eksponering av opplysninger om betalingskrav."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2026-volda-sveve",
+      "organization": "Volda kommune",
+      "sector": "Kommune",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Volda kommune varslet om innbrudd i SMS-systemet som brukes til å sende betalingspåminnelser. Det er uavklart om opplysninger om kommunens innbyggere ble hentet ut.",
+      "scope": "Telefonnummer og meldinger om forfalte krav kan ha vært tilgjengelige. Meldingene kan inneholde saksnummer og beløp.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "phone",
+          "message_content",
+          "financial"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": "Sveve AS / Kapitalkontroll",
+      "related_event": "2026-sveve",
+      "organization_advice": "Vær oppmerksom på falske betalingskrav, selv når meldingen inneholder riktig beløp eller saksnummer.",
+      "sources": [
+        {
+          "title": "Volda kommune om SMS-innbruddet",
+          "url": "https://www.volda.kommune.no/aktuelt/dataangrep-mot-sms-system-til-kommunen-sin-inkassoleverandor.207166.aspx",
+          "type": "official",
+          "note": "Omtaler mulig eksponering av opplysninger om betalingskrav."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2026-hareid-sveve",
+      "organization": "Hareid kommune",
+      "sector": "Kommune",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Hareid kommune varslet om innbrudd i SMS-systemet som brukes til å sende betalingspåminnelser. Det er uavklart om opplysninger om kommunens innbyggere ble hentet ut.",
+      "scope": "Telefonnummer og meldinger om forfalte krav kan ha vært tilgjengelige. Meldingene kan inneholde saksnummer og beløp.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "phone",
+          "message_content",
+          "financial"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": "Sveve AS / Kapitalkontroll",
+      "related_event": "2026-sveve",
+      "organization_advice": "Vær oppmerksom på falske betalingskrav, selv når meldingen inneholder riktig beløp eller saksnummer.",
+      "sources": [
+        {
+          "title": "Hareid kommune om SMS-innbruddet",
+          "url": "https://www.hareid.kommune.no/aktuelt/dataangrep-mot-sms-system-til-kommunen-sin-inkassoleverandor.207159.aspx",
+          "type": "official",
+          "note": "Omtaler mulig eksponering av opplysninger om betalingskrav."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2026-tysver-sveve",
+      "organization": "Tysvær kommune",
+      "sector": "Kommune",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Tysvær kommune varslet om innbrudd i SMS-systemet som brukes til å sende betalingspåminnelser. Det er uavklart om opplysninger om kommunens innbyggere ble hentet ut.",
+      "scope": "Telefonnummer og meldinger om forfalte krav kan ha vært tilgjengelige. Meldingene kan inneholde saksnummer og beløp.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "phone",
+          "message_content",
+          "financial"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": "Sveve AS / Kapitalkontroll",
+      "related_event": "2026-sveve",
+      "organization_advice": "Vær oppmerksom på falske betalingskrav, selv når meldingen inneholder riktig beløp eller saksnummer.",
+      "sources": [
+        {
+          "title": "Tysvær kommune om SMS-innbruddet",
+          "url": "https://www.tysver.kommune.no/aktuelt/sms-system-rammet-av-datainnbrudd.26388.aspx",
+          "type": "official",
+          "note": "Omtaler mulig eksponering av opplysninger om betalingskrav."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2026-sveio-sveve",
+      "organization": "Sveio kommune",
+      "sector": "Kommune",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Sveio kommune varslet om innbrudd i SMS-systemet som brukes til å sende betalingspåminnelser. Det er uavklart om opplysninger om kommunens innbyggere ble hentet ut.",
+      "scope": "Telefonnummer og meldinger om forfalte krav kan ha vært tilgjengelige. Meldingene kan inneholde saksnummer og beløp.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "phone",
+          "message_content",
+          "financial"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": "Sveve AS / Kapitalkontroll",
+      "related_event": "2026-sveve",
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Radio Haugaland – Sveio kommune om SMS-innbruddet",
+          "url": "https://radioh.no/dataangrepet-mot-sveve-rammer-stadig-flere-na-ogsa-sveio/",
+          "type": "media",
+          "note": "Omtaler mulig eksponering av opplysninger om betalingskrav."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2026-kvinesdal-sveve",
+      "organization": "Kvinesdal kommune",
+      "sector": "Kommune",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Kvinesdal kommune varslet om innbrudd i SMS-systemet som brukes til å sende betalingspåminnelser. Det er uavklart om opplysninger om kommunens innbyggere ble hentet ut.",
+      "scope": "Telefonnummer og meldinger om forfalte krav kan ha vært tilgjengelige. Meldingene kan inneholde saksnummer og beløp.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "phone",
+          "message_content",
+          "financial"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": "Sveve AS / Kapitalkontroll",
+      "related_event": "2026-sveve",
+      "organization_advice": "Vær oppmerksom på falske betalingskrav, selv når meldingen inneholder riktig beløp eller saksnummer.",
+      "sources": [
+        {
+          "title": "Kvinesdal kommune om SMS-innbruddet",
+          "url": "https://www.kvinesdal.kommune.no/aktuelt/datainnbrudd-var-oppmerksom-pa-betalingsoppfordringer-pa-sms-og-e-post.5351.aspx",
+          "type": "official",
+          "note": "Omtaler mulig eksponering av opplysninger om betalingskrav."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2026-gripr",
+      "organization": "Gripr AS",
+      "sector": "IT",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-11-05",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Uvedkommende kopierte data fra Griprs kundedatabase 26. oktober. Opplysningene gjelder både brukere av systemet og kunder av håndverksbedrifter.",
+      "scope": "Omtrent 3 800 bedrifter og 11 500 brukerkontoer var berørt. Av 243 000 kundeoppføringer gjaldt om lag 45 500 privatpersoner. I tillegg omtales 85 000 kontaktpersoner. Enkelte HMS-registreringer kan omfatte sykefravær og skader.",
+      "data": {
+        "confirmed": [
+          "name",
+          "contact"
+        ],
+        "possible": [
+          "health",
+          "national_id",
+          "employment"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Kode24 – datainnbruddet hos Gripr",
+          "url": "https://www.kode24.no/artikkel/gripr-hacket-opp-mot-85000-nordmenn-rammet/277524",
+          "type": "media",
+          "note": "Gjengir Griprs oversikt over berørte registre og datatyper."
+        },
+        {
+          "title": "NTB i Aftenposten – Gripr",
+          "url": "https://www.aftenposten.no/norge/i/4O6dWq/kode24-data-fra-opptil-85000-nordmenn-paa-avveie",
+          "type": "media",
+          "note": "Omtaler omfanget av datatyveriet."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2026-cheap-energy",
+      "organization": "Cheap Energy",
+      "sector": "Energi",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-10-22",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Cheap Energy oppdaget 5. oktober at en feil hos en systemleverandør hadde gjort det mulig for en uvedkommende å laste ned kundedata. Feilen ble rettet samme dag.",
+      "scope": "En mindre andel av kundene var berørt. Kundebrevet omtaler blant annet kontonummer, fakturahistorikk, målepunkt-ID og strømforbruk. Antallet er ukjent.",
+      "data": {
+        "confirmed": [
+          "name",
+          "address",
+          "email",
+          "phone",
+          "birth_date",
+          "national_id",
+          "financial",
+          "purchase"
+        ],
+        "possible": [],
+        "not_affected": [
+          "password",
+          "bankid"
+        ]
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": "Ikke navngitt systemleverandør",
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Nettavisen – datainnbrudd hos Cheap Energy",
+          "url": "https://www.nettavisen.no/nyheter/cheap-energy-rammet-av-datainnbrudd-kundeopplysninger-pa-avveie/s/80-95-182082",
+          "type": "media",
+          "note": "Gjengir kundebrevet og selskapets forklaring om omfanget."
+        },
+        {
+          "title": "Bytt.no – kundeklage og svar fra Cheap Energy",
+          "url": "https://www.bytt.no/erfaringer/strom/cheap-energy/xmxxow/lekket-personopplysninger",
+          "type": "other",
+          "note": "Leverandørens svar omtaler varslingen og oppfølgingen."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2026-scandic",
+      "organization": "Scandic Norge",
+      "sector": "Hotell",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-03",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Gjester mottok falske WhatsApp-meldinger med detaljer fra hotellbestillinger. Scandic knyttet hendelsen til en ekstern leverandør.",
+      "scope": "Navn, hotell og datoer for opphold ble brukt i svindelforsøk. Scandic oppga ikke antall berørte og hadde ingen indikasjon på at betalingsdata var på avveie.",
+      "data": {
+        "confirmed": [
+          "name",
+          "travel"
+        ],
+        "possible": [
+          "phone"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": "Ikke navngitt leverandør",
+      "related_event": null,
+      "organization_advice": "Scandic ber aldri om betalingsinformasjon via WhatsApp.",
+      "sources": [
+        {
+          "title": "Radio Stavanger – svindelforsøk mot Scandic-gjester",
+          "url": "https://radiostavanger.no/?p=36780",
+          "type": "media",
+          "note": "Gjengir Scandics advarsel om WhatsApp-meldinger."
+        },
+        {
+          "title": "TV 2 – personopplysninger hos Scandic",
+          "url": "https://www.tv2.no/nyheter/personopplysninger-pa-avveie-scandic-vil-ikke-avslore-omfanget/19518158/",
+          "type": "media",
+          "note": "Omtaler varsling og usikkerhet om omfanget."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2026-fixit",
+      "organization": "Fixit.no",
+      "sector": "Frisør og velvære",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Et angrep 27. november førte til at Fixit stengte nettjenestene. Selskapet bekreftet senere at kontaktopplysninger og behandlingshistorikk var berørt.",
+      "scope": "Fixit oppga 41 kunder til NTB. Tallet på rundt 500 000 gjelder brukere som ble berørt av driftsstansen.",
+      "data": {
+        "confirmed": [
+          "contact",
+          "purchase"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "NTB i Bergens Tidende – Fixit om berørte kunder",
+          "url": "https://www.bt.no/innenriks/i/vkAPK4/datangrepet-mot-fixit-systemet-fortsatt-nede",
+          "type": "media",
+          "note": "Skiller mellom driftsstans og eksponering av kundedata."
+        },
+        {
+          "title": "VG – angrepet mot bookingplattformen",
+          "url": "https://www.vg.no/nyheter/i/z0goAO/rammet-av-dataangrep-i-to-uker-bare-et-forvarsel",
+          "type": "media",
+          "note": "Tidspunkt og følger for salongene."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2026-jula-retain24",
+      "organization": "Jula Norge",
+      "sector": "Varehandel",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Jula bekrefter at uvedkommende fikk tilgang til personopplysninger knyttet til gavekortkjøp hos Retain24. Berørte kunder ble varslet direkte på e-post.",
+      "scope": "Opplysningene kan omfatte både kontaktinformasjon og personlige hilsener. Jula opplyser at betalingsopplysninger ikke var berørt.",
+      "data": {
+        "confirmed": [
+          "personal_data"
+        ],
+        "possible": [
+          "name",
+          "email",
+          "phone",
+          "message_content"
+        ],
+        "not_affected": [
+          "payment_card",
+          "financial"
+        ]
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": "Retain24",
+      "related_event": "2026-retain24",
+      "organization_advice": "Vær ekstra oppmerksom på mistenkelige meldinger og kontaktforsøk.",
+      "sources": [
+        {
+          "title": "Jula – sikkerhetshendelse hos gavekortleverandøren",
+          "url": "https://www.jula.no/kundeservice/88b-informasjon-om-sikkerhetshendelse-hos-julas-gavekortleverandor/",
+          "type": "official",
+          "note": "Beskriver eksponering, varsling og hvilke felt som kan være berørt."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2025-bergen-extend",
+      "organization": "Bergen kommune",
+      "sector": "Kommune",
+      "organization_type": "public",
+      "incident_year": 2025,
+      "publicly_reported": "2025-07",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Etter angrepet mot Extend bekreftet kommunen at uvedkommende hadde fått tak i innhold fra kvalitetssystemet BkKvalitet (EQS).",
+      "scope": "Tyveriet omfattet rutiner, avviksmeldinger og risikovurderinger. Enkelte meldinger kan inneholde navn eller beskrivelser av skader hos ansatte og innbyggere.",
+      "data": {
+        "confirmed": [
+          "business_data"
+        ],
+        "possible": [
+          "name",
+          "health",
+          "employment"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": "Extend AS",
+      "related_event": "2025-extend",
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Bergen kommune – kartlegging etter datatyveriet",
+          "url": "https://www.bergen.kommune.no/hvaskjer/tema/presserom/pressemeldinger/oppdatering-om-datatyveriet-kartleggingen-er-gjennomfort",
+          "type": "official",
+          "note": "Kommunens gjennomgang av berørte dokumenter og mulige personopplysninger."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2026-kompetansebroen",
+      "organization": "Akershus universitetssykehus – Kompetansebroen",
+      "sector": "Helse",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-09-02",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Ahus opplyste at uvedkommende fikk utvidede rettigheter i Kompetansebroen. Alle registrerte brukere ble bedt om å bytte passord.",
+      "scope": "Navn, brukernavn, e-post og krypterte passord kan ha vært tilgjengelige. Ahus har ikke bekreftet at passord ble hentet ut.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "name",
+          "username",
+          "email",
+          "password"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Bytt passord på Kompetansebroen og andre tjenester der du har brukt samme passord.",
+      "sources": [
+        {
+          "title": "Ahus – ber brukere av Kompetansebroen bytte passord",
+          "url": "https://www.ahus.no/nyheter/2026/ahus-ber-brukere-av-kompetansebroen-om-a-endre-passord/",
+          "type": "official",
+          "note": "Beskriver tilgangen og usikkerheten rundt passord."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2026-kulturtanken-dks",
+      "organization": "Kulturtanken – Den kulturelle skolesekken",
+      "sector": "Kultur",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-03-23",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Kulturtanken oppdaget uønsket aktivitet i DKS-portalen 2. mars. Netpower rettet feilen, og Kulturtanken informerte brukerne på e-post.",
+      "scope": "Planleggere, utøvere og skolepersonell var berørt. Kulturtanken fant ingen tegn til eksponering av passord eller fødselsnummer.",
+      "data": {
+        "confirmed": [
+          "personal_data"
+        ],
+        "possible": [
+          "name",
+          "email",
+          "phone"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": "Netpower",
+      "related_event": null,
+      "organization_advice": "Vær skeptisk til uventede meldinger som ber deg logge inn, endre passord eller åpne vedlegg.",
+      "sources": [
+        {
+          "title": "Kulturtanken – datalekkasje fra DKS-portalen",
+          "url": "https://www.kulturtanken.no/aktuelt/2026/handtering-av-datalekkasje-fra-dks-portalen/",
+          "type": "official",
+          "note": "Angir berørte brukergrupper og risiko for svindel."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2026-stavanger-konserthus",
+      "organization": "Stavanger konserthus",
+      "sector": "Kultur",
+      "organization_type": "other",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Uvedkommende fikk tilgang til et SMS-system hos en underleverandør til billettsystemet Tixly. Konserthuset advarte publikum mot falske meldinger.",
+      "scope": "Mobilnumre kan ha vært tilgjengelige. Antall berørte kunder er ukjent.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "phone"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": "SMS-underleverandør til Tixly",
+      "related_event": "2026-tixly-sms",
+      "organization_advice": "Vær oppmerksom på falske SMS-er.",
+      "sources": [
+        {
+          "title": "Stavanger Aftenblad – konserthuset advarer kunder",
+          "url": "https://www.aftenbladet.no/lokalt/i/0vK2zB/stavanger-konserthus-advarer-kunder-etter-sikkerhetsbrudd",
+          "type": "media",
+          "note": "Omtaler SMS-systemet og mulig eksponering av telefonnumre."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2023-berg-hansen-amadeus",
+      "organization": "Berg-Hansen Reisebureau AS",
+      "sector": "Reiseliv",
+      "organization_type": "company",
+      "incident_year": 2023,
+      "publicly_reported": "2026-11-06",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Berg-Hansen varslet NSM 27. oktober om reisebestillinger hos Amadeus. En uvedkommende hadde hatt tilgang til leverandørens systemer i minst tre år.",
+      "scope": "Hvilke felt som var tilgjengelige var avhengig av bestillingen. NSM omtaler blant annet reiseruter, kontaktopplysninger, passnummer og fritekst. Tilgangen ble stengt 23. september 2026.",
+      "data": {
+        "confirmed": [
+          "travel"
+        ],
+        "possible": [
+          "name",
+          "contact",
+          "passport"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": "Amadeus",
+      "related_event": "2023-amadeus",
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "NSM – reiseopplysninger kompromittert hos spansk leverandør",
+          "url": "https://nsm.no/aktuelt/reiseopplysninger-kompromittert-hos-spansk-leverandor",
+          "type": "authority",
+          "note": "Beskriver Berg-Hansens varsel og aktuelle datafelt."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2025-genus",
+      "organization": "Genus",
+      "sector": "IT",
+      "organization_type": "company",
+      "incident_year": 2025,
+      "publicly_reported": "2025-04-02",
+      "incident_type": "ransomware",
+      "status": "confirmed",
+      "summary": "Angripere stjal dokumenter fra Genus sitt interne nettverk i januar og krevde løsepenger. Politiets løsninger var ifølge Politiets IT-enhet ikke rammet.",
+      "scope": "Stjålne kundekontrakter inneholdt blant annet personnumre og signaturer. Antall personer er ukjent.",
+      "data": {
+        "confirmed": [
+          "business_data",
+          "national_id"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "published",
+        "detail": "Altinget omtaler publisering av stjålne dokumenter om lag en måned etter angrepet."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Digi – løsepengeangrep mot Genus",
+          "url": "https://www.digi.no/datainnbrudd/no-code-selskapet-genus-er-hacket-og-frastjalet-sensitive-data/3300648",
+          "type": "media",
+          "note": "Dokumenterer angrepet og tyveriet av dokumenter."
+        },
+        {
+          "title": "Altinget – datatyveri hos Genus",
+          "url": "https://www.altinget.no/artikkel/tjenesteleverandoer-til-politiet-hacket-og-frastjaalet-sensitiv-data",
+          "type": "media",
+          "note": "Omtaler publiserte kontrakter og avgrenser mot politiets systemer."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2025-unacast-gravy",
+      "organization": "Unacast / Gravy Analytics",
+      "sector": "IT",
+      "organization_type": "company",
+      "incident_year": 2025,
+      "publicly_reported": "2025-01",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Gravy Analytics oppdaget 4. januar at en uvedkommende hadde fått tilgang til selskapets skylagring. Et utvalg av dataene ble lagt ut på et forum.",
+      "scope": "Telenor Cyberdefence omtaler rundt 146 000 norske mobilenheter. Annonse-ID-er, koordinater og tidsstempler kan avsløre bevegelsesmønstre. Flere enheter kan tilhøre samme person.",
+      "data": {
+        "confirmed": [
+          "personal_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "published",
+        "detail": "Gravy Analytics bekreftet at et utvalg av dataene var tilgjengelig på et forum i en kort periode."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Gravy Analytics – redegjørelse for hendelsen",
+          "url": "https://gravyanalytics.com/hubfs/Gravy%20Analytics%20Incident%20Fact%20Sheet_03032025.pdf?hsLang=en#page=1",
+          "type": "official",
+          "note": "Beskriver uautorisert tilgang, datafelter og publisering."
+        },
+        {
+          "title": "Telenor Cyberdefence – norske mobilenheter",
+          "url": "https://www.telenorcyberdefence.com/vi-ser-nye-sarbarheter-med-stort-skadepotensial/",
+          "type": "other",
+          "note": "Omtaler det norske omfanget."
+        },
+        {
+          "title": "Reuters – Unacast varslet norske myndigheter",
+          "url": "https://www.reuters.com/technology/cybersecurity/location-tracking-company-unacast-tells-norway-its-data-was-hacked-broadcaster-2025-01-11/",
+          "type": "media",
+          "note": "Dokumenterer koblingen til Unacast."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2021-nordlo-haugesund",
+      "organization": "Nordlo Haugesund AS",
+      "sector": "IT",
+      "organization_type": "company",
+      "incident_year": 2021,
+      "publicly_reported": "2021-04",
+      "incident_type": "ransomware",
+      "status": "possible",
+      "summary": "Et løsepengeangrep rammet serverparken til Nordlo i Haugesund i april. Leverandøren stengte serverne, og kunder mistet tilgang til systemene sine.",
+      "scope": "Rundt 250 kundevirksomheter ble rammet av driftsavbruddet. Kildene fastslår ikke om uvedkommende hentet ut kundedata.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "business_data"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Digi – kryptovirus hos Nordlo i Haugesund",
+          "url": "https://www.digi.no/dataangrep/it-leverandor-i-haugesund-slatt-ut-av-kryptovirus-rammer-mange-kunder/3532470",
+          "type": "media",
+          "note": "Omtaler angrepet og stengingen av serverparken."
+        },
+        {
+          "title": "Radio Haugaland – erstatningskrav etter angrepet",
+          "url": "https://radioh.no/vil-ha-45-millioner-i-erstatning-fra-it-firma/",
+          "type": "media",
+          "note": "Omtaler antall berørte virksomheter."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2026-gausta-sms",
+      "organization": "Gausta Ski & Resort",
+      "sector": "Reiseliv",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-23",
+      "incident_type": "supplier",
+      "status": "possible",
+      "summary": "Ifølge FM CyberSecurity, som viser til Varden, fikk kunder varsel om et angrep mot en SMS-leverandør.",
+      "scope": "Telefonnumre kan ha vært tilgjengelige. Omfanget er ukjent, og leverandøren er ikke identifisert i oversikten.",
+      "data": {
+        "confirmed": [],
+        "possible": [
+          "phone"
+        ],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": "Ikke navngitt SMS-leverandør",
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "FM CyberSecurity – Gausta Ski & Resort 23. desember",
+          "url": "https://fmcybersecurity.com/innsikt/dataangrep/norge/",
+          "type": "other",
+          "note": "Sekundærkilde som viser til Varden. Eksponering er ikke bekreftet."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2026-festiviteten-tixly",
+      "organization": "Festiviteten Konserthus",
+      "sector": "Kultur",
+      "organization_type": "other",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "En uvedkommende fikk tilgang til SMS-logger hos en underleverandør til Tixly. Festiviteten varslet berørte billettkjøpere.",
+      "scope": "Det gjelder 2 706 SMS-mottakere i Haugesund. Loggene omfattet mobilnummer, avsendernavn og de første 20 tegnene i meldinger sendt fra 23. oktober til 21. november.",
+      "data": {
+        "confirmed": [
+          "phone",
+          "message_content"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": "SMS-underleverandør til Tixly",
+      "related_event": "2026-tixly-sms",
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Festiviteten – varsel til billettkjøpere",
+          "url": "https://www.festiviteten.no/aktuelt/",
+          "type": "official",
+          "note": "Konserthuset oppgir tidsrom og hvilke data loggene inneholdt."
+        },
+        {
+          "title": "Radio Haugaland – datainnbrudd hos Festiviteten",
+          "url": "https://radioh.no/datainnbrudd-rammer-festiviteten-advarer-mot-svindel/",
+          "type": "media",
+          "note": "Oppgir antall SMS-mottakere."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2026-sparebankstiftelser-lyfti",
+      "organization": "Sparebankstiftelsen Modum og stiftelser i Ringerike, Jevnaker, Lunner og Gran",
+      "sector": "Stiftelser",
+      "organization_type": "other",
+      "incident_year": 2026,
+      "publicly_reported": "2026-12-22",
+      "incident_type": "supplier",
+      "status": "confirmed",
+      "summary": "Etter angrepet mot Lyfti 19. desember meldte Sparebankstiftelsen Modum at opplysninger fra lokale søknader kom på avveie. Stiftelsen i Gran opplyste at materialet omfattet søknader, rapporter og vedlegg.",
+      "scope": "Omtrent 50 søknader i Modum. Samlet antall søkere og omfanget i hver av de øvrige stiftelsene er ukjent.",
+      "data": {
+        "confirmed": [
+          "personal_data"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Videre publisering er ikke dokumentert i kildene."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": "Catch Media (Lyfti)",
+      "related_event": "2026-lyfti",
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Bygdeposten – advarsel til lag og foreninger",
+          "url": "https://www.bygdeposten.no/kirsten-advarer-lag-og-foreninger-etter-datainnbrudd-vi-ber-aldri-om-kontonummer/s/80-10-36309",
+          "type": "media",
+          "note": "Omtaler søknadene i Modum."
+        },
+        {
+          "title": "Ringerikes Blad – angrep på søknadsportalen",
+          "url": "https://www.ringblad.no/blir-mott-av-denne-beskjeden-vi-tar-situasjonen-pa-alvor/s/80-45-52717",
+          "type": "media",
+          "note": "Omtaler berørte stiftelser og søknadsdokumenter."
+        }
+      ],
+      "last_reviewed": "2027-01-02",
+      "affected_organizations": [
+        "Sparebankstiftelsen Modum",
+        "SpareBank 1-stiftelsen Ringerike",
+        "SpareBank 1-stiftelsen Jevnaker Lunner",
+        "SpareBank 1-stiftelsen Gran"
+      ]
     }
   ]
 }
