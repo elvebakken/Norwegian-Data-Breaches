@@ -2,6 +2,415 @@
   "schema_version": 1,
   "incidents": [
     {
+      "id": "2026-lorenskog",
+      "organization": "Lørenskog kommune",
+      "sector": "Kommune",
+      "organization_type": "public",
+      "incident_year": 2026,
+      "publicly_reported": "2026-05",
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "summary": "Kommunen oppdaget angrepet 9. mai. Angriperne hadde hentet ut filer med personopplysninger om innbyggere og ansatte.",
+      "scope": "Kommunen fant blant annet lister med kontaktopplysninger og fødselsnumre. Antall unike personer er uavklart.",
+      "data": {
+        "confirmed": [
+          "name",
+          "address",
+          "phone",
+          "email",
+          "national_id"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "published",
+        "detail": "Kommunen bekrefter at stjålne data ble lagt ut på det mørke nettet."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Vær ekstra oppmerksom på telefoner og meldinger som ber om personopplysninger, passord eller betalingsinformasjon.",
+      "sources": [
+        {
+          "title": "Lørenskog kommune – gjennomgang av dataangrepet",
+          "url": "https://www.lorenskog.kommune.no/it-hendelse/dataangrepet-mot-lorenskog-kommune/",
+          "type": "official",
+          "note": "Kommunen bekrefter uthenting og publisering."
+        },
+        {
+          "title": "Lørenskog kommune – advarsel om svindelforsøk",
+          "url": "https://www.lorenskog.kommune.no/it-hendelse/lister-med-navn-adresse-og-fodselsnummer-ble-stjalet-i-dataangrepet/",
+          "type": "official",
+          "note": "Lister opp stjålne personopplysninger og gir råd til innbyggerne."
+        },
+        {
+          "title": "Kommunedirektørens nyhetsbrev i mai 2026",
+          "url": "https://www.lorenskog.kommune.no/aktuelt/kommunedirektorens-nyhetsbrev-til-ansatte-mai-2026-en-stor-takk-til-dere-alle.167332.aspx",
+          "type": "official",
+          "note": "Dokumenterer offentlig omtale i mai."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2025-lofoten-seafood",
+      "organization": "Lofoten Sjøprodukter AS (Lofoten Seafood)",
+      "sector": "Sjømat",
+      "organization_type": "company",
+      "incident_year": 2025,
+      "publicly_reported": "2025-03-31",
+      "incident_type": "ransomware",
+      "status": "confirmed",
+      "summary": "Etter et løsepengeangrep ble interne dokumenter fra sjømatprodusenten lagt ut på nett. Digi rapporterte blant annet om arbeidsavtaler, helseopplysninger og kundeordrer.",
+      "scope": "Flere gigabyte med filer. Antall personer er ukjent.",
+      "data": {
+        "confirmed": [
+          "business_data",
+          "employment",
+          "health",
+          "purchase"
+        ],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "published",
+        "detail": "Digi dokumenterte publisering av blant annet regnskap og personaldokumenter."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Digi – dataangrepet mot Lofoten Sjøprodukter AS (Lofoten Seafood)",
+          "url": "https://www.digi.no/sikkerhet/lofoten-seafood-utsatt-for-hacking-med-losepengevirus/3237586",
+          "type": "media",
+          "note": "Digi beskriver dokumentene som ble publisert."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2024-astero",
+      "organization": "Astero AS",
+      "sector": "Arbeidsinkludering",
+      "organization_type": "company",
+      "incident_year": 2024,
+      "publicly_reported": "2024",
+      "incident_type": "intrusion",
+      "status": "possible",
+      "summary": "Astero i Molde bekreftet et dataangrep og satte i gang tiltak for å begrense skaden og gjenopprette driften.",
+      "scope": "Selskapet spesifiserte ikke hvilke data som kan være berørt.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Kilden avklarer ikke om data ble kopiert eller publisert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Astero – pressemelding om dataangrepet",
+          "url": "https://www.astero.no/aktuelt/pressemelding-astero-kriminielt-dataangrep",
+          "type": "official",
+          "note": "Selskapet bekrefter angrepet og arbeidet med å gjenopprette driften."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2024-fire-fighting-systems",
+      "organization": "Fire Fighting Systems AS",
+      "sector": "Industri",
+      "organization_type": "company",
+      "incident_year": 2024,
+      "publicly_reported": "2024-05-02",
+      "incident_type": "ransomware",
+      "status": "confirmed",
+      "summary": "Daglig leder bekreftet at angripere krypterte en lagringsenhet ved det norske selskapets kontor i Singapore.",
+      "scope": "Én lagringsenhet. Ifølge selskapet var alt innholdet allerede offentlig tilgjengelig.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Angriperne truet med publisering. Selskapet opplyste at enheten ikke inneholdt sensitive dokumenter."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Digi – dataangrepet mot Fire Fighting Systems AS",
+          "url": "https://www.digi.no/sikkerhet/ble-utsatt-for-angrep-det-var-noen-hyggelige-hackere/3226161",
+          "type": "media",
+          "note": "Digi gjengir ledelsens bekreftelse og beskriver berørte systemer."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2024-eurosko",
+      "organization": "Eurosko",
+      "sector": "Detaljhandel",
+      "organization_type": "company",
+      "incident_year": 2024,
+      "publicly_reported": "2024-04-22",
+      "incident_type": "ransomware",
+      "status": "confirmed",
+      "summary": "Løsepengevirus rammet kassasystemene i butikkene og datamaskiner ved hovedkontoret. Ledelsen bekreftet hendelsen overfor Digi.",
+      "scope": "Nær 300 butikker i Norge, Sverige og Danmark fikk driftsproblemer. Om kundeopplysninger ble berørt, er ukjent.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Kilden avklarer ikke om data ble kopiert eller publisert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Digi – dataangrepet mot Eurosko",
+          "url": "https://www.digi.no/utpressingsvare/eurosko-utsatt-for-hacking-med-losepengevirus-300-butikker-matte-over-pa-penn-og-papir/2940110",
+          "type": "media",
+          "note": "Digi gjengir ledelsens bekreftelse og beskriver berørte systemer."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2024-hotel-continental",
+      "organization": "Hotel Continental",
+      "sector": "Hotell og servering",
+      "organization_type": "company",
+      "incident_year": 2024,
+      "publicly_reported": "2024-01-15",
+      "incident_type": "ransomware",
+      "status": "confirmed",
+      "summary": "Hotellet i Oslo oppdaget løsepengevirus i IT-systemer som også ble brukt av Theatercaféen, Bar Boman og arrangementsvirksomheten.",
+      "scope": "Flere deler av virksomheten ble rammet. Det er uavklart om gjesteopplysninger ble berørt.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Kilden avklarer ikke om data ble kopiert eller publisert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Digi – dataangrepet mot Hotel Continental",
+          "url": "https://www.digi.no/datainnbrudd/ikonisk-luksushotell-i-oslo-rammet-av-datainnbrudd/3321781",
+          "type": "media",
+          "note": "Digi gjengir ledelsens bekreftelse og beskriver berørte systemer."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2023-uecc",
+      "organization": "United European Car Carriers (UECC)",
+      "sector": "Sjøtransport",
+      "organization_type": "company",
+      "incident_year": 2023,
+      "publicly_reported": "2023-04-28",
+      "incident_type": "ransomware",
+      "status": "confirmed",
+      "summary": "Rederiet i Oslo bekreftet innbruddet. Løsepengevirus krypterte servere og datamaskiner. Ifølge rederiet var skipene upåvirket.",
+      "scope": "Antall rammede systemer og eventuell eksponering av personopplysninger er ukjent.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Kilden avklarer ikke om data ble kopiert eller publisert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen bekreftet tilskrivning i kildene."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Digi – dataangrepet mot United European Car Carriers (UECC)",
+          "url": "https://www.digi.no/datainnbrudd/ett-av-norges-storste-rederier-for-bilfrakt-utsatt-for-datainnbrudd/3112187",
+          "type": "media",
+          "note": "Digi gjengir ledelsens bekreftelse og beskriver berørte systemer."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2022-element-nor",
+      "organization": "Element Nor AS",
+      "sector": "Industri",
+      "organization_type": "company",
+      "incident_year": 2022,
+      "publicly_reported": "2022-09-21",
+      "incident_type": "intrusion",
+      "status": "possible",
+      "summary": "Digi omtalte et angrep mot betongprodusenten i Balsfjord. Selskapet sa at det kjente til saken, men ga ingen detaljer om konsekvensene.",
+      "scope": "Tilgang til filer eller personopplysninger er ikke bekreftet.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "En oppføring hos LockBit dokumenterer ikke at filer ble publisert."
+      },
+      "actor": {
+        "status": "reported",
+        "name": "LockBit 3.0",
+        "detail": "Kilden omtaler LockBit 3.0. Tilskrivningen er ikke uavhengig verifisert."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Digi – dataangrepet mot Element Nor AS",
+          "url": "https://www.digi.no/sikkerhet/industribedrift-i-balsfjord-utpekt-som-offer-for-losepengevirus/3078030",
+          "type": "media",
+          "note": "Digi omtaler oppføringen og gjengir bedriftens kommentar."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2021-inocean",
+      "organization": "Inocean",
+      "sector": "Maritim teknologi",
+      "organization_type": "company",
+      "incident_year": 2021,
+      "publicly_reported": "2021-09-17",
+      "incident_type": "ransomware",
+      "status": "confirmed",
+      "summary": "Angrepet rammet også tre sikkerhetskopier som delvis ble kryptert. Selskapet brukte blant annet frakoblede maskiner og e-post for å gjenopprette data.",
+      "scope": "Driften var tilbake etter om lag en måned. Omfanget av eventuell uthenting er ukjent.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "REvil hevdet å ha hentet ut data. Rapporten bekrefter ikke mengden eller publisering."
+      },
+      "actor": {
+        "status": "reported",
+        "name": "REvil",
+        "detail": "Kilden omtaler REvil. Tilskrivningen er ikke uavhengig verifisert."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Kommune-CSIRT – Digitalt situasjonsbilde nr. 3, 2021",
+          "url": "https://kommunecsirt-no.offcenit.com/Digitalt-situasjonsbilde-K-CSIRT-no.3-2021.pdf#page=2",
+          "type": "other",
+          "note": "Rapporten skiller mellom kryptering og påstått datatyveri."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
+      "id": "2019-norsk-hydro",
+      "organization": "Norsk Hydro",
+      "sector": "Industri",
+      "organization_type": "company",
+      "incident_year": 2019,
+      "publicly_reported": "2019-03-19",
+      "incident_type": "ransomware",
+      "status": "confirmed",
+      "summary": "LockerGoga krypterte filer på servere og PC-er i Hydro-konsernet. Flere anlegg måtte gå over til manuelle rutiner mens systemene ble gjenopprettet.",
+      "scope": "Angrepet rammet driften globalt. Antall personer som eventuelt fikk data eksponert, er ukjent.",
+      "data": {
+        "confirmed": [],
+        "possible": [],
+        "not_affected": []
+      },
+      "publication": {
+        "status": "unknown",
+        "detail": "Kilden avklarer ikke om data ble kopiert eller publisert."
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "LockerGoga er navnet på skadevaren. Kildene identifiserer ikke hvem som sto bak."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "sources": [
+        {
+          "title": "Hydro – cyberangrepet i 2019",
+          "url": "https://www.hydro.com/no/global/om-hydro/var-historie/2018-natid/2019-cyber-attack-on-hydro/",
+          "type": "official",
+          "note": "Hydro beskriver konsekvensene og gjenopprettingen."
+        },
+        {
+          "title": "Microsoft – gjenoppretting hos Norsk Hydro",
+          "url": "https://news.microsoft.com/source/features/digital-transformation/hackers-hit-norsk-hydro-ransomware-company-responded-transparency",
+          "type": "other",
+          "note": "Beskriver krypteringen og identifiserer skadevaren som LockerGoga."
+        }
+      ],
+      "last_reviewed": "2027-01-02"
+    },
+    {
       "id": "2026-klinikk-hausken",
       "organization": "Klinikk Hausken AS",
       "sector": "Helse",
