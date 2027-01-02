@@ -1,5 +1,5 @@
 {
-  "source": "RansomLook og SOCRadar RansomwareRadar",
+  "source": "RansomLook og SOCRadar RansomwareRadar samt GalaxyWarden",
   "reviewed": "2027-01-02",
   "claims": [
     {
@@ -31,6 +31,12 @@
       "date": "2026-12-11"
     },
     {
+      "title": "Hauglandgruppen",
+      "group": "SafePay",
+      "date": "2026-12-09",
+      "source": "https://ransomware.socradar.io/victims/hauglandgruppen-safepay-b8ee605d"
+    },
+    {
       "title": "Eviny",
       "group": "N0N",
       "date": "2026-12-02",
@@ -44,9 +50,42 @@
       "note": "Anonym oppføring. Virksomheten er ikke identifisert."
     },
     {
+      "title": "Vizrt",
+      "group": "Everest",
+      "date": "2026-11-20",
+      "source": "https://ransomware.socradar.io/victims/vizrt-everest-ca45cd17"
+    },
+    {
       "title": "Serit CC",
       "group": "The Gentlemen",
       "date": "2026-10-26"
+    },
+    {
+      "title": "Konsis",
+      "group": "Settra",
+      "date": "2026-10-18",
+      "source": "https://ransomware.socradar.io/victims/konsis-settra-dcc93292"
+    },
+    {
+      "title": "Laerdal Medical",
+      "group": "Everest",
+      "date": "2026-10-12",
+      "context": "2026-laerdal",
+      "source": "https://ransomware.socradar.io/victims/laerdal-everest-fe69e5b7"
+    },
+    {
+      "title": "Lazy Boyz AS",
+      "group": "Akira",
+      "date": "2026-09-15",
+      "context": "2026-lazy-boyz",
+      "source": "https://ransomware.socradar.io/victims/lazyboyz-akira-bdc2193a"
+    },
+    {
+      "title": "Lørenskog kommune",
+      "group": "Cmdorganization",
+      "date": "2026-06-29",
+      "context": "2026-lorenskog",
+      "source": "https://ransomware.socradar.io/victims/l-renskog-kommune-cmdorganization-093f5631"
     },
     {
       "title": "JOSO",
@@ -54,9 +93,30 @@
       "date": "2026-06-15"
     },
     {
+      "title": "FasadeConsult Aluminium AS",
+      "group": "M3rx",
+      "date": "2026-06-11",
+      "source": "https://ransomware.socradar.io/victims/fasadeconsult-aluminium-as-m3rx-6305bfa9",
+      "note": "SOCRadar viser også en oppføring 26. september 2026 for samme domene og gruppe. Det er uklart om det dreier seg om to hendelser."
+    },
+    {
+      "title": "Alpha IT AS",
+      "group": "Pear",
+      "date": "2026-06-10",
+      "source": "https://ransomware.socradar.io/victims/alpha-it-as-pear-0d4cb5ea"
+    },
+    {
       "title": "Nordfjord Hotell",
       "group": "Nova",
       "date": "2026-05-19"
+    },
+    {
+      "title": "Telia Norge",
+      "group": "PayoutsKING",
+      "date": "2026-04-30",
+      "context": "2025-telia",
+      "source": "https://ransomware.socradar.io/victims/telia-payoutsking-34c07c53",
+      "note": "Det er uavklart om påstanden gjelder det tidligere dokumenterte innbruddet hos Telia."
     },
     {
       "title": "Jumbo Transport",
@@ -65,11 +125,23 @@
       "note": "Oppføringen gjelder et dansk selskap. Norsk berøring er uavklart."
     },
     {
+      "title": "Capnor",
+      "group": "DragonForce",
+      "date": "2026-04-14",
+      "source": "https://ransomware.socradar.io/victims/capnor-dragonforce-331dbda0"
+    },
+    {
       "title": "SATS Sports Club Sweden",
       "group": "The Gentlemen",
       "date": "2026-04-06",
       "context": "2026-sats",
       "note": "Oppføringen gjelder Sverige. En kobling til SATS’ norske varsel er ikke dokumentert."
+    },
+    {
+      "title": "Demanor AS",
+      "group": "AiLock",
+      "date": "2026-03-03",
+      "source": "https://ransomware.socradar.io/victims/demanor-as-ailock-db81aca9"
     },
     {
       "title": "Wilhelmsen.com",
@@ -83,6 +155,18 @@
       "date": "2026-01-30"
     },
     {
+      "title": "Brødrene Alseth AS",
+      "group": "Clop",
+      "date": "2026-01-25",
+      "source": "https://ransomware.socradar.io/victims/br-drene-alseth-as-clop-5d2844c1"
+    },
+    {
+      "title": "arko.no",
+      "group": "Devman",
+      "date": "2025-12-07",
+      "source": "https://ransomware.socradar.io/victims/arko-no-devman-2a71c525"
+    },
+    {
       "title": "Dynamic Precision Sverige",
       "group": "Qilin",
       "date": "2025-10-12",
@@ -93,6 +177,12 @@
       "group": "Qilin",
       "date": "2025-08-04",
       "note": "Det er uklart om norske reisende er berørt."
+    },
+    {
+      "title": "coBuilder",
+      "group": "DragonForce",
+      "date": "2025-06-17",
+      "source": "https://socradar.io/free-tools/ransomware-intelligence/victims/cobuilder-dragonforce-a1280515"
     },
     {
       "title": "Narvik Havn (narvikhavn.no)",
@@ -118,14 +208,132 @@
       "note": "Et tidligere innbrudd er dokumentert. Ingen sikker kobling til denne påstanden."
     },
     {
+      "title": "ARRCO",
+      "group": "Nova",
+      "date": "2025-04-28",
+      "source": "https://ransomware.socradar.io/victims/arrco-nova-678075df"
+    },
+    {
+      "title": "Avoki (Avant IT)",
+      "group": "SatanLock",
+      "date": "2025-04-23",
+      "context": "2024-avant-it",
+      "source": "https://ransomware.socradar.io/victims/avoki-satanlock-0ce1be39",
+      "note": "SOCRadar oppgir domenet avantit.no. Det er uavklart om påstanden gjelder tidligere omtalt materiale."
+    },
+    {
       "title": "ARRCO LSM",
       "group": "Ralord",
       "date": "2025-04-15"
     },
     {
+      "title": "Bjørklund",
+      "group": "Termite",
+      "date": "2025-04-12",
+      "context": "2025-bjorklund",
+      "source": "https://ransomware.socradar.io/victims/bj-rklund-termite-6ba57ecb"
+    },
+    {
+      "title": "Lofoten Seafood",
+      "group": "Lynx",
+      "date": "2025-03-07",
+      "context": "2025-lofoten-seafood",
+      "source": "https://ransomware.socradar.io/victims/lofoten-seafood-lynx-81d2764b"
+    },
+    {
+      "title": "Accelerator AS",
+      "group": "DragonForce",
+      "date": "2025-02-04",
+      "context": "2025-accelerator",
+      "source": "https://www.galaxywarden.com/blog/breach/accelerator-dragonforce-2025-02"
+    },
+    {
+      "title": "Avoki (Avant IT)",
+      "group": "Babuk-Bjorka",
+      "date": "2025-01-27",
+      "context": "2024-avant-it",
+      "source": "https://ransomware.socradar.io/victims/avoki-babuk-bjorka-24ac4cb3",
+      "note": "SOCRadar oppgir domenet avantit.no. Det er uavklart om påstanden gjelder tidligere omtalt materiale."
+    },
+    {
+      "title": "Wilhelmsen Group",
+      "group": "Akira",
+      "date": "2024-11-20",
+      "source": "https://ransomware.socradar.io/victims/wilhelmsen-group-akira-5e467fce"
+    },
+    {
+      "title": "Astero AS",
+      "group": "Meow",
+      "date": "2024-10-14",
+      "context": "2024-astero",
+      "source": "https://ransomware.socradar.io/victims/astero-meow-dc013f31"
+    },
+    {
+      "title": "Østerås Bygg",
+      "group": "Medusa",
+      "date": "2024-10-11",
+      "source": "https://ransomware.socradar.io/victims/ster-s-bygg-medusa-8827240c"
+    },
+    {
+      "title": "Istrail",
+      "group": "Medusa",
+      "date": "2024-10-08",
+      "source": "https://ransomware.socradar.io/victims/istrail-medusa-7448c4b2"
+    },
+    {
+      "title": "Isola AS",
+      "group": "Medusa",
+      "date": "2024-09-30",
+      "source": "https://ransomware.socradar.io/victims/isola-as-medusa-325d2dbc"
+    },
+    {
+      "title": "Røroshotellene",
+      "group": "Medusa",
+      "date": "2024-09-28",
+      "source": "https://ransomware.socradar.io/victims/r-roshotellene-medusa-fdf546c0"
+    },
+    {
+      "title": "Hairstore",
+      "group": "Medusa",
+      "date": "2024-09-25",
+      "source": "https://ransomware.socradar.io/victims/hairstore-medusa-451f4365"
+    },
+    {
+      "title": "Fritzøe Engros AS",
+      "group": "Medusa",
+      "date": "2024-09-19",
+      "source": "https://ransomware.socradar.io/victims/fritz-e-engros-as-medusa-f827f985"
+    },
+    {
+      "title": "Norsk Betongindustri AS (NOBI)",
+      "group": "Meow",
+      "date": "2024-08-31",
+      "source": "https://ransomware.socradar.io/victims/norsk-betongindustri-as-meow-6b6d7fbe"
+    },
+    {
+      "title": "Total Revisjon DA",
+      "group": "Arcus Media",
+      "date": "2024-06-26",
+      "source": "https://ransomware.socradar.io/victims/total-revisjon-da-arcus-media-02422ad6"
+    },
+    {
       "title": "Sigmund Espeland AS",
       "group": "8Base",
       "date": "2024-05-13"
+    },
+    {
+      "title": "Fire Fighting Systems AS",
+      "group": "Space Bears",
+      "date": "2024-04-29",
+      "context": "2024-fire-fighting-systems",
+      "source": "https://ransomware.socradar.io/victims/fire-fighting-systems-space-bears-448a963b"
+    },
+    {
+      "title": "Eurosko",
+      "group": "LockBit 3.0",
+      "date": "2024-04-19",
+      "context": "2024-eurosko",
+      "source": "https://ransomware.socradar.io/victims/eurosko-lockbit-3-0-3f3ff94e"
     },
     {
       "title": "Avant IT Norway",
@@ -141,10 +349,44 @@
       "context": "2024-nbbl"
     },
     {
+      "title": "Hotel Continental",
+      "group": "Qilin",
+      "date": "2024-01-12",
+      "context": "2024-hotel-continental",
+      "source": "https://ransomware.socradar.io/victims/hotel-continental-qilin-bd5835df"
+    },
+    {
+      "title": "ITO PallPack Gruppen",
+      "group": "Akira",
+      "date": "2024-01-09",
+      "source": "https://www.galaxywarden.com/blog/breach/ito-pallpack-gruppen-akira-2024-01"
+    },
+    {
+      "title": "Magnar Eikeland",
+      "group": "LockBit 3.0 FS",
+      "date": "2024-01-01",
+      "source": "https://ransomware.socradar.io/victims/magnar-eikeland-no-lockbit-3-0-fs-78b76157"
+    },
+    {
+      "title": "Inventum Øst AS",
+      "group": "Akira",
+      "date": "2023-10-19",
+      "context": "2023-inventum-ost",
+      "source": "https://ransomware.socradar.io/victims/inventum-st-as-akira-e8a9b39e"
+    },
+    {
       "title": "IKM",
       "group": "Alphv",
       "date": "2023-10-08",
       "context": "2023-ikm"
+    },
+    {
+      "title": "Stavanger kommune",
+      "group": "Play",
+      "date": "2023-10-04",
+      "source": "https://ransomware.socradar.io/victims/stavanger-kommune-play-942d6b85",
+      "note": "Stavanger kommune avkreftet at noen brøt seg inn i kommunens systemer.",
+      "response": "https://www.digi.no/utpressingsvare/stavanger-kommune-bekrefter-at-de-ikke-ble-hacket/3214893"
     },
     {
       "title": "Go-Ahead Group",
@@ -153,11 +395,74 @@
       "note": "Det er uklart om norske togoperasjoner er berørt."
     },
     {
+      "title": "Digital Insight AS",
+      "group": "Clop Torrents",
+      "date": "2023-08-23",
+      "source": "https://ransomware.socradar.io/victims/digital-insight-as-clop-torrents-e43f9dbe"
+    },
+    {
+      "title": "E.A. Smith",
+      "group": "ALPHV",
+      "date": "2023-07-19",
+      "source": "https://ransomware.socradar.io/victims/ea-smith-alphv-b28f5074"
+    },
+    {
+      "title": "PRA Group Norge AS",
+      "group": "Clop",
+      "date": "2023-06-16",
+      "source": "https://www.galaxywarden.com/blog/breach/pragroup-no-clop-2023-06"
+    },
+    {
+      "title": "United European Car Carriers (UECC)",
+      "group": "Play",
+      "date": "2023-04-22",
+      "context": "2023-uecc",
+      "source": "https://ransomware.socradar.io/victims/united-european-car-carriers-uecc-play-c1421493"
+    },
+    {
+      "title": "EGAS Sport",
+      "group": "LockBit 3.0",
+      "date": "2023-03-01",
+      "source": "https://ransomware.socradar.io/victims/egas-sport-lockbit-3-0-9125ad6d"
+    },
+    {
+      "title": "Element Nor AS",
+      "group": "LockBit 3.0",
+      "date": "2022-09-20",
+      "context": "2022-element-nor",
+      "source": "https://ransomware.socradar.io/victims/element-nor-as-lockbit-3-0-9c8380a8"
+    },
+    {
+      "title": "Imenco AS",
+      "group": "Conti",
+      "date": "2022-05-23",
+      "source": "https://ransomware.socradar.io/victims/imenco-as-conti-334691e9"
+    },
+    {
+      "title": "Åge Nilsen",
+      "group": "LockBit 2.0",
+      "date": "2022-05-02",
+      "source": "https://ransomware.socradar.io/victims/ge-nilsen-lockbit-2-0-3f709407"
+    },
+    {
+      "title": "Magnar Eikeland",
+      "group": "LockBit 2.0",
+      "date": "2022-04-20",
+      "source": "https://ransomware.socradar.io/victims/magnar-eikeland-lockbit-2-0-f4aa1372"
+    },
+    {
       "title": "GK.no",
       "group": "Hive",
       "date": "2022-01-25",
       "context": "2021-gk",
       "note": "GK bekreftet datatyveri i 2021. Det er uklart om oppføringen gjelder samme hendelse."
+    },
+    {
+      "title": "Inocean",
+      "group": "REvil",
+      "date": "2021-09-09",
+      "context": "2021-inocean",
+      "source": "https://ransomware.socradar.io/victims/inocean-no-revil-04c02d9b"
     }
   ]
 }
