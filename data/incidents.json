@@ -2,6 +2,103 @@
   "schema_version": 1,
   "incidents": [
     {
+      "id": "2026-klinikk-hausken",
+      "organization": "Klinikk Hausken AS",
+      "sector": "Helse",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "publication": {
+        "status": "unknown",
+        "detail": "Det er ukjent om personopplysningene er publisert."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": null,
+      "last_reviewed": "2027-01-02",
+      "publicly_reported": "2027-01-01",
+      "summary": "Klinikk Hausken bekreftet overfor VG at uvedkommende fikk tilgang til meldingssystemet i romjulen 2026. Der kunne kunder stille spørsmål og få svar. Ifølge klinikken var journalsystemet ikke rammet.",
+      "scope": "Antall berørte er ukjent. Meldingene kan inneholde behandlingsavtaler, datoer og detaljerte helseopplysninger. Klinikken håpet å kunne varsle de berørte mandag 4. januar 2027.",
+      "data": {
+        "confirmed": [
+          "personal_data",
+          "message_content"
+        ],
+        "possible": [
+          "health"
+        ],
+        "not_affected": []
+      },
+      "actor": {
+        "status": "reported",
+        "name": "WhiteArmor",
+        "detail": "VG omtaler gruppens krav om løsepenger. Klinikken har ikke bekreftet gruppens påstand om 38 000 databaserader."
+      },
+      "sources": [
+        {
+          "title": "VG – Norsk fertilitetsklinikk hacket – brukerdata på avveie",
+          "url": "https://www.vg.no/nyheter/i/Xo6xgr/norsk-fertilitetsklinikk-hacket-brukerdata-paa-avveie",
+          "type": "media",
+          "note": "Daglig leder bekrefter innbruddet, avgrenser hvilke systemer som er berørt og beskriver planlagt varsling."
+        }
+      ]
+    },
+    {
+      "id": "2026-bjorklund",
+      "organization": "Bjørklund Norge AS",
+      "sector": "Detaljhandel",
+      "organization_type": "company",
+      "incident_year": 2026,
+      "incident_type": "intrusion",
+      "status": "confirmed",
+      "publication": {
+        "status": "unknown",
+        "detail": "Det er ukjent om personopplysningene er publisert."
+      },
+      "supplier": null,
+      "related_event": null,
+      "organization_advice": "Bjørklund advarer om at svindlere kan bruke opplysninger om forsendelsen til å gjøre falske henvendelser mer troverdige.",
+      "last_reviewed": "2027-01-02",
+      "publicly_reported": "2026-12-30",
+      "summary": "Bjørklund fikk 26. desember vite om en lekkasje av kontakt- og forsendelsesopplysninger fra nettbutikken. Kjeden varslet berørte kunder på e-post 30. desember.",
+      "scope": "Antall berørte kunder er ukjent. Lekkasjen omfattet navn, adresse, telefonnummer, e-postadresse og forsendelsesdetaljer. Ifølge Bjørklund var fødselsnummer, passord og betalingsopplysninger ikke berørt.",
+      "data": {
+        "confirmed": [
+          "name",
+          "address",
+          "phone",
+          "email",
+          "purchase"
+        ],
+        "possible": [],
+        "not_affected": [
+          "national_id",
+          "password",
+          "payment_card"
+        ]
+      },
+      "actor": {
+        "status": "unknown",
+        "name": null,
+        "detail": "Ingen aktør er identifisert i omtalen."
+      },
+      "sources": [
+        {
+          "title": "Avisa Nordland – Gullsmed utsatt for datalekkasje",
+          "url": "https://www.an.no/gullsmed-utsatt-for-datalekkasje/s/80-4-97450",
+          "type": "media",
+          "note": "Omtaler kundevarselet, berørte opplysninger og risikoen for målrettet svindel."
+        },
+        {
+          "title": "Nyhetspressen – Gullsmed utsatt for datalekkasje",
+          "url": "https://www.nyhetspressen.com/Gullsmed_utsatt_for_datalekkasje.6949824.html",
+          "type": "other",
+          "note": "Gjengir tidspunktet for oppdagelsen og omtaler forsendelsesopplysninger og varsling på e-post."
+        }
+      ]
+    },
+    {
       "id": "2026-ohma",
       "organization": "Ohma (Bodø)",
       "sector": "Restaurant",
