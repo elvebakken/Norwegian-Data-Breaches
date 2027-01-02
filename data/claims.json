@@ -1,6 +1,6 @@
 {
   "source": "RansomLook og SOCRadar RansomwareRadar",
-  "reviewed": "2027-01-01",
+  "reviewed": "2027-01-02",
   "claims": [
     {
       "title": "Sira-Kvina kraftselskap",
@@ -13,8 +13,10 @@
       "title": "Klinikk Hausken",
       "group": "WhiteArmor",
       "date": "2026-12-28",
-      "note": "Aktørpåstand om utpressing; ingen uavhengig bekreftelse av innbrudd, antall berørte eller pasientdata ved gjennomgangen.",
-      "source": "https://ransomware.socradar.io/victims/klinikk-hausken-whitearmor-d6241169"
+      "note": "Klinikken bekreftet innbruddet i meldingssystemet overfor VG 1. januar. Gruppens påstand om 38 000 databaserader er ubekreftet og sier ikke hvor mange kunder som er berørt.",
+      "source": "https://ransomware.socradar.io/victims/klinikk-hausken-whitearmor-d6241169",
+      "context": "2026-klinikk-hausken",
+      "response": "https://www.vg.no/nyheter/i/Xo6xgr/norsk-fertilitetsklinikk-hacket-brukerdata-paa-avveie"
     },
     {
       "title": "Erotikk1.no",
